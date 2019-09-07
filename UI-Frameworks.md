@@ -1,7 +1,8 @@
 # UI Frameworks
 
-## Materialize UI
+## Materialize UI - Form Select
 
+**Official Documentation**
 [Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official doco](https://materializecss.com/select.html)
 
 **Initialisation**
@@ -21,7 +22,8 @@
 ```
 
 **Event handler**
-      ```<div className="b1 input-field col s12">
+```javascript
+<div className="b1 input-field col s12">
         <select
           id="countrySelect"
           className="browser-default"
@@ -34,7 +36,8 @@
           <option value="2">Option 2</option> 
           <option value="3">Option 3</option> 
         </select> 
-      </div>```
+      </div>
+```
 
 **Setting the Value**
 **Options**
