@@ -2,12 +2,16 @@
 
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
-**Patterns**
+**Setting Up a New Computer**
+
+* [Hooks](https://reactjs.org/docs/hooks-intro.html)
+* [Hooks](https://reactjs.org/docs/hooks-intro.html)
+
+**Running an application**
 
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
 **Components**
-
-* [Hooks](https://reactjs.org/docs/hooks-intro.html)
+* [DatePicker](https://reactjs.org/docs/hooks-intro.html)
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
