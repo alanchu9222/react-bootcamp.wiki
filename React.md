@@ -18,4 +18,5 @@
 
 **Tricky problems**
 * [Change in state array does not trigger UI change](https://stackoverflow.com/questions/40686956/change-element-in-state-array-does-not-trigger-ui-change)
+* [How does fetch differ from axios](https://github.com/axios/axios/issues/314)
 
