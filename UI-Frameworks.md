@@ -3,9 +3,9 @@
 ## Materialize UI
 
 [Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official doco](https://materializecss.com/select.html)
-
+```javascript
 **Initialisation**
-`  documentLoadedEventHandler = () => {
+  documentLoadedEventHandler = () => {
     const elems = document.querySelectorAll("select");
     M.FormSelect.init(elems, {});
   };
@@ -15,7 +15,8 @@
       "DOMContentLoaded",
       this.documentLoadedEventHandler
     );
-  }`
+  }
+```
 
 **Event handler**
       ```<div className="b1 input-field col s12">
