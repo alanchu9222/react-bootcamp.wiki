@@ -1,31 +1,44 @@
-**UI Frameworks**
+# UI Frameworks
 
-**Materialize UI**
+## Materialize UI
 
 [Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official doco](https://materializecss.com/select.html)
 
-* Initialisation
-`      <div className="b1 input-field col s12">`
-        `<select`
-          `id="countrySelect"`
-          `className="browser-default"`
-          `onChange={this.onSelectChange}`
-        `>`
-          `<option value="" disabled selected>`
-            `Select Country`
-          `</option>`
-          `<option value="1">Option 1</option>`
-          `<option value="2">Option 2</option>`
-          `<option value="3">Option 3</option>`
-        `</select>`
-      `</div>`
-* Event handler
-* Setting the Value
-* Options
+**Initialisation**
+`  documentLoadedEventHandler = () => {
+    const elems = document.querySelectorAll("select");
+    M.FormSelect.init(elems, {});
+  };
+
+  componentDidMount() {
+    document.addEventListener(
+      "DOMContentLoaded",
+      this.documentLoadedEventHandler
+    );
+  }`
+
+**Event handler**
+      `<div className="b1 input-field col s12">
+        <select
+          id="countrySelect"
+          className="browser-default"
+          onChange={this.onSelectChange}
+        >
+          <option value="" disabled selected>
+            Select Country
+          </option>
+          <option value="1">Option 1</option>
+          <option value="2">Option 2</option>
+          <option value="3">Option 3</option>
+        </select>
+      </div>`
+
+**Setting the Value**
+**Options**
 
 [Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks)
 [Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks)
 
-**Semantic UI**
+**Semantic UI
 
-**Bootstrap UI**
+**Bootstrap UI
