@@ -13,6 +13,7 @@
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/)
+* [GraphQL](https://github.com/alanchu9222/react-bootcamp/wiki/)
 
 **Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/)
@@ -23,6 +24,7 @@
 * [Mocha/Jasmine](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Git](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Heroku](https://github.com/alanchu9222/react-bootcamp/wiki/)
+* [PostGres](https://github.com/alanchu9222/react-bootcamp/wiki/)
 
 
 
