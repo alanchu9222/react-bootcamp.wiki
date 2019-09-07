@@ -1,17 +1,17 @@
-** Wiki **
+**Wiki**
 * [Home](https://github.com/alanchu9222/react-bootcamp/wiki/)
-** Projects **
+**Projects**
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Microservices MERN App](https://github.com/alanchu9222/react-bootcamp/wiki/)
-** Primary Reference **
+**Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/)
-** Additional Reference **
+**Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [CSS](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [VSCode](https://github.com/alanchu9222/react-bootcamp/wiki/)
