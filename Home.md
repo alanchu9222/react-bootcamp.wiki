@@ -1,7 +1,7 @@
 ## Full Stack Quick Reference Wiki
 
 **Projects**
-* [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/)
+* [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Microservices MERN App](https://github.com/alanchu9222/react-bootcamp/wiki/)
 
