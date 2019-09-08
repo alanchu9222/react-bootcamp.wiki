@@ -1,4 +1,6 @@
 # UI Frameworks
+## Materialize UI - with React
+[Setting up materialize UI](http://fullstackhybrid.com/using-materializecss-with-reactjs/)
 
 ## Materialize UI - Form Select
 
