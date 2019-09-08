@@ -3,7 +3,7 @@
 ## Materialize UI - Form Select
 
 **Official Documentation**
-[Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official doco](https://materializecss.com/select.html)
+[Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official documentation](https://materializecss.com/select.html)
 
 **Initialisation**
 
