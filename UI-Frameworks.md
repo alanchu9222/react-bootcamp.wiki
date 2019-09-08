@@ -1,4 +1,8 @@
 # UI Frameworks
+## Material UI
+* Material UI [Select](https://www.js-tutorials.com/react-js/react-select-example-using-material-ui/)
+* Material UI [Themes](https://blog.bam.tech/developper-news/get-the-best-of-your-react-app-design-by-using-material-ui-theme) 
+
 ## Materialize UI - with React
 [Setting up materialize UI](http://fullstackhybrid.com/using-materializecss-with-reactjs/)
 
