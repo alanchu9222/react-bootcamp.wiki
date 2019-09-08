@@ -4,14 +4,9 @@
 * Material UI [Themes](https://blog.bam.tech/developper-news/get-the-best-of-your-react-app-design-by-using-material-ui-theme) 
 
 ## Materialize UI - with React
-[Setting up materialize UI](http://fullstackhybrid.com/using-materializecss-with-reactjs/)
-
-## Materialize UI - Form Select
-
-**Official Documentation**
-[Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks) [Official documentation](https://materializecss.com/select.html)
-
-**Initialisation**
+* Materialize UI [Setting up](http://fullstackhybrid.com/using-materializecss-with-reactjs/)
+* Materialize UI - [Form Select](https://materializecss.com/select.html)
+* Materialize UI - Initialisation
 
 ```javascript
   documentLoadedEventHandler = () => {
@@ -26,8 +21,7 @@
     );
   }
 ```
-
-**Event handler**
+* Materialize UI - Event handler
 ```javascript
 <div className="b1 input-field col s12">
         <select
@@ -48,8 +42,6 @@
 **Setting the Value**
 **Options**
 
-[Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks)
-[Form Select](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks)
 
 ** Semantic UI
 
