@@ -1,0 +1,1 @@
+HOC - Higher Order Component [A function that takes a component, and returns another component](https://reactjs.org/docs/higher-order-components.html)
