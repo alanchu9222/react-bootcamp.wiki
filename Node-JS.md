@@ -23,5 +23,8 @@
 * routes
 * views
 
+## Preferred code editor
+* 
 
- 
+## Code editor setup
+* 
