@@ -34,4 +34,8 @@
 ## Structure of an application
 * hierarchy of components 
 
+## Code editor
+* vscode
 
+## Code editor setup
+* 
