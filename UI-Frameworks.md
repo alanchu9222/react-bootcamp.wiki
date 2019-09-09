@@ -2,7 +2,14 @@
 ## Material UI
 * Material UI [Select](https://www.js-tutorials.com/react-js/react-select-example-using-material-ui/)
 * Material UI [Themes](https://blog.bam.tech/developper-news/get-the-best-of-your-react-app-design-by-using-material-ui-theme) 
-* Material UI
+* Material UI - export data
+```
+export function getCountry() {
+    return [
+  {name: 'Afghanistan', code: 'AF'},{name: 'Åland Islands', code: 'AX'}]
+  }
+```
+* Material UI - form select
 ```
 import React from 'react';
 import './App.css';
