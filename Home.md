@@ -23,3 +23,6 @@
 * [Git](https://github.com/alanchu9222/react-bootcamp/wiki/Git)
 * [Heroku](https://github.com/alanchu9222/react-bootcamp/wiki/Heroku)
 * [UI Frameworks](https://github.com/alanchu9222/react-bootcamp/wiki/UI-Frameworks)
+* [Glossary](https://github.com/alanchu9222/react-bootcamp/wiki/Glossary
+)
+
