@@ -2,7 +2,66 @@
 ## Material UI
 * Material UI [Select](https://www.js-tutorials.com/react-js/react-select-example-using-material-ui/)
 * Material UI [Themes](https://blog.bam.tech/developper-news/get-the-best-of-your-react-app-design-by-using-material-ui-theme) 
+* Material UI
+```
+import React from 'react';
+import './App.css';
+import { getCountry } from './dataservice';
+import {
+  Select,
+  MenuItem,
+} from '@material-ui/core';
+// const data = [
+//   {name: 'Afghanistan', code: 'AF'},{name: 'Åland Islands', code: 'AX'}]
+export default class SimpleSelect extends React.Component {
+  constructor(props) {
+      super(props);
+      this.state = {
+      data: getCountry(),
+      selected: 'AF'
+     };
 
+  }
+
+  handleChange = event => {
+    alert("user selected "+event.target.value)
+    this.setState({ selected: event.target.value, name: event.target.name});
+  };
+  renderOptions() {
+     return this.state.data.map((dt, i) => {
+       return (
+           <MenuItem
+             className="mi"
+             label="Select a country"
+             value={dt.name}
+             key={i} name={dt.name}>{dt.name}</MenuItem>
+         
+       );
+     });
+    }
+    render() {
+      console.log(this.state.selected);
+      return (
+         <div className="padd50">
+           <Select className="width50" value={this.state.selected} onChange={this.handleChange}>
+             {this.renderOptions()}
+           </Select>
+              <h3>Selected Country - {this.state.selected}</h3>
+         </div>
+      );
+    }
+}
+.div-root {
+  padding: 10px 50px;
+}
+.width50 {
+  width:150px;
+}
+.mi {
+  color: teal;
+
+}
+```
 ## Materialize UI - with React
 * Materialize UI [Setting up](http://fullstackhybrid.com/using-materializecss-with-reactjs/)
 * Materialize UI - [Form Select](https://materializecss.com/select.html)
