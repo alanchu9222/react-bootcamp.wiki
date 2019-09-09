@@ -14,7 +14,7 @@
 * insert commands to route user get() and post() requests: each route has an associate callback function
 
 ## Execute the Application
-* node.js app.js
+* node app.js
 
 ## Structure of an application
 * middleware
@@ -26,5 +26,12 @@
 ## Preferred code editor
 * Goorm IDE [GOORM](https://ide.goorm.io/)
 
-## Code editor setup
-* 
+## GOORM User Interface Notes
+* From the landing page select Dashboard to get started
+* From the dashboard: launch the IDE with [RUN] launch a terminal with [Terminal]
+* From the dashboard: find the [configure] icon - Under the Settings Page, Scroll down to the Network Settings:
+Look for Port 3000 URL. 
+
+## Workflow with GOORM IDE
+* Run Mongo server: mongod
+* Run the node express app: node app.js
