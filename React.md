@@ -22,8 +22,16 @@
 * [How does fetch differ from axios](https://github.com/axios/axios/issues/314)
 
 
-**React Getting Started**
+## Standard Workflow
 * create-react-app to-do-list
+* Install packages required
+* Modify app.js
+* Import packages : import React from "react";
 
-**React Execute The App**
+## Execute the Application
 * npm start
+
+## Structure of an application
+* hierarchy of components 
+
+
