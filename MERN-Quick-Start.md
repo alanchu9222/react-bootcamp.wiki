@@ -1,5 +1,7 @@
 # MERN Quick Start
-
+## Launching the app
+* server: npm run server
+* client: npm start
 ## Reusable express template (Back End)
 * Create a project folder
 1.	Create a folder MERN_SHOPPING_LIST
