@@ -125,6 +125,11 @@ create-react-app .
 * Remove the contents of className="App"
 * Remove files: logo.svg, index.css
 
+## Build components for Front End
+* npm install bootstrap reactstrap uuid react-transition-group
+* Build AppNavBar and include in top level App component
+
+
 ## References
 * [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [React Express Starter](https://github.com/bradtraversy/react_express_starter)
