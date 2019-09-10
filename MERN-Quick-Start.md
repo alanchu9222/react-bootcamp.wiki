@@ -2,7 +2,35 @@ MERN Quick Start
 
 ## Reusable express template 
 * Create a project folder
-* npm init
+1.	Create a folder MERN_SHOPPING_LIST
+*	npm init
+*	main: server.js
+*	license: MIT license
+*	author: Alan Chu
+2.	npm i express mongoose body-parser concurrently
+3.	npm I -D nodemon 
+*  This means that nodemon is not included in the production build (i.e. during deployment)
+
+4.	Edit package.json
+*	Scripts:
+*	“start”: “node server.js”
+*  Remove the test script
+
+5.	Create server.js
+*	const express = require("express");
+*	const mongoose = require("mongoose");
+*	const bodyParser = require("body-parser");
+*	const App = express();
+*	// Body parser middleware
+*	App.use(bodyParser.json());
+6.	Create account with mlab/mongoDB atlas
+7.	Login: Clusters:Collections:Add Database
+*	Database: mern_shopping
+*	Collection: mern_shopping
+8.	Find the Connection string: MongoDB Atlas
+*	Clusters: Connect: Connect Your Application
+*	Connection string is provided in the pop-up screen
+
 
 
 
