@@ -7,4 +7,11 @@
 ## Testing - POST Request
 1. Request type: POST
 2. Add Header Item: KEY = Content-Type VALUE = application/Json
+3. Body:
+* Raw
+```
+{
+"name":"milk"
+}
+```
  
