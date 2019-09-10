@@ -15,6 +15,7 @@
 2. Apply the object ID at the end of the URL:
 * http://localhost:5000/api/items/5d772ffda9a99542e4420a5d
 3. Submit
+4. Login to the Mongo Atlas - Clusters:Collections: to view database contents
 
 ## Testing - POST Request
 1. Request type: POST
@@ -36,6 +37,7 @@
     "__v": 0
 }
 ```
+5. Login to the Mongo Atlas - Clusters:Collections: to view database contents
 
 ## Testing MongoDB 
 * Clusters - Collections - Check that the Database is present - Select collection and look for the documents
