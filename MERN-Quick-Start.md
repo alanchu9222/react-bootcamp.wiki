@@ -30,7 +30,27 @@ MERN Quick Start
 8.	Find the Connection string: MongoDB Atlas
 *	Clusters: Connect: Connect Your Application
 *	Connection string is provided in the pop-up screen
+9. Code example
+```
+const express = require("express");
+const mongoose = require("mongoose");
+const bodyParser = require("body-parser");
 
+const App = express();
+
+// Body parser middleware
+App.use(bodyParser.json());
+
+
+const db = require('./config/keys').mongoURI;
+mongoose
+.connect(db,{ useNewUrlParser: true,  useUnifiedTopology: true  })
+.then(()=>{console.log("mongo db connected")})
+.catch(err=>console.log(err))
+
+const port=process.env.PORT || 5000
+App.listen(port, ()=>console.log(`Server started on port ${port}`))
+```
 
 
 
