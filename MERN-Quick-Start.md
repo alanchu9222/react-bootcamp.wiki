@@ -56,6 +56,16 @@ const ItemSchema = new Schema({
 
 module.exports = Item = mongoose.model("item", ItemSchema);
 ```
+* Notice the parameters useNewUrlParser, useUnifiedTopology: required in the latest mongoDB version
+.connect(db,**{ useNewUrlParser: true,  useUnifiedTopology: true  }**)
+
+```
+// Connect to Mongo
+mongoose
+.connect(db,{ useNewUrlParser: true,  useUnifiedTopology: true  })
+.then(()=>{console.log("mongo db connected")})
+.catch(err=>console.log(err))
+```
 12. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
 * routes file - use lowercase
 * items.js [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
