@@ -54,7 +54,7 @@ App.listen(port, ()=>console.log(`Server started on port ${port}`))
 10. keys.js
 ```
 module.exports = {
-  mongoURI: 'mongodb+srv://alanchu:Pa$$w0rd@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
+  mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
 }
 ```
 11. Create model file - Build the API for the Client to talk to the server  
