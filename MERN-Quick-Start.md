@@ -2,6 +2,16 @@
 ## Launching the app
 * server: npm run server
 * client: npm start
+* Update the server package.json to run concurrently
+```
+  "scripts": {
+    "client-install":"npm install --prefix client",
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+``` 
 ## Reusable express template (Back End)
 * Create a project folder
 1.	Create a folder MERN_SHOPPING_LIST
