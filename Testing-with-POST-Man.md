@@ -1,10 +1,6 @@
-## Testing with POST Man
-1. Download and install [PostMan](https://www.getpostman.com/downloads/)   
-2. Check that the API server/router is working: GET: http://localhost:5000/api/items - Expect: Status: 200 OK
-3. Check that mongoose is connected: mongodb connected on the terminal
-4. Using chrome browser: GET: http://localhost:5000/api/items gets Empty Array (or a JSON if the API is serving up data) 
 
 ## POST man
+* Download and install [PostMan](https://www.getpostman.com/downloads/)   
 * Launch postman app
 * Options : [+] to open a new postman window
 * Tabs [+] to add a new tab
@@ -43,3 +39,7 @@
 * Clusters - Collections - Check that the Database is present - Select collection and look for the documents
 * [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)
 
+## Testing - GET Request
+1. Check that the API server/router is working: GET: http://localhost:5000/api/items - Expect: Status: 200 OK
+2. Check that mongoose is connected: mongodb connected on the terminal
+3. Using chrome browser: GET: http://localhost:5000/api/items gets Empty Array (or a JSON if the API is serving up data) 
