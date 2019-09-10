@@ -121,6 +121,10 @@ create-react-app .
   "proxy":"http://localhost:5000",
 ```
 
+* Delete react code: delete contents of App.css: remove index.css from index.js
+* Remove the contents of className="App"
+* Remove files: logo.svg, index.css
+
 ## References
 * [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [React Express Starter](https://github.com/bradtraversy/react_express_starter)
