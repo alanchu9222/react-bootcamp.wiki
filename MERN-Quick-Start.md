@@ -64,6 +64,28 @@ module.exports = {
 * Use Capital to name the Models 
 * Use all lowercase to name the project folders 
 ```
+const mongoose = require("mongoose");
+const Schema = mongoose.Schema;
+const ItemSchema = new Schema({
+  name: {
+    type: String,
+    required: true
+  },
+  date: {
+    type: Date,
+    default: Date.now
+  }
+});
+
+module.exports = Item = mongoose.model("item", ItemSchema);
+```
+12. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
+* routes file - use lowercase
+* items.js
+
+
+* App.js
+```
 const routes = require('./routes/api/items')
 ...
 // Use routes
