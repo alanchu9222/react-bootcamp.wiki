@@ -30,7 +30,7 @@ MERN Quick Start
 8.	Find the Connection string: MongoDB Atlas
 *	Clusters: Connect: Connect Your Application
 *	Connection string is provided in the pop-up screen
-9. Code example
+9. App.js
 ```
 const express = require("express");
 const mongoose = require("mongoose");
@@ -51,8 +51,13 @@ mongoose
 const port=process.env.PORT || 5000
 App.listen(port, ()=>console.log(`Server started on port ${port}`))
 ```
-
-
+10. keys.js
+```
+module.exports = {
+  mongoURI: 'mongodb+srv://alanchu:Pa$$w0rd@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
+}
+```
+11. Create model file - Build the API for the Client to talk to the server  
 
 
 
