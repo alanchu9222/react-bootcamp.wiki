@@ -32,5 +32,5 @@
 ```
 
 ## Testing MongoDB 
-* [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)- Atlas
+* [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)
 
