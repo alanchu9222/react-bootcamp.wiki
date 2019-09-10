@@ -2,14 +2,14 @@ MongoDB
 
 
 # DeprecationWarning: current URL string parser is deprecated,
-
+* .connect(db,**{ useNewUrlParser: true,  useUnifiedTopology: true  }**)
 ```
 const express = require("express");
 const mongoose = require("mongoose");
 const App = express();
 const db = require('./config/keys').mongoURI;
 mongoose
-.connect(db,**{ useNewUrlParser: true,  useUnifiedTopology: true  }**)
+.connect(db,{ useNewUrlParser: true,  useUnifiedTopology: true  })
 .then(()=>{console.log("mongo db connected")})
 .catch(err=>console.log(err))
 ```
