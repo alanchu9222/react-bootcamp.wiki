@@ -34,6 +34,7 @@
 8.	Find the Connection string: MongoDB Atlas
 *	Clusters: Connect: Connect Your Application
 *	Connection string is provided in the pop-up screen
+* [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s) - connection string is mentioned at 12:00 mins
 9. keys.js
 ```
 module.exports = {
