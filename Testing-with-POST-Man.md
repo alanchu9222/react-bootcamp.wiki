@@ -14,7 +14,7 @@
 1. Request type: DELETE
 2. Apply the object ID at the end of the URL:
 * http://localhost:5000/api/items/5d772ffda9a99542e4420a5d
-3. Submit
+3. Submit. Expect response: Success= True
 4. Login to the Mongo Atlas - Clusters:Collections: to view database contents
 
 ## Testing - POST Request
