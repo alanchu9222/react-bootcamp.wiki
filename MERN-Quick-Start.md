@@ -1,6 +1,6 @@
 # MERN Quick Start
 
-## Reusable express template 
+## Reusable express template (Back End)
 * Create a project folder
 1.	Create a folder MERN_SHOPPING_LIST
 *	npm init
@@ -90,11 +90,9 @@ router.get('/', (req,res) => {
     .then(items=>res.json(items))
 })
 ```
-## Testing 
-1. Download and install [PostMan](https://www.getpostman.com/downloads/)   
-2. Check that the API server/router is working: GET: http://localhost:5000/api/items - Expect: Status: 200 OK
-3. Check that mongoose is connected: mongodb connected on the terminal
-4. Using chrome browser: GET: http://localhost:5000/api/items gets Empty Array (or a JSON if the API is serving up data) 
+## Front End
+* Create client subfolder
+* npm i -g create-react-app (only for the first time)
 
 ## References
 [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
