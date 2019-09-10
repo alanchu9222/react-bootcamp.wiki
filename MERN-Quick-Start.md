@@ -79,6 +79,13 @@ const routes = require('./routes/api/items')
 // Use routes
 App.use('/api/items', items)
 ```
+* Notice that the route specified in routes/api/items.js - assumes it is preceded with /api/items
+*router.get('/', (req,res) => {
+*    Item.find()
+*    .sort({date:-1})
+*    .then(items=>res.json(items))
+*})
+
 
 ## References
 [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
