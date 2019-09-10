@@ -1,3 +1,5 @@
+* Async-Await [async/await](https://javascript.info/async-await)
+
 * HOC - Higher Order Component [A function that takes a component, and returns another component](https://reactjs.org/docs/higher-order-components.html)
 
 * Promise - has the following structure: .action(arg0, {options}).then(callback).catch(callback)
