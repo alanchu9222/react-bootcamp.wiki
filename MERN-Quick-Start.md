@@ -2,7 +2,7 @@ MERN Quick Start
 
 ## Reusable express template 
 * Create a project folder
-* 
+* npm init
 
 
 
