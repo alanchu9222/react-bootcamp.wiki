@@ -2,7 +2,7 @@
 ## Launching the app
 * server: npm run server
 * client: npm start
-* Update the server package.json to run concurrently
+* Update the server package.json to run concurrently: npm run dev
 ```
   "scripts": {
     "client-install":"npm install --prefix client",
