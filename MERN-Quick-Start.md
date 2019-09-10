@@ -128,7 +128,7 @@ create-react-app .
 ## Build components for Front End
 * npm install bootstrap reactstrap uuid react-transition-group
 * Build AppNavBar and include in top level App component
-
+* Build ShoppingList Component
 
 ## References
 * [MERN Shopping List - Back End](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
