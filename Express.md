@@ -60,3 +60,10 @@ const ItemSchema = new Schema({
 module.exports = Item = mongoose.model("item", ItemSchema);
 
 ```
+
+# config/keys.js
+```
+module.exports = {
+  mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
+}
+```
