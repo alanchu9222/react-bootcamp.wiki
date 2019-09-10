@@ -16,13 +16,17 @@ MERN Quick Start
 *	“start”: “node server.js”
 *  Remove the test script
 
-5.	Create server.js
+5.	Create server.js 
 *	const express = require("express");
 *	const mongoose = require("mongoose");
 *	const bodyParser = require("body-parser");
 *	const App = express();
 *	// Body parser middleware
 *	App.use(bodyParser.json());
+* Notice: **process.env.PORT** is required for Heroku/deployment scenario
+* const port=process.env.PORT || 5000
+* App.listen(port, ()=>console.log(`Server started on port ${port}`))
+
 6.	Create account with mlab/mongoDB atlas
 7.	Login: Clusters:Collections:Add Database
 *	Database: mern_shopping
