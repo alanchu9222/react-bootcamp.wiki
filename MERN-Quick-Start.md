@@ -1,5 +1,12 @@
 MERN Quick Start
 
-## Create reusable express template 
+## Reusable express template 
 * Create a project folder
 * 
+
+
+
+
+
+## References
+[MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
