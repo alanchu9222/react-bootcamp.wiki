@@ -132,4 +132,5 @@ create-react-app .
 
 ## References
 * [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
+* [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
 * [React Express Starter](https://github.com/bradtraversy/react_express_starter)
