@@ -14,3 +14,5 @@
 
 # Redux Example Project
 [Redux Example Project](https://github.com/bradtraversy/mern_shopping_list)
+## Install redux in the client folder
+* npm install redux redux-thunk react-redux
