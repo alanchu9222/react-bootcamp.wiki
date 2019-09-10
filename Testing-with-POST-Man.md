@@ -39,7 +39,7 @@
 ```
 5. Login to the Mongo Atlas - Clusters:Collections: to view database contents
 
-## Testing MongoDB 
+## Testing MongoDB - minimal Express program for connecting to Atlas DB
 * Clusters - Collections - Check that the Database is present - Select collection and look for the documents
 * [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)
 
