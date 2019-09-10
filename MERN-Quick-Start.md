@@ -30,30 +30,7 @@ MERN Quick Start
 8.	Find the Connection string: MongoDB Atlas
 *	Clusters: Connect: Connect Your Application
 *	Connection string is provided in the pop-up screen
-9. App.js
-```
-const express = require("express");
-const mongoose = require("mongoose");
-const bodyParser = require("body-parser");
-const items = require('./routes/api/items')
-
-const App = express();
-
-// Body parser middleware
-App.use(bodyParser.json());
-// DB Config
-const db = require('./config/keys').mongoURI;
-// Connect to Mongo
-mongoose
-.connect(db,{ useNewUrlParser: true,  useUnifiedTopology: true  })
-.then(()=>{console.log("mongo db connected")})
-.catch(err=>console.log(err))
-// Use routes
-App.use('/api/items', items)
-
-const port=process.env.PORT || 5000
-App.listen(port, ()=>console.log(`Server started on port ${port}`))
-```
+9. server.js  [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 10. keys.js
 ```
 module.exports = {
@@ -81,25 +58,7 @@ module.exports = Item = mongoose.model("item", ItemSchema);
 ```
 12. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
 * routes file - use lowercase
-* items.js
-```
-const express = require('express')
-const router = express.Router()
-
-// Item Model
-const Item = require('../../models/Item');
-
-// @route  GET api/items
-// @desc   GET All Items
-// @access Public
-router.get('/', (req,res) => {
-    Item.find()
-    .sort({date:-1})
-    .then(items=>res.json(items))
-})
-
-module.exports = router;
-```
+* items.js [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * App.js
 ```
 const routes = require('./routes/api/items')
