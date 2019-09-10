@@ -1,0 +1,62 @@
+# server.js
+```
+const express = require("express");
+const mongoose = require("mongoose");
+const bodyParser = require("body-parser");
+const items = require('./routes/api/items')
+
+const App = express();
+
+// Body parser middleware
+App.use(bodyParser.json());
+// DB Config
+const db = require('./config/keys').mongoURI;
+// Connect to Mongo
+mongoose
+.connect(db,{ useNewUrlParser: true,  useUnifiedTopology: true  })
+.then(()=>{console.log("mongo db connected")})
+.catch(err=>console.log(err))
+// Use routes
+App.use('/api/items', items)
+
+const port=process.env.PORT || 5000
+App.listen(port, ()=>console.log(`Server started on port ${port}`))
+```
+# routes/api/items.js
+```
+const express = require('express')
+const router = express.Router()
+
+// Item Model
+const Item = require('../../models/Item');
+
+// @route  GET api/items
+// @desc   GET All Items
+// @access Public
+router.get('/', (req,res) => {
+    Item.find()
+    .sort({date:-1})
+    .then(items=>res.json(items))
+})
+
+module.exports = router;
+
+```
+# models/Item.js
+```
+const mongoose = require("mongoose");
+const Schema = mongoose.Schema;
+const ItemSchema = new Schema({
+  name: {
+    type: String,
+    required: true
+  },
+  date: {
+    type: Date,
+    default: Date.now
+  }
+});
+
+module.exports = Item = mongoose.model("item", ItemSchema);
+
+```
