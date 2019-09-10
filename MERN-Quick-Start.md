@@ -98,7 +98,7 @@ npm i -g create-react-app (only for the first time)
 cd client
 create-react-app .
 ```
-* Add proxy to the package.json for the client
+* Add proxy to the package.json for the client: this means that the routes specified in the react app will all reference the proxy as a common baseline url
 ```
   "scripts": {
     "start": "react-scripts start",
