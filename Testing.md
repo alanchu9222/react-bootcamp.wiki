@@ -20,4 +20,13 @@
 "name":"milk"
 }
 ```
- 
+4. Send the POST message. Expected response: 200 OK and 
+ * Select Params to see the response (other options may cause response to be not visible)
+```
+{
+    "_id": "5d772454343858193c5ccd49",
+    "name": "Milk",
+    "date": "2019-09-10T04:19:32.252Z",
+    "__v": 0
+}
+```
