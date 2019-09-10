@@ -30,3 +30,7 @@
     "__v": 0
 }
 ```
+
+## Testing MongoDB 
+* [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)- Atlas
+
