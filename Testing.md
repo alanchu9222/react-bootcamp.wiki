@@ -32,5 +32,6 @@
 ```
 
 ## Testing MongoDB 
+* Clusters - Collections - Check that the Database is present - Select collection and look for the documents
 * [Setting up GOORM IDE with Atlas DB](https://www.youtube.com/watch?v=iJtOoeM_fS8&t=973s)
 
