@@ -40,7 +40,7 @@ Look for Port 3000 URL.
 * at /config/keys.js
 ```
 module.exports = {
-  mongoURI: 'mongodb+srv://alanchu:Pa$$w0rd@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
+  mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
 }
 ```
 * at server.js
