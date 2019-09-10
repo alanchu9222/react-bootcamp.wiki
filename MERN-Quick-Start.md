@@ -92,7 +92,12 @@ router.get('/', (req,res) => {
 ```
 ## Front End
 * Create client subfolder
-* npm i -g create-react-app (only for the first time)
+```
+npm i -g create-react-app (only for the first time)
+cd client
+create-react-app .
+```
+* 
 
 ## References
 [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
