@@ -74,8 +74,4 @@ module.exports = {
 }
 ```
 
-# Express methods
-* use
-* listen
-* get
-* post
+# Express [API](https://expressjs.com/en/api.html)
