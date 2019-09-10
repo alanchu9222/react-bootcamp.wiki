@@ -73,3 +73,9 @@ module.exports = {
   mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
 }
 ```
+
+# Express methods
+* use
+* listen
+* get
+* post
