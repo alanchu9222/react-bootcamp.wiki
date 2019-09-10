@@ -76,7 +76,7 @@ mongoose
 11. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
 * routes file - use lowercase
 * items.js [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
-* App.js
+* Notice that in a MERN full stack app: the App.js is now called "server.js"
 ```
 const routes = require('./routes/api/items')
 ...
