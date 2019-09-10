@@ -1,3 +1,9 @@
+# structure
+* server.js
+* /config/keys.js
+* /models/Item.js
+* /routes/api/items.js
+
 # server.js
 ```
 const express = require("express");
