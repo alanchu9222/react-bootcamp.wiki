@@ -98,7 +98,16 @@ npm i -g create-react-app (only for the first time)
 cd client
 create-react-app .
 ```
-* 
+* Add proxy to the package.json for the client
+```
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "proxy":"http://localhost:5000",
+```
 
 ## References
 * [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
