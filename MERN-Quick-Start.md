@@ -1,4 +1,4 @@
-MERN Quick Start
+# MERN Quick Start
 
 ## Reusable express template 
 * Create a project folder
@@ -87,5 +87,11 @@ router.get('/', (req,res) => {
     .then(items=>res.json(items))
 })
 ```
+## Testing 
+1. Download and install [PostMan](https://www.getpostman.com/downloads/)   
+2. Check that the API server/router is working: GET: http://localhost:5000/api/items - Expect: Status: 200 OK
+3. Check that mongoose is connected: mongodb connected on the terminal
+
+
 ## References
 [MERN Shopping List](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
