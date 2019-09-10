@@ -47,3 +47,11 @@ module.exports = {
 ```
 const db = require('./config/keys').mongoURI;
 ```
+# Using Promise for connecting to MongoDB
+```
+mongoose
+.connect(db)
+.then(()=>{console.log("mongo db connected")})
+.catch(err=>console.log(err))
+
+```
