@@ -34,14 +34,13 @@ MERN Quick Start
 8.	Find the Connection string: MongoDB Atlas
 *	Clusters: Connect: Connect Your Application
 *	Connection string is provided in the pop-up screen
-9. server.js  [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
-10. keys.js
+9. keys.js
 ```
 module.exports = {
   mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
 }
 ```
-11. Create model file - Build the API for the Client to talk to the server  
+10. Create model file - Build the API for the Client to talk to the server  
 * Use Capital to name the Models 
 * Use all lowercase to name the project folders 
 ```
@@ -70,7 +69,7 @@ mongoose
 .then(()=>{console.log("mongo db connected")})
 .catch(err=>console.log(err))
 ```
-12. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
+11. Create routes/api/items.js for handling the API  - Build the API for the Client to talk to the server  
 * routes file - use lowercase
 * items.js [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * App.js
