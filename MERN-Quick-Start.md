@@ -58,6 +58,9 @@ module.exports = {
 }
 ```
 11. Create model file - Build the API for the Client to talk to the server  
+* Use Capital to name the Models 
+* Use all lowercase to name the project folders 
+
 
 
 
