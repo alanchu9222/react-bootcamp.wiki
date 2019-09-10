@@ -16,7 +16,7 @@ MERN Quick Start
 *	“start”: “node server.js”
 *  Remove the test script
 
-5.	Create server.js 
+5.	Create server.js [Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 *	const express = require("express");
 *	const mongoose = require("mongoose");
 *	const bodyParser = require("body-parser");
