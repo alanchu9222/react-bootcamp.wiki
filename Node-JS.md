@@ -35,3 +35,15 @@ Look for Port 3000 URL.
 ## Workflow with GOORM IDE
 * Run Mongo server: mongod
 * Run the node express app: node app.js
+
+# Importing an API key
+* at /config/keys.js
+```
+module.exports = {
+  mongoURI: 'mongodb+srv://alanchu:Pa$$w0rd@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority' 
+}
+```
+* at server.js
+```
+const db = require('./config/keys').mongoURI;
+```
