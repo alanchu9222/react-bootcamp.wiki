@@ -1,5 +1,5 @@
 
-* Passing id in a clickHandler
+* Passing id to a clickHandler
 
 ```
             {items.map(({ id, name }) => (
