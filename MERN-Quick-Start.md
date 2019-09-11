@@ -148,10 +148,23 @@ create-react-app .
 * types.js
 * itemActions.js
 ### Quick integration check (trigger from React Component: ShoppingList.js)
-* import {connect} from 'react-redux'
-* import {getItems} from '../actions/itemActions'
-*
-
+```
+import { connect } from 'react-redux';
+import { getItems, deleteItem } from '../actions/itemActions';
+...
+// export default ShoppingList;
+const mapStateToProps = state => ({
+  item: state.item,
+});
+export default connect(
+  mapStateToProps, { getItems }
+)(ShoppingList);
+```
+* **Note: when an action is brought in from Redux: it is treated as a prop in the component**
+* Note: the component no longer has a state object: it now relies on Redux to hold the state. 
+* Note: Within the component it has a prop with the same name as the state in redux store
+* Example: This component now has the props: getItem() from Redux and item (mapped from Redux)
+* 
 ## References
 * [MERN Shopping List - Back End](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
