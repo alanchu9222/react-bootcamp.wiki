@@ -130,6 +130,28 @@ create-react-app .
 * Build AppNavBar and include in top level App component
 * Build ShoppingList Component
 
+## Add Redux To The Front End
+* At the client folder: npm install i redux react-redux redux-thunk
+* Note: redux-thunk: a different way to dispatch actions to the reducer when making async calls to the server
+### Create store.js at the root client folder. (Boilerplate)
+* Note: applyMiddleware is for thunk. An array called middleWare is created to store all middlewares used (e.g. thunk)
+* Note: createStore had three input arguments: root reducer, initial state, the middleware
+### Import provider: App.js (Refer Boilerplate)
+* import provider from react-redux
+* import store 
+* Insert <Provider store={store}></Provider>
+
+### Create reducers folder (refer Boilerplate) 
+* index.js - contains combineReducer 
+* itemReducer.js - the state is contained here - all the actions are listed here.
+### Create actions folder (refer Boilerplate)
+* types.js
+* itemActions.js
+### Quick integration check (trigger from React Component: ShoppingList.js)
+* import {connect} from 'react-redux'
+* import {getItems} from '../actions/itemActions'
+*
+
 ## References
 * [MERN Shopping List - Back End](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
