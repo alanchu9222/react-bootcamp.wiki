@@ -135,5 +135,5 @@ create-react-app .
 * [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
 * [MERN- Shopping list with no Redux](https://youtu.be/R54neaLznFA)
 * [MERN- Shopping List](https://github.com/bradtraversy/mern_shopping_list)
-
+* [MERN - Redux -Shopping List](https://www.youtube.com/watch?v=iI5h4-pChho&t=179s)
 * [React Express Starter](https://github.com/bradtraversy/react_express_starter)
