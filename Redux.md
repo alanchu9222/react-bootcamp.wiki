@@ -39,4 +39,6 @@
 * npm install redux redux-thunk react-redux
 
 # Reference
-[Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM)
+
+[Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM) 
+* Start at 22:00 mins
