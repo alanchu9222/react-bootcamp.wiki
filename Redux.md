@@ -82,7 +82,7 @@ export default function (state=initialState, action) {
 export const FETCH_POSTS="FETCH_POSTS"
 export const NEW_POSTS="NEW_POSTS"
 ```
-* create file: actions/postAction.js (Example Action)
+* create file: actions/postActions.js (Example Action)
 ```
 import {FETCH_POSTS, NEW_POSTS} from './types'
 
