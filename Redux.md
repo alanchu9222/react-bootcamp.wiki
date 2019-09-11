@@ -1,5 +1,5 @@
 **Store**
-* Stores the state of the React Application
+* Stores the state of React Components
 * Receives an Action from the Action Creator
 * Sends the action and associated current state to the Reducer 
 
@@ -8,7 +8,7 @@
 * Gets requests from the store to determine a new state
 
 **Action Creator**
-* Receives a state change request from React Application
+* Receives a state change request from React Component
 * Dispatches an Action to the Store
 
 **Hooks**
