@@ -169,6 +169,10 @@ export default connect(
     this.props.getItems();
   } 
 ```
+### Connect from Redux - pattern
+* import { connect } from 'react-redux';
+* export default connect(  mapStateToProps, { getItems } )(ShoppingList);
+
 ### The process flow for an action
 * Component calls the an action: e.g. getItems
 * The action type is identified from the types listed
