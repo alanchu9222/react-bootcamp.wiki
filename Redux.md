@@ -56,6 +56,7 @@ export default combineReducers({
 })
 ```
 * create file: reducers/postReducer.js (Example Reducer)
+* **initialState: items[] and item {} are state information loaded into the store**
 * Note that the action.type and action.payload corresponds to the specification in the **postActions.js**
 ```
 import {FETCH_POSTS, NEW_POSTS} from '../actions/types'
