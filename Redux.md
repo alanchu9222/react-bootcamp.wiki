@@ -34,7 +34,7 @@ class App extends React.Component {
   }
 }
 ```
-* create store.js
+* create store.js - BOILER PLATE
 ```
 import {provider} from 'react-redux';
 import {createStore, applyMiddleware} from 'redux';
@@ -44,7 +44,7 @@ const middleware=[thunk]
 const store = createStore(rootReducer,initialState,applyMiddleware(...middleware))
 export default store;
 ```
-* create folder reducers
+* create folder reducers - BOILER PLATE
 * create file: reducers/index.js
 ```
 import {combineReducers} from 'redux'
