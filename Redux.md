@@ -3,6 +3,7 @@
 * Receives an Action from the Action Creator
 * Sends the action and associated current state to the Reducer 
 * State is immutable (cannot be modified) - It is recreated by the reducer
+* Only way to change the store is via an action from Action Creator
 
 **Reducer**
 * Pure function
@@ -14,12 +15,64 @@
 * Dispatches an Action to the Store
 
 **Usage Example**
-* 
-* 
-* 
-* 
+* App.js
+```
+import store from './store'
+...
+class App extends React.Component {
+  render() {
+    return (
+      <Provider store = {store}>
+        ...
+      </Provider>
+    )
+  }
+}
+```
+* create store.js
+```
+import {provider} from 'react-redux';
+import {createStore, applyMiddleware} from 'redux';
+import {thunk} from 'thunk'
+const initialState={}
+const middleware=[thunk]
+const store = createStore(rootReducer,initialState,applyMiddleware(...middleware))
+export default store;
+```
+* create folder reducers
+* create file: reducers/index.js
+```
+import {combineReducers} from 'redux'
+import postReducer from './postReducer'
 
+export default combineReducers({
+  posts: postReducer
+})
+```
+* create file: reducers/postReducer.js (Example Reducer)
+```
+import {FETCH_POSTS, NEW_POSTS} from '../actions/types'
+const initialState = {
+  items:[],
+  item:{}
+}
 
+export default function (state=initialState, action) {
+  switch(action.type) {
+    case FETCH_POSTS:
+    case NEW_POST:
+    default:
+       return state;
+  }
+}
+```
+* create folder actions
+* create file: actions/types.js (Example Actions)
+```
+export const FETCH_POSTS="FETCH_POSTS"
+export const NEW_POSTS="NEW_POSTS"
+
+```
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
