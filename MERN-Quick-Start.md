@@ -164,7 +164,17 @@ export default connect(
 * Note: the component no longer has a state object: it now relies on Redux to hold the state. 
 * Note: A state in redux store is now mapped to a prop in the component: e.g. this.prop.item = state.item
 * Example: This component now has the props mapped to Redux: getItem() from Redux and item (mapped from Redux)
-
+```
+  componentDidMount() {
+    this.props.getItems();
+  } 
+```
+### The process flow for an action
+* Component calls the an action: e.g. getItems
+* The action type is identified from the types listed
+* The action is passed to the reducer for that component
+* State information is returned by the reducer to the component
+* Use Redux Chrome extension - Select State TAB on RHS panel to view state information
 ## References
 * [MERN Shopping List - Back End](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
