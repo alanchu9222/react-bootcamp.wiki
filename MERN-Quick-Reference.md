@@ -169,7 +169,7 @@ export default connect(
     this.props.getItems();
   } 
 ```
-### Connect from Redux - pattern
+### Connect React Component to Redux - pattern
 * import { connect } from 'react-redux';
 * export default connect(  mapStateToProps, { action1, action2, action3 } )(ShoppingList);
 * Actions are mapped to the component as props. Call using: this.props.action()
