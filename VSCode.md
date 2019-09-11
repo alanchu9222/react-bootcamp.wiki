@@ -1,5 +1,8 @@
 **Multiple cursors**
 [ctrl][alt][down]
+**Format the code**
+[ctrl][kf][kd]
+
 
 
 # Extensions Installed
