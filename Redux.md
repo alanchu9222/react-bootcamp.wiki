@@ -19,7 +19,7 @@
 *
 *
 
-# Usage Example - Getting JSON data external API and loading the data to the Store
+# Usage Example - Getting JSON data from external API and loading the response to the Store
 
 * App.js
 ```
