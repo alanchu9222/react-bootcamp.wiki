@@ -55,6 +55,7 @@ export default combineReducers({
 })
 ```
 * create file: reducers/postReducer.js (Example Reducer)
+* Note that the action.type and action.payload corresponds to the specification in the reducer
 ```
 import {FETCH_POSTS, NEW_POSTS} from '../actions/types'
 const initialState = {
@@ -65,6 +66,10 @@ const initialState = {
 export default function (state=initialState, action) {
   switch(action.type) {
     case FETCH_POSTS:
+        return {
+            ...state,
+            items: action.payload
+        }
     case NEW_POST:
     default:
        return state;
@@ -106,6 +111,25 @@ export const fetchPosts = () => dispatch => {
   );
 }
 ```
+* Update the React Component: components/post.js (Example React Component)
+```
+import {connect} from 'react-redux'
+import {fetchPosts} from '../actions/postActions'
+...
+export default connect(null, {fetchPosts})(Posts)
+```
+* Notice the old format was 
+```
+export default Posts
+```
+* Example call to trigger an Action below: components/post.js
+```
+componentWillMount(){
+this.props.fetchPosts();
+}
+``` 
+
+
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
