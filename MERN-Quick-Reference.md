@@ -186,7 +186,7 @@ export const deleteItem = id => {
 ```
 ### The process flow for an action
 * Component calls the an action: e.g. getItems
-* The action type is identified from the types listed
+* The action type is identified from the types listed (src/actions/types.js)
 * The action creator returns the TYPE and the PAYLOAD to the Reducer
 * The reducer selects the function for the TYPE, and uses the PAYLOAD to update/return state information
 * Note: Debug with Redux Chrome extension - Select State TAB on RHS panel to view state information
