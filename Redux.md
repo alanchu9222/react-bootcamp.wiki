@@ -21,7 +21,7 @@
 
 # Usage Example - Getting JSON data from external API and loading the response to the Store
 
-* App.js
+## App.js
 ```
 import store from './store'
 ...
@@ -35,7 +35,7 @@ class App extends React.Component {
   }
 }
 ```
-* create store.js - BOILER PLATE
+## create store.js - BOILER PLATE
 ```
 import {provider} from 'react-redux';
 import {createStore, applyMiddleware} from 'redux';
@@ -45,7 +45,7 @@ const middleware=[thunk]
 const store = createStore(rootReducer,initialState,applyMiddleware(...middleware))
 export default store;
 ```
-* create folder reducers - BOILER PLATE
+## create folder reducers - BOILER PLATE
 * create file: reducers/index.js
 ```
 import {combineReducers} from 'redux'
@@ -55,7 +55,7 @@ export default combineReducers({
   posts: postReducer
 })
 ```
-* create file: reducers/postReducer.js (Example Reducer)
+## create file: reducers/postReducer.js (Example Reducer)
 * **initialState: items[] and item {} are state information loaded into the store**
 * Note that the action.type and action.payload corresponds to the specification in the **postActions.js**
 ```
@@ -78,13 +78,13 @@ export default function (state=initialState, action) {
   }
 }
 ```
-* create folder actions
+## create folder actions
 * create file: actions/types.js (Example Action Types)
 ```
 export const FETCH_POSTS="FETCH_POSTS"
 export const NEW_POSTS="NEW_POSTS"
 ```
-* create file: actions/**postActions.js** (Example Action)
+## create file: actions/**postActions.js** (Example Action)
 ```
 import {FETCH_POSTS, NEW_POSTS} from './types'
 
@@ -113,7 +113,7 @@ export const fetchPosts = () => dispatch => {
   );
 }
 ```
-* Update the React Component: components/post.js (Example React Component)
+## Update the React Component: components/post.js (Example React Component)
 ```
 import {connect} from 'react-redux'
 import {fetchPosts} from '../actions/postActions'
