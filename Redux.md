@@ -55,7 +55,7 @@ export default combineReducers({
 })
 ```
 * create file: reducers/postReducer.js (Example Reducer)
-* Note that the action.type and action.payload corresponds to the specification in the reducer
+* Note that the action.type and action.payload corresponds to the specification in the **postActions.js**
 ```
 import {FETCH_POSTS, NEW_POSTS} from '../actions/types'
 const initialState = {
@@ -82,7 +82,7 @@ export default function (state=initialState, action) {
 export const FETCH_POSTS="FETCH_POSTS"
 export const NEW_POSTS="NEW_POSTS"
 ```
-* create file: actions/postActions.js (Example Action)
+* create file: actions/**postActions.js** (Example Action)
 ```
 import {FETCH_POSTS, NEW_POSTS} from './types'
 
