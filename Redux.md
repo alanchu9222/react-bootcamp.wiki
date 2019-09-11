@@ -16,8 +16,6 @@
 
 **Thunk**
 * Allows call to dispatch directly so that it can be used for async requests
-*
-*
 
 # Usage Example - Getting JSON data from external API and loading the response to the Store
 
