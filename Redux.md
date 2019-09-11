@@ -118,7 +118,7 @@ export const fetchPosts = () => dispatch => {
 import {connect} from 'react-redux'
 import {fetchPosts} from '../actions/postActions'
 ...
-export default connect(null, {fetchPosts})(Posts)
+export default connect(mapStateToProps, {fetchPosts})(Posts)
 ```
 * Notice the old format was 
 ```
@@ -131,7 +131,97 @@ this.props.fetchPosts();
 }
 ``` 
 * Note: Action Creator is a prop of the component
-* Note: 
+### Map the state in Redux into prop of the React Component: components/post.js
+*** Note that prop = posts is declared in the Root Reducer**
+*** Note that state = posts is declared in the Root Reducer**
+
+```
+const mapStateToProps = state => ({
+  posts: state.posts.items
+})
+```
+* Use the prop within components/post.js
+```
+this.props.posts.map(...)
+```
+
+## Adding [Prop-types](https://blog.logrocket.com/validating-react-component-props-with-prop-types-ef14b29963fc/)
+### React Component: components/post.js
+
+```
+import PropTypes from 'prop-types'
+...
+Posts.propTypes={
+fetchPosts: PropTypes.func.isRequired,
+posts: PropTypes.array.isRequired
+}
+```
+## Creating the second action
+
+### Update file: actions/postActions.js (Example Action for NEW_POST)
+```
+export const createPosts = (postData) => dispatch => {
+    fetch(https://jsonplaceholder.typicode.com.posts, {
+        method: 'POST',
+        headers: headers: { 'content-type':'application/json'},
+        body: JSON.stringify(postData)
+    })
+    .then(res=>res.json())
+    .then(post=>dispatch({
+       type: NEW_POST,
+       payload: post
+    })
+  );
+}
+```
+### Update file: actions/postReducer.js (Example Action Reducer for NEW_POST)
+```
+export default function (state=initialState, action) {
+  switch(action.type) {
+    case FETCH_POSTS:
+        return {
+            ...state,
+            items: action.payload
+        }
+    case NEW_POST:
+        return {
+            ...state,
+            item: action.payload
+        }
+    default:
+       return state;
+  }
+}
+```
+### Update file: components/postForms.js (Example React Component to trigger NEW_POST)
+```
+import {connect} from 'react-redux'
+import PropTypes from 'prop-types'
+import CreatePost from '../actions/postActions'
+...
+
+this.props.createPost(post)
+
+...
+export default connect(null, {createPost})(PostForm)
+
+```
+### Update file: components/posts.js (Example React Component to consume NEW_POST)
+```
+...
+this.props.posts.unshift(nextProps.newPost)
+...
+PostForm.propTypes={
+createPost: PropTypes.func.isRequired,
+post: PropTypes.array.isRequired,
+newPost: PropTypes.object
+}
+const mapStateToProps = state => ({
+  posts: state.posts.items,
+  newPost: state.posts.item
+})
+
+```
 
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
