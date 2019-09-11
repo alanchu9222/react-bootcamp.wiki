@@ -19,7 +19,8 @@
 *
 *
 
-**Usage Example**
+# Usage Example - Getting JSON data external API and loading the data to the Store
+
 * App.js
 ```
 import store from './store'
