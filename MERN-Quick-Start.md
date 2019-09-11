@@ -171,7 +171,7 @@ export default connect(
 ```
 ### Connect from Redux - pattern
 * import { connect } from 'react-redux';
-* export default connect(  mapStateToProps, { getItems } )(ShoppingList);
+* export default connect(  mapStateToProps, { action1, action2, action3 } )(ShoppingList);
 
 ### The process flow for an action
 * Component calls the an action: e.g. getItems
