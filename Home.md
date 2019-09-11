@@ -28,7 +28,8 @@
 * [@media Rules](https://github.com/alanchu9222/react-bootcamp/wiki/@Media-Rules)
 * [MERN Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
 * [Express Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
-**Miscellaneous**
+##Miscellaneous
+*
 [Testing with Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
 [ES6](https://github.com/alanchu9222/react-bootcamp/wiki/ES6)
 [Chrome Extensions](https://github.com/alanchu9222/react-bootcamp/wiki/ChromeSetup)
