@@ -190,6 +190,12 @@ export const deleteItem = id => {
 * The action creator returns the TYPE and the PAYLOAD to the Reducer
 * The reducer selects the function for the TYPE, and uses the PAYLOAD to update/return state information
 * Note: Debug with Redux Chrome extension - Select State TAB on RHS panel to view state information
+
+## Connecting The Back End - with REDUX
+
+## Deployment
+
+
 ## References
 * [MERN Shopping List - Back End](https://www.youtube.com/watch?v=5yTazHkDR4o&list=PLillGF-RfqbbiTGgA77tGO426V3hRF9iE&index=2)
 * [MERN- Setup concurrent load and Install React Strap](https://youtu.be/R54neaLznFA)
