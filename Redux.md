@@ -130,7 +130,8 @@ componentWillMount(){
 this.props.fetchPosts();
 }
 ``` 
-
+* Note: Action Creator is a prop of the component
+* Note: 
 
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
