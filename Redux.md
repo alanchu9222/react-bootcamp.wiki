@@ -33,7 +33,7 @@ class App extends React.Component {
   }
 }
 ```
-## create store.js - BOILER PLATE
+## create store.js - BOILER PLATE (same folder as App.js)
 ```
 import {provider} from 'react-redux';
 import {createStore, applyMiddleware} from 'redux';
