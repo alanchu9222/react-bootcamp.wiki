@@ -11,6 +11,7 @@
 * Receives a state change request from React Application
 * Dispatches an Action to the Store
 
+**Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
 **Patterns**
