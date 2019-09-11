@@ -2,8 +2,10 @@
 * Stores the state of React Components
 * Receives an Action from the Action Creator
 * Sends the action and associated current state to the Reducer 
+* State is immutable (cannot be modified) - It is recreated by the reducer
 
 **Reducer**
+* Pure function
 * Takes the current state and action: and returns the new state to the store
 * Gets requests from the store to determine a new state
 
