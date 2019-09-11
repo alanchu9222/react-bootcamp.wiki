@@ -172,8 +172,8 @@ export default connect(
 ### Connect from Redux - pattern
 * import { connect } from 'react-redux';
 * export default connect(  mapStateToProps, { action1, action2, action3 } )(ShoppingList);
-* Actions are organised in the src/actions folder: example: itemActions()
 * Actions are mapped to the component as props. Call using: this.props.action()
+* Actions are organised in the src/actions folder: example: itemActions()
 ```
 import { GET_ITEMS, ADD_ITEM, DELETE_ITEM, ITEMS_LOADING } from "./types";
 export const getItems = () => {
