@@ -26,7 +26,7 @@
 * [Glossary](https://github.com/alanchu9222/react-bootcamp/wiki/Glossary)
 * [npm packages](https://github.com/alanchu9222/react-bootcamp/wiki/Npm-Packages)
 * [@media Rules](https://github.com/alanchu9222/react-bootcamp/wiki/@Media-Rules)
-* [MERN Quick Start](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Start)
+* [MERN Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
 * [Express Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * [Testing with Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
 * [ES6](https://github.com/alanchu9222/react-bootcamp/wiki/ES6)
