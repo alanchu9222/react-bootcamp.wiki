@@ -14,6 +14,11 @@
 * Receives a state change request from React Component
 * Dispatches an Action to the Store
 
+**Thunk**
+* Allows call to dispatch directly so that it can be used for async requests
+*
+*
+
 **Usage Example**
 * App.js
 ```
@@ -67,11 +72,39 @@ export default function (state=initialState, action) {
 }
 ```
 * create folder actions
-* create file: actions/types.js (Example Actions)
+* create file: actions/types.js (Example Action Types)
 ```
 export const FETCH_POSTS="FETCH_POSTS"
 export const NEW_POSTS="NEW_POSTS"
+```
+* create file: actions/postAction.js (Example Action)
+```
+import {FETCH_POSTS, NEW_POSTS} from './types'
 
+export function fetchPosts() {
+  return function(dispatch){
+    fetch(https://jsonplaceholder.typicode.com.posts)
+    .then(res=>res.json())
+    .then(posts=>dispatch({
+       type: FETCH_POSTS,
+       payload: posts
+    }));
+  }
+}
+```
+* ES6 version
+```
+import {FETCH_POSTS, NEW_POSTS} from './types'
+
+export const fetchPosts = () => dispatch => {
+    fetch(https://jsonplaceholder.typicode.com.posts)
+    .then(res=>res.json())
+    .then(posts=>dispatch({
+       type: FETCH_POSTS,
+       payload: posts
+    })
+  );
+}
 ```
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
