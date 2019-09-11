@@ -1,4 +1,3 @@
-# MERN Quick Start
 ## Launching the app
 * server: npm run server
 * client: npm start
