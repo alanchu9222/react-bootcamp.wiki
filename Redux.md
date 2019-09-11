@@ -13,6 +13,13 @@
 * Receives a state change request from React Component
 * Dispatches an Action to the Store
 
+**Usage Example**
+* 
+* 
+* 
+* 
+
+
 **Hooks**
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
@@ -30,3 +37,6 @@
 [Redux Example Project](https://github.com/bradtraversy/mern_shopping_list)
 ## Install redux in the client folder
 * npm install redux redux-thunk react-redux
+
+# Reference
+[Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM)
