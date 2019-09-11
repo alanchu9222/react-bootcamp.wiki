@@ -1,1 +1,1 @@
-Destructuring - [...](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
+Destructuring & the spread operator [Ref1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) [Ref2](https://codeburst.io/a-simple-guide-to-destructuring-and-es6-spread-operator-e02212af5831)
