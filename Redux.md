@@ -46,7 +46,7 @@ const store = createStore(rootReducer,initialState,applyMiddleware(...middleware
 export default store;
 ```
 ## create folder reducers - BOILER PLATE
-* create file: reducers/index.js
+### create file: reducers/index.js
 ```
 import {combineReducers} from 'redux'
 import postReducer from './postReducer'
@@ -55,7 +55,7 @@ export default combineReducers({
   posts: postReducer
 })
 ```
-* create file: reducers/postReducer.js (Example Reducer)
+### create file: reducers/postReducer.js (Example Reducer)
 * **initialState: items[] and item {} are state information loaded into the store**
 * Note that the action.type and action.payload corresponds to the specification in the **postActions.js**
 ```
@@ -79,12 +79,12 @@ export default function (state=initialState, action) {
 }
 ```
 ## create folder actions
-* create file: actions/types.js (Example Action Types)
+### create file: actions/types.js (Example Action Types)
 ```
 export const FETCH_POSTS="FETCH_POSTS"
 export const NEW_POSTS="NEW_POSTS"
 ```
-* create file: actions/**postActions.js** (Example Action)
+### create file: actions/**postActions.js** (Example Action)
 ```
 import {FETCH_POSTS, NEW_POSTS} from './types'
 
@@ -124,7 +124,7 @@ export default connect(null, {fetchPosts})(Posts)
 ```
 export default Posts
 ```
-* Example call to trigger an Action below: components/post.js
+### Example call to trigger an Action below: components/post.js
 ```
 componentWillMount(){
 this.props.fetchPosts();
