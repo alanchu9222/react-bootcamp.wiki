@@ -3,6 +3,57 @@
 * Scroll down to find the Delete button
 * Enter App name to confirm
 
+# Remote command line instructions for heroku
+```
+C:\work\react-bootcamp\15_FOOD_TRUCK>heroku run ls
+Running ls on ⬢ blooming-mountain-61595... up, run.9773 (Free)
+Readme.txt     app.js      models        package-lock.json  public  seed.js       views
+Readme_v2.txt  middleware  node_modules  package.json       routes  seed_colt.js  yelp_v12.zip  
+```
+# Deploying Node express Application to Heroku
+* git init / git add . /git commit .
+```
+heroku create
+Creating app... done, ⬢ blooming-mountain-61595
+https://blooming-mountain-61595.herokuapp.com/ | https://git.heroku.com/blooming-mountain-61595.git
+```
+* Add the start script to package.json
+```
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+```
+# Changing Mongo Server from localhost to cloud MongoDB Atlas
+* Find the Connection string: MongoDB Atlas
+```
+Clusters: Connect: Connect Your Application
+Connection string is provided in the pop-up screen
+FILL IN THE <username> <password> <database_name>
+Example: database_name = mern_shopping
+mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/<database_name>?retryWrites=true&w=majority
+```
+* Replace the reference to localhost in App.js
+```
+//mongoose.connect('mongodb://localhost:27017/yelp_camp_v3', { useNewUrlParser: true });
+mongoose.connect('mongoURI: 'mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/<appname>?retryWrites=true&w=majority' , { useNewUrlParser: true });
+
+```
+* Use environment variable process.env.PORT for port number
+```
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`Our app is running on port ${ PORT }`);
+});
+```
+* Test on local machine: node app.js
+* Inspect the result: https://localhost:3000
+* git add App.js
+* git commit .
+* git push heroku master
+
+
+
 # Deploying MERN Application to Heroku
 * client/package.json refers to a build script that handles building of the React Application
 * cd client
