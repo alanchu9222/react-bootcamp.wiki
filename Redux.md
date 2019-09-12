@@ -82,6 +82,7 @@ export const clearRepos = () => ({
 
 **Combine Reducer**
 * [Combine Reducers](https://redux.js.org/api/combinereducers) and how the state information in the application is organized
+* Each component has a block of state: E.g. below, the each has its own set of states: potato and tomato
 ```
 rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
 // This would produce the following state object
