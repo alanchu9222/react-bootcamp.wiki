@@ -11,6 +11,7 @@ Readme.txt     app.js      models        package-lock.json  public  seed.js     
 Readme_v2.txt  middleware  node_modules  package.json       routes  seed_colt.js  yelp_v12.zip  
 ```
 # Deploying Node express Application to Heroku
+* Check that it works on localhost: node App.js
 * git init / git add . /git commit .
 ```
 heroku create
