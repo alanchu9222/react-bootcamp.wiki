@@ -9,3 +9,14 @@ function todoApp(state = initialState, action) {
 * Destructuring & the spread operator [Ref1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) [Ref2](https://codeburst.io/a-simple-guide-to-destructuring-and-es6-spread-operator-e02212af5831)
 
 * Using the [Object Spread Operator In Redux](https://redux.js.org/recipes/using-object-spread-operator)
+```
+    case GET_ITEMS:
+      return {
+        ...state
+      };
+    case DELETE_ITEM:
+      return {
+        ...state,
+        items: state.items.filter(item => item.id !== action.payload)
+      };
+```
