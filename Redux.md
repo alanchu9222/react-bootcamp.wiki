@@ -31,6 +31,46 @@
 
 **Thunk**
 * Allows call to dispatch directly so that it can be used for async requests
+* [make asynchronous calls in the “Redux way”.](https://blog.tylerbuchea.com/super-simple-redux-thunk-example/)
+* At store.js
+```
+import { createStore, applyMiddleware, compose } from 'redux';
+...
+const store = createStore(
+  rootReducer,
+  initialState,
+  applyMiddleware(thunk)
+);
+```
+* At the itemActions.js (we perform the asynchronous process before submitting an ACTION to the REDUCER)
+```
+export const getRepos = username => async dispatch => {
+  try {
+    const url = `https://api.github.com/users/${username}/repos?sort=updated`;
+    const response = await fetch(url)
+    const responseBody = await response.json();
+    dispatch(addRepos(responseBody));
+  } catch (error) {
+    console.error(error);
+    dispatch(clearRepos());
+  }
+}
+```
+* Notice the applyMiddleware(thunk) call. This tells redux to accept and execute functions as return values. Redux usually only accepts objects like { type: 'ADD_THINGS', things: ['list', 'of', 'things'] }.
+
+* But now that you've applied the Redux Thunk middleware you can return a function. 
+* The middleware checks if the action return is an object our function if it's a function it will execute the function and inject a callback function called dispatch. This way you can start an asynchronous task and then use the dispatch callback to return a regular redux object action some time in the future. 
+* Dispatch will call a functio that sends an Action to the Reducer
+```
+export const addRepos = repos => ({
+  type: 'ADD_REPOS',
+  repos,
+});
+
+export const clearRepos = () => ({ 
+  type: 'CLEAR_REPOS' 
+});
+```
 
 **Combine Reducer**
 * [Combine Reducers](https://redux.js.org/api/combinereducers) and how the state information in the application is organized
