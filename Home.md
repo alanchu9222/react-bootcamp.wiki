@@ -37,4 +37,5 @@
 @ [Snippets](https://github.com/alanchu9222/react-bootcamp/wiki/Snippets)
 @ [NPM](https://github.com/alanchu9222/react-bootcamp/wiki/Npm)
 @ [Goorm IDE](https://github.com/alanchu9222/react-bootcamp/wiki/Goorm)
-@ [Next] (https://medium.com/@vilvaathiban/nextjs-convert-client-side-react-app-to-server-side-rendering-in-5-mins-2106ad69f5a5) 
+@
+[Next](https://medium.com/@vilvaathiban/nextjs-convert-client-side-react-app-to-server-side-rendering-in-5-mins-2106ad69f5a5)
