@@ -1,4 +1,17 @@
 ES-2015
+* Template strings
+```
+  axios
+    .delete(`/api/items/${id}`)
+    .then(res =>
+      dispatch({
+        type: DELETE_ITEM,
+        payload: id
+      })
+    )
+
+```
+
 * Set initial state in redux reducer using default argument assignment. [Example](https://redux.js.org/basics/reducers)
 ```
 function todoApp(state = initialState, action) {
