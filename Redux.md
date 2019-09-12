@@ -19,7 +19,7 @@
       };
 ```
 * Core idea: never mutate the state: the state cannot be changed (immutable). 
-* With no ES6: Object.assign() is used to create a new copy of the state 
+* With no ES6: Object.assign() is used to create a new copy of the state (New state is returned by the reducer)
 * E.g.[Object.assign(target, ...sources)](https://appdividend.com/2018/12/27/javascript-object-assign-example-object-assign-tutorial/)
 * E.g.in Redux: Object.assign({}, state, {visibilityFilter: action.filter})
 * With ES6 the above equivalent is:  { ...state, visibilityFilter: action.filter } 
