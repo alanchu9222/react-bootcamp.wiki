@@ -43,6 +43,7 @@ const store = createStore(
 );
 ```
 * At the itemActions.js (we perform the asynchronous process before submitting an ACTION to the REDUCER)
+* Pass dispatch in as an argument, and use dispatch to create and Action
 ```
 export const getRepos = username => async dispatch => {
   try {
