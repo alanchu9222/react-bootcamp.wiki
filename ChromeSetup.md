@@ -1,3 +1,6 @@
+* Chrome Console
+[CTRL][SHIFT] [J]
+
 * Redux Chrome Extension - No Store Found
 Modify the store from setting below
 ```
