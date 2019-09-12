@@ -1,1 +1,9 @@
-Destructuring & the spread operator [Ref1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) [Ref2](https://codeburst.io/a-simple-guide-to-destructuring-and-es6-spread-operator-e02212af5831)
+* Set initial state. [Example](https://redux.js.org/basics/reducers)
+```
+function todoApp(state = initialState, action) {
+  // For now, don't handle any actions
+  // and just return the state given to us.
+  return state
+}
+```
+* Destructuring & the spread operator [Ref1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) [Ref2](https://codeburst.io/a-simple-guide-to-destructuring-and-es6-spread-operator-e02212af5831)
