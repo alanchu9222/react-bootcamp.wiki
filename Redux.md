@@ -32,6 +32,21 @@
 **Thunk**
 * Allows call to dispatch directly so that it can be used for async requests
 
+**Combine Reducer**
+* [Combine Reducers](https://redux.js.org/api/combinereducers) and how the state information in the application is organized
+```
+rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
+// This would produce the following state object
+{
+  potato: {
+    // ... potatoes, and other state managed by the potatoReducer ...
+  },
+  tomato: {
+    // ... tomatoes, and other state managed by the tomatoReducer, maybe some nice sauce? ...
+  }
+}
+```
+
 **Connect**
 * The connect() function connects a React component to a Redux * store.
 * It provides its connected component with the pieces of the data it needs from the store, and the functions it can use to dispatch actions to the store.
