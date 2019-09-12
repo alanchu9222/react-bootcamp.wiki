@@ -22,6 +22,10 @@ fetch('http://example.com/movies.json')
     console.log(JSON.stringify(myJson));
   });
 ```
+* Disadvantage of Fetch
+* One such difference is in how the two libraries treat HTTP error codes. When using Fetch, if the server returns a 4xx or 5xx series error, your catch() callback won’t be triggered and it is down to the developer to check the response status code to determine if the request was successful. Axios, on the other hand, will reject the request promise if one of these status codes is returned.
+* Another small difference, which often trips up developers new to the API, is that Fetch doesn’t automatically send cookies back to the server when making a request. It’s necessary to explicitly pass an option for them to be included. 
+
 * HOC - Higher Order Component [A function that takes a component, and returns another component](https://reactjs.org/docs/higher-order-components.html)
 
 * Promise - has the following structure: .action(arg0, {options}).then(callback).catch(callback)
