@@ -60,7 +60,7 @@ export const getRepos = username => async dispatch => {
 
 * But now that you've applied the Redux Thunk middleware you can return a function. 
 * The middleware checks if the action return is an object our function if it's a function it will execute the function and inject a callback function called dispatch. This way you can start an asynchronous task and then use the dispatch callback to return a regular redux object action some time in the future. 
-* Dispatch will call a functio that sends an Action to the Reducer
+* Dispatch will call a function that sends an Action to the Reducer
 ```
 export const addRepos = repos => ({
   type: 'ADD_REPOS',
