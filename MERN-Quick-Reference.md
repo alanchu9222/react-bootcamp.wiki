@@ -119,7 +119,7 @@ create-react-app .
   },
   "proxy":"http://localhost:5000",
 ```
-* itemActions.js - Example below: the function called by react component to update the state of items in the shopping list.
+* itemActions.js - Example below: the function called by react component to update the state of items in the shopping list. The path is referenced to the proxy specified in package.json.
 ```
 export const getItems = () => dispatch => {
   dispatch(setItemsLoading());
@@ -135,6 +135,12 @@ export const getItems = () => dispatch => {
       dispatch(returnErrors(err.response.data, err.response.status))
     );
 };
+```
+* Example of App.js - call to the Action
+```
+  componentDidMount() {
+    this.props.getItems();
+  }
 ```
 * Delete react code: delete contents of App.css: remove index.css from index.js
 * Remove the contents of className="App"
