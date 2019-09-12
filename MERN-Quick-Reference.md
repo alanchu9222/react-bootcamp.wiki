@@ -119,7 +119,23 @@ create-react-app .
   },
   "proxy":"http://localhost:5000",
 ```
-
+* itemActions.js - Example below: the function called by react component to update the state of items in the shopping list.
+```
+export const getItems = () => dispatch => {
+  dispatch(setItemsLoading());
+  axios
+    .get('/api/items')
+    .then(res =>
+      dispatch({
+        type: GET_ITEMS,
+        payload: res.data
+      })
+    )
+    .catch(err =>
+      dispatch(returnErrors(err.response.data, err.response.status))
+    );
+};
+```
 * Delete react code: delete contents of App.css: remove index.css from index.js
 * Remove the contents of className="App"
 * Remove files: logo.svg, index.css
