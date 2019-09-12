@@ -23,6 +23,7 @@
 * E.g.[Object.assign(target, ...sources)](https://appdividend.com/2018/12/27/javascript-object-assign-example-object-assign-tutorial/)
 * E.g.in Redux: Object.assign({}, state, {visibilityFilter: action.filter})
 * With ES6 the above equivalent is:  { ...state, visibilityFilter: action.filter } 
+* Triple dot is the [Object spread operator](https://redux.js.org/recipes/using-object-spread-operator)
 
 **Action Creator**
 * Receives a state change request from React Component
