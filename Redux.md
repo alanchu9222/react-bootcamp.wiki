@@ -28,6 +28,41 @@
 **Thunk**
 * Allows call to dispatch directly so that it can be used for async requests
 
+**Connect**
+* The connect() function connects a React component to a Redux store.
+* It provides its connected component with the pieces of the data it needs from the store, and the functions it can use to dispatch actions to the store.
+* It does not modify the component class passed to it; instead, it returns a new, connected component class that wraps the component you passed in.
+* [Ref](https://react-redux.js.org/api/connect)
+
+**Dispatch**
+* dispatch is a function of the Redux store. You call store.dispatch to dispatch an action. This is the only way to trigger a state change.
+* With React Redux, your components never access the store directly - connect does it for you. 
+* By default, a connected component receives props.dispatch and can dispatch actions itself.
+* Example: shopping_list.js
+```
+import { connect } from "react-redux";
+import { getItems, deleteItem } from '../actions/itemActions';
+import PropTypes from "prop-types";
+class ShoppingList extends React.Component {
+  static propTypes = {
+    getItems: PropTypes.func.isRequired,
+    item: PropTypes.object.isRequired
+  };
+  ...
+
+}
+// export default ShoppingList;
+const mapStateToProps = state => ({
+  item: state.item
+});
+
+export default connect(
+  mapStateToProps,
+  { getItems, deleteItem }
+)(ShoppingList);
+```
+* [Ref](https://react-redux.js.org/6.x/using-react-redux/connect-mapdispatch#connect-dispatching-actions-with-mapdispatchtoprops)
+
 # Usage Example - Getting JSON data from external API and loading the response to the Store
 
 ## App.js
