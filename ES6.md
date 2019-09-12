@@ -1,3 +1,4 @@
+ES-2015
 * Set initial state in redux reducer using default argument assignment. [Example](https://redux.js.org/basics/reducers)
 ```
 function todoApp(state = initialState, action) {
