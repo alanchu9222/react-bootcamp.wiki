@@ -6,7 +6,18 @@
 * Only way to change the store is via an action from Action Creator
 
 **Reducer**
-* Pure function
+* The reducer is a pure function that takes the previous state and an action, and returns the next state.
+```
+    case GET_ITEMS:
+      return {
+        ...state
+      };
+    case DELETE_ITEM:
+      return {
+        ...state,
+        items: state.items.filter(item => item.id !== action.payload)
+      };
+```
 * Takes the current state and action: and returns the new state to the store
 * Gets requests from the store to determine a new state
 
