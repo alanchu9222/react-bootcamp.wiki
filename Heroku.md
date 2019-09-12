@@ -24,7 +24,7 @@ https://blooming-mountain-61595.herokuapp.com/ | https://git.heroku.com/blooming
     "start": "node app.js"
   },
 ```
-# Changing Mongo Server from localhost to cloud MongoDB Atlas
+* Changing Mongo Server from localhost to cloud MongoDB Atlas (Step 1)
 * Find the Connection string: MongoDB Atlas
 ```
 Clusters: Connect: Connect Your Application
@@ -33,6 +33,7 @@ FILL IN THE <username> <password> <database_name>
 Example: database_name = mern_shopping
 mongodb+srv://<username>:<password>@cluster0-vgrym.mongodb.net/<database_name>?retryWrites=true&w=majority
 ```
+* Changing Mongo Server from localhost to cloud MongoDB Atlas (Step 2)
 * Replace the reference to localhost in App.js
 ```
 //mongoose.connect('mongodb://localhost:27017/yelp_camp_v3', { useNewUrlParser: true });
