@@ -18,10 +18,7 @@
         items: state.items.filter(item => item.id !== action.payload)
       };
 ```
-* Takes the current state and action: and returns the new state to the store
-* Gets requests from the store to determine a new state
 * Core idea: never mutate the state: the state cannot be changed (immutable). 
-* Each reducer takes in the existing state, and returns a copy of the new state. 
 * Object.assign() is used to create a new copy of the state 
 * E.g.[Object.assign(target, ...sources)](https://appdividend.com/2018/12/27/javascript-object-assign-example-object-assign-tutorial/)
 * E.g.in Redux: Object.assign({}, state, {visibilityFilter: action.filter})
