@@ -1,4 +1,16 @@
-* Async-Await [async/await](https://javascript.info/async-await)
+* [Promise](https://developers.google.com/web/fundamentals/primers/async-functions)
+* If you use the async keyword before a function definition, you can then use await within the function. When you await a promise, the function is paused in a non-blocking way until the promise settles. If the promise fulfills, you get the value back. If the promise rejects, the rejected value is thrown.
+
+```
+async function myFirstAsyncFunction() {
+  try {
+    const fulfilledValue = await promise;
+  }
+  catch (rejectedValue) {
+    // …
+  }
+}
+```
 
 * Fetch [Fetch Reference](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 ```
