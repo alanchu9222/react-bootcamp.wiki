@@ -13,6 +13,7 @@ promise1.then(function(value) {
 
 console.log(promise1);
 ```
+* .get('/api/items') makes a promise for .then(...)
 ```
 export const getItems = () => dispatch => {
   dispatch(setItemsLoading());
