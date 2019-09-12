@@ -1,3 +1,8 @@
+# Deleting an application on Heroku
+* Select Settings tab.
+* Scroll down to find the Delete button
+* Enter App name to confirm
+
 # Deploying MERN Application to Heroku
 * client/package.json refers to a build script that handles building of the React Application
 * cd client
