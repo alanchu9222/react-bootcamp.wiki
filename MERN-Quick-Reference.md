@@ -119,6 +119,12 @@ create-react-app .
   },
   "proxy":"http://localhost:5000",
 ```
+* Delete react code: delete contents of App.css: remove index.css from index.js
+* Remove the contents of className="App"
+* Remove files: logo.svg, index.css
+
+### Example of how Proxy is used in the React Application
+
 * itemActions.js - Example below: the function called by react component to update the state of items in the shopping list. The path is referenced to the proxy specified in package.json.
 ```
 export const getItems = () => dispatch => {
@@ -142,9 +148,6 @@ export const getItems = () => dispatch => {
     this.props.getItems();
   }
 ```
-* Delete react code: delete contents of App.css: remove index.css from index.js
-* Remove the contents of className="App"
-* Remove files: logo.svg, index.css
 
 ## Build components for Front End
 * npm install bootstrap reactstrap uuid react-transition-group
