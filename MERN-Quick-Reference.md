@@ -201,4 +201,6 @@ export const deleteItem = id => {
 * [MERN- Shopping list with no Redux](https://youtu.be/R54neaLznFA)
 * [MERN- Shopping List](https://github.com/bradtraversy/mern_shopping_list)
 * [MERN - Redux -Shopping List](https://www.youtube.com/watch?v=iI5h4-pChho&t=179s)
+* [MERN - Redux-Thunk-Async Access to API](https://youtu.be/431EvDGKwks)
+
 * [React Express Starter](https://github.com/bradtraversy/react_express_starter)
