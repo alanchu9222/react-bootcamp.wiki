@@ -20,6 +20,12 @@
 ```
 * Takes the current state and action: and returns the new state to the store
 * Gets requests from the store to determine a new state
+* Core idea: never mutate the state: the state cannot be changed (immutable). 
+* Each reducer takes in the existing state, and returns a copy of the new state. 
+* Object.assign() is used to create a new copy of the state 
+* E.g.[Object.assign(target, ...sources)](https://appdividend.com/2018/12/27/javascript-object-assign-example-object-assign-tutorial/)
+* E.g.in Redux: Object.assign({}, state, {visibilityFilter: action.filter})
+* With ES6 the above equivalent is:  { ...state, visibilityFilter: action.filter } 
 
 **Action Creator**
 * Receives a state change request from React Component
@@ -29,7 +35,7 @@
 * Allows call to dispatch directly so that it can be used for async requests
 
 **Connect**
-* The connect() function connects a React component to a Redux store.
+* The connect() function connects a React component to a Redux * store.
 * It provides its connected component with the pieces of the data it needs from the store, and the functions it can use to dispatch actions to the store.
 * It does not modify the component class passed to it; instead, it returns a new, connected component class that wraps the component you passed in.
 * [Ref](https://react-redux.js.org/api/connect)
