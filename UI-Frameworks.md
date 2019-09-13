@@ -116,9 +116,55 @@ export default class SimpleSelect extends React.Component {
 
 ** Semantic UI
 
-** Bootstrap UI
-* Setup
-** paste cdn link to the head
-** paste three scripts rerferences to teh bottom of the body of the html file
+# Bootstrap UI
+## Setup
+* paste cdn link to the head
+* paste three scripts references to the bottom of the body of the html file
 
-*Setup the grid
+## Using the grid
+* Create a grid with 6 column div 
+* .container
+* .row
+* .col-md-6
+* Note: (full width is 12) (md refers to - laptop screen, sm - tablet, xs - mobile device)
+* result is as follows - Note: m-auto means centre the contents (as in margin auto) 
+```
+      <div class="container">
+          <div class="row">
+              <div class="col-md-6 m-auto">
+                    <h1>Mongo file uploads</h1>
+              </div>
+          </div>
+      </div>
+```
+* further styling to centre the text and set margin to 4px above and below (my-4)
+```
+                    <h1 class="text-center display-4 my-4">Mongo file uploads</h1>
+```
+* display-4 is an enhanced styling with sizes like h1,h2,h3,h4 - display-1, display-2, display-3, display-4,...
+* .custom-file.mb-3 <tab>
+* Means custom file with margin bottom of three
+* input:file <tab>
+* set the input type of file
+* input:submit <tab>
+* generates an input of type submit
+* The result looks like this
+```
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 m-auto">
+          <h1 class="text-center display-4 my-4">Mongo file uploads</h1>
+          <form action="/upload" method="POST" enctype="multipart/form-data">
+            <div class="custom-file mb-3">
+                <input type="file" name="file" id="file" class="custom-file-input">
+                <label for="file" class="custom-file-label">
+                    Choose file
+                </label>
+                <input type="submit" value="Submit" class="btn btn-primary btn-block">
+            </div>
+        </form>
+        </div>
+      </div>
+    </div>
+```
+
