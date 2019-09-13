@@ -117,3 +117,8 @@ export default class SimpleSelect extends React.Component {
 ** Semantic UI
 
 ** Bootstrap UI
+* Setup
+** paste cdn link to the head
+** paste three scripts rerferences to teh bottom of the body of the html file
+
+*Setup the grid
