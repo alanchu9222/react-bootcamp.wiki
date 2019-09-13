@@ -1,0 +1,14 @@
+# Upload files to Mongo DB
+
+* npm i express ejs body-parser mongoose multer multer-gridfs-storage gridfs-stream method-override
+* npm i --save-dev nodemon
+```
+express : routing
+ejs : html templates
+body-parser : parse the forms
+mongoose : interface to database
+multer : upload the files
+multer-gridfs-storage : upload the files
+gridfs-stream : upload the files
+method-override : to allow delete without using AJAX
+```
