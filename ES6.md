@@ -1,4 +1,14 @@
 ES-2015
+* Replace callbacks with arrow functions - Example below: the inner function is a callback.
+```
+function first(){
+  // Simulate a code delay
+  setTimeout( function(){
+    console.log(1);
+  }, 500 );
+}
+```
+
 * Template strings
 ```
   axios
