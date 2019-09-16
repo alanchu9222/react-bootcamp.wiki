@@ -14,6 +14,16 @@ GEOCODER_API_KEY="my-key"
 ```
 heroku config:set GEOCODER_API_KEY="my-key"
 ```
+# Use dotenv
+* npm install dotenv --save
+* in the application (e.g. app.js)
+```
+require('dotenv').config()
+```
+* create a file: '.env'
+```
+GEOCODER_API_KEY="my-key"
+```
 
 # Reference
 * [YelpCamp-GoogleMapAPI-Refer 8:00](https://www.youtube.com/watch?v=B4OuCjQLJ9k)
