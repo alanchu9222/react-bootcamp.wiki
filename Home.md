@@ -43,3 +43,4 @@
 @ [Google Maps API](https://github.com/alanchu9222/react-bootcamp/wiki/GoogleMapsApi) 
 @ [Add API Keys to Environment Variables](https://github.com/alanchu9222/react-bootcamp/wiki/ApiEnvVariables) 
 @ [Security notes](https://github.com/alanchu9222/react-bootcamp/wiki/Security) 
+@ [GitIgnore](https://github.com/alanchu9222/react-bootcamp/wiki/GitIgnore) 
