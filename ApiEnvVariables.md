@@ -1,8 +1,11 @@
 # Setting an Environment Variable in Linux
 * The OS has shell variables and environment variables: we want to set up the environment variable for use with the web app
 * for security reasons - the key shall not be exposed in the source code.
-* export GEOCODER_API_KEY=my-key
-* To ensure it persists when the system is power cycled:
+* On the OS
+```
+export GEOCODER_API_KEY=my-key
+```
+* To ensure it persists when the system is power cycled: update the environment config script
 * sudo -H gedit /etc/environment
 ```
 GEOCODER_API_KEY="my-key"
