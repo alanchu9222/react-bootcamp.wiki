@@ -15,4 +15,7 @@
 # Map loads are restricted to one per day - unless billing is enabled
 * [Google Map API Restrictions](https://www.reddit.com/r/GoogleMaps/comments/94wxya/maps_javascript_api_only_allowing_1_map_load_per/)
 
+# Use Mapbox instead
+* [Mapbox](https://blog.mapbox.com/quickstart-guide-to-mapbox-javascript-api-4b376c68dd46)
+
 
