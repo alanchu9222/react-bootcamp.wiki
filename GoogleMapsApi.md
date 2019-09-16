@@ -17,5 +17,7 @@
 
 # Use Mapbox instead
 * [Mapbox](https://blog.mapbox.com/quickstart-guide-to-mapbox-javascript-api-4b376c68dd46)
+* [Mapbox from GoogleMaps](https://docs.mapbox.com/help/tutorials/google-to-mapbox)
+
 
 
