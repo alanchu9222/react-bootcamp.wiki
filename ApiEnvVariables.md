@@ -14,7 +14,7 @@ GEOCODER_API_KEY="my-key"
 ```
 heroku config:set GEOCODER_API_KEY="my-key"
 ```
-# Use dotenv
+# Use dotenv to store API keys for a Web Application
 * npm install dotenv --save
 * in the application (e.g. app.js)
 ```
