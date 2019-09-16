@@ -42,3 +42,4 @@
 @ [Upload files to MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/MongoUploader)
 @ [Google Maps API](https://github.com/alanchu9222/react-bootcamp/wiki/GoogleMapsApi) 
 @ [Add API Keys to Environment Variables](https://github.com/alanchu9222/react-bootcamp/wiki/ApiEnvVariables) 
+@ [Security notes](https://github.com/alanchu9222/react-bootcamp/wiki/Security) 
