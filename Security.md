@@ -1,0 +1,2 @@
+* Store API Keys in .env file - separate from the source code of the application
+* Setup the API such that only specific URLs are allowed to access the service
