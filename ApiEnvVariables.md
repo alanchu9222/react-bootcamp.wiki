@@ -1,2 +1,16 @@
+# Setting an Environment Variable in Linux
+* The OS has shell variables and environment variables: we want to set up the shell variable for use with the web app
+* for security reasons - the key shall not be exposed in the source code.
+* export GEOCODER_API_KEY=my-key
+* To ensure it persists when the system is power cycled:
+* sudo -H gedit /etc/environment
+```
+GEOCODER_API_KEY="my-key"
+```
+* In heroku:
+```
+heroku config:set GEOCODER_API_KEY="my-key"
+```
+
 # Reference
 * [YelpCamp-GoogleMapAPI-Refer 7:00](https://www.youtube.com/watch?v=B4OuCjQLJ9k)
