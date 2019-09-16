@@ -40,4 +40,5 @@
 @
 [Next](https://medium.com/@vilvaathiban/nextjs-convert-client-side-react-app-to-server-side-rendering-in-5-mins-2106ad69f5a5)
 @ [Upload files to MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/MongoUploader)
-@ [Google Maps API](https://github.com/alanchu9222/react-bootcamp/wiki/GoogleMapsApi)
+@ [Google Maps API](https://github.com/alanchu9222/react-bootcamp/wiki/GoogleMapsApi) 
+@ [Add API Keys to Environment Variables](https://github.com/alanchu9222/react-bootcamp/wiki/ApiEnvVariables) 
