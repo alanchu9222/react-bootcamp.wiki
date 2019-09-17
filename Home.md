@@ -45,3 +45,5 @@
 @ [Security notes](https://github.com/alanchu9222/react-bootcamp/wiki/Security) 
 @ [GitIgnore](https://github.com/alanchu9222/react-bootcamp/wiki/GitIgnore) 
 @ [Git](https://github.com/alanchu9222/react-bootcamp/wiki/Git) 
+@ [Debugging](https://github.com/alanchu9222/react-bootcamp/wiki/Debugging) 
+
