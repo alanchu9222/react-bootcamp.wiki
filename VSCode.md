@@ -1,9 +1,17 @@
 **Multiple cursors**
 [ctrl][alt][down]
+
 **Format the code**
 [ctrl][kf][kd]
 
+**Replicate a block of code and place below**
+[alt][shift][down]
 
+# Emmet
+* ![tab] produces boiler plate
+* .classname [tab] produces: div with classname
+* .classname*3 [tab] produces: div with classname (three copies)
+* nav.menu [tab] produces: nav with classname=menu
 
 # Extensions Installed
 * Prettier - On VSCode remember to set to true: Format on save Setting
