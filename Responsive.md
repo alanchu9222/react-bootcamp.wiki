@@ -1,4 +1,4 @@
-#FAQ - Responsive websites
+# FAQ - Responsive websites
 ### Problem: Screen text look too small on mobile device 
 * Ensure that "head" section contains the following: set width to device screen width
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
