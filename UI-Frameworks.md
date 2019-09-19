@@ -121,6 +121,19 @@ export default class SimpleSelect extends React.Component {
 * paste cdn link to the head
 * paste three scripts references to the bottom of the body of the html file
 ## Bootstrap4 lingo for spacing
+* ml-auto
+```
+Fill in the space on the left. I.e. Push the content to the right.
+```
+* mr-auto
+```
+Fill in the space on the right. I.e. Push the content to the left.
+```
+* mx-auto
+```
+Center the content horizontally.
+```
+
 * mr-sm-2 
 ```
 This means margin right. For small device (tablet). Two spaces.
