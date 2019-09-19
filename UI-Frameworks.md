@@ -158,6 +158,8 @@ This means margin for both top and bottom. For tiny device (smartphone). Two spa
 * set the input type of file
 * input:submit <tab>
 * generates an input of type submit
+* Note: The top level can be container-fluid that means use entire width of the device
+* Note: container has one unit column spacing on both sides of the box.  
 * The result looks like this
 ```
     <div class="container">
