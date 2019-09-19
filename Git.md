@@ -9,3 +9,5 @@ node_modules
 ```
 * git init
 * Note: in windows use the bash shell and vi
+* git add .
+* git commit .
