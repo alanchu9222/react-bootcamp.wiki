@@ -120,6 +120,15 @@ export default class SimpleSelect extends React.Component {
 ## Setup
 * paste cdn link to the head
 * paste three scripts references to the bottom of the body of the html file
+## Bootstrap4 lingo for spacing
+* mr-sm-2 
+```
+This means margin right. For small device (tablet). Two spaces.
+```
+* my-2, my-lg-0 
+```
+This means margin for both top and bottom. For tiny device (smartphone). Two spaces. For large device (desktop). Two Spaces.
+```
 
 ## Using the grid
 * Create a grid with 6 column div 
@@ -127,6 +136,7 @@ export default class SimpleSelect extends React.Component {
 * .row
 * .col-md-6
 * Note: (full width is 12) (md refers to - laptop screen, sm - tablet, xs - mobile device)
+* Note: For Bootstrap4 - small mobile device is default (xs has no meaning)
 * result is as follows - Note: m-auto means centre the contents (as in margin auto) 
 ```
       <div class="container">
