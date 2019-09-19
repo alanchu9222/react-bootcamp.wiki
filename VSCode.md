@@ -6,7 +6,7 @@
 
 
 # Extensions Installed
-* Prettier
+* Prettier - On VSCode remember to set to true: Format on save Setting
 * ES7/React/Redux/GraphQL Snippets
 * Live Server
 * Ayu One Dark Pro
