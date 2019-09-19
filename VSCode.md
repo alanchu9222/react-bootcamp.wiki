@@ -10,3 +10,4 @@
 * ES7/React/Redux/GraphQL Snippets
 * Live Server
 * Ayu One Dark Pro
+* Bracket Pair Colorizer
