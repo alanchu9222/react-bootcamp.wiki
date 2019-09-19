@@ -2,7 +2,7 @@
 ### Problem: Screen text look too small on mobile device 
 * Ensure that "head" section contains the following: set width to device screen width
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-### Problem: BAckground image does not occupy full screen even when css indicates background-size:cover
+### Problem: Background image does not occupy full screen even when css indicates background-size:cover
 * Ensure the height property of "body" section is 100vh
 ### Bootstrap Navbar Collapsing Menu Does not stay open when User selects the menu
 *   .navbar-collapse.collapse:not(.show) {
