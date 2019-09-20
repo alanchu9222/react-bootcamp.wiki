@@ -5,6 +5,7 @@
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Microservices MERN App](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Industry Mindset and Front-End](https://github.com/alanchu9222/react-bootcamp/wiki/FrontEnd/)
+* [Headless CMS](https://www.youtube.com/watch?v=NviW5Dr7EaY)
 
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
