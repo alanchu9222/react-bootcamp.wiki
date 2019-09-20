@@ -1,0 +1,1 @@
+* [landing page - emerging trend](https://blog.hubspot.com/blog/tabid/6307/bid/32566/why-landing-pages-are-an-indispensable-part-of-marketing.aspx)
