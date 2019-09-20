@@ -4,7 +4,6 @@
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
-* [Industry Mindset and Front-End](https://github.com/alanchu9222/react-bootcamp/wiki/FrontEnd/)
 
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
