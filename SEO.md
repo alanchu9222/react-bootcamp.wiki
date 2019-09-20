@@ -24,5 +24,14 @@
 # Use the best keyword for your website
 [Keyword Research](https://moz.com/free-seo-tools)
 [Keyword Research Tools](https://neilpatel.com/blog/10-free-keyword-research-tools-to-help-plan-your-new-site/)
+### Tips from Neil Patel
+* When I started targeting long-tail keywords, I increased my search engine organic traffic to 173,336 visitors per month. You’re missing out on a lot of search traffic, if you’re not creating REGULAR blog posts around longer search queries
+* Choose the best keywords, based on your industry, monthly searches and more
+* Learn more about your competition
+* Know which keywords on your targeted list have the highest search volume
+* Boost your search engine rank
+
+### Use Google AdWords Keyword Planner 
+* [Ref](https://neilpatel.com/blog/10-free-keyword-research-tools-to-help-plan-your-new-site/)
 
  
