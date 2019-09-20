@@ -5,8 +5,6 @@
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Microservices MERN App](https://github.com/alanchu9222/react-bootcamp/wiki/)
 * [Industry Mindset and Front-End](https://github.com/alanchu9222/react-bootcamp/wiki/FrontEnd/)
-* [Headless CMS](https://www.youtube.com/watch?v=NviW5Dr7EaY)
-* [Headless CMS - Microservices Architecture](https://altkomsoftware.pl/en/blog/headless-cms-as-a-microservice/)
 
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
