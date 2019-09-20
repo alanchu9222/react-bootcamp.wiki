@@ -15,7 +15,7 @@
 * Note: The css file is linked in the "head" of the html files concerned
 
 # SCSS
-* To reference a class of a tag
+* To reference a class of a tag e.g. lg-heading
 ```
 <h1 class="lg-heading">Alan <span class="text-secondary">Chu</span></h1>
 ```
