@@ -5,6 +5,8 @@
 * [SEO Tools](https://ahrefs.com/blog/free-seo-tools/)
 
 # Steps to implement SEO
+* Steps on how to Hit #1 on Google
+* [Brian Dean](https://www.youtube.com/watch?v=8wNTbifE8QU)
 * [Steps to SEO](https://www.hostgator.com/blog/7-steps-to-proper-new-website-seo/)
 1. Choose a good Domain Name 
 2. Choose a good web hosting service (fast and reliable)
