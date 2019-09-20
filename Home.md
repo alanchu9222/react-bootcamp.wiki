@@ -3,7 +3,7 @@
 **Projects**
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
-* [Microservices MERN App](https://github.com/alanchu9222/react-bootcamp/wiki/)
+* [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
 * [Industry Mindset and Front-End](https://github.com/alanchu9222/react-bootcamp/wiki/FrontEnd/)
 
 **Primary Reference**
