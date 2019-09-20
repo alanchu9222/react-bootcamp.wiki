@@ -13,3 +13,17 @@
 * Note: node-sass will watch main.scss for changes
 * When change is detected the corresponding file will be updated in /dist/css i.e. in this case main.css
 * Note: The css file is linked in the "head" of the html files concerned
+
+# SCSS
+* To reference a class of a tag
+```
+      <h1 class="lg-heading">Alan <span class="text-secondary">Chu</span></h1>
+```
+* scss below
+```
+h1 {
+  &.lg-heading {
+    font-size: 6rem;
+  }
+}
+```
