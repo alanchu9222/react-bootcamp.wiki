@@ -19,7 +19,7 @@
 ```
 <h1 class="lg-heading">Alan <span class="text-secondary">Chu</span></h1>
 ```
-* scss below
+* Nesting examples below
 ```
 h1 {
   &.lg-heading {
@@ -27,4 +27,14 @@ h1 {
   }
 }
 ```
+* Nesting of a tag inside a div
+```
+.icons {
+  margin-top: 1rem;
+  a {
+    padding: 0.4rem;
+  }
+}
+```
+
 * background-color: lighten($primary-color,2)
