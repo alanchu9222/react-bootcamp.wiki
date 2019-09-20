@@ -10,3 +10,19 @@
 * Fifty quality backlinks will get to front page for 5 keywords of average competitiveness
 * One quality backlink is better than 100 low quality backlink
 * [Link Building 101](https://backlinko.com/link-building#chapter1)
+* Authority of the backlink [Backlink Checker](https://ahrefs.com/backlink-checker)
+* URL Rating - How strong is the URL Profile
+* Domain Rating - Strength of the Backlink Profile
+### Publish Relevant Content
+* [How](https://www.mtu.edu/umc/services/digital/writing/)
+* [Content for Specific Keywords](https://www.mtu.edu/umc/services/digital/seo/)
+### Regular Content Updates
+### Metadata: Title, Description, Keyword
+### Use descriptive names for links
+### Use alt tags for video and images
+
+# Use the best keyword for your website
+[Keyword Research](https://moz.com/free-seo-tools)
+
+
+ 
