@@ -6,3 +6,13 @@
 (1) SSR - with Next
 (2) React Router
 (3) React Helmet
+
+* 'Have you ever heard of That Awesome SPA Project?
+
+The single-page application passed all unit, integration, and end-to-end tests. It was BEAUTIFUL; loved by designers and developers alike.
+
+Ever heard of it? No?
+
+Me neither.
+
+Know why? Because it ranked on the second page of Google and never drew any business results. 😱'
