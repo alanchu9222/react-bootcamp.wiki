@@ -10,3 +10,6 @@
 ```
 ### Remove underline on anchor tags
 * text-decoration: none;
+### Navbar conventions
+* z-index:2
+* position:fixed
