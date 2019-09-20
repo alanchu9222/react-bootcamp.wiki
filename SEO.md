@@ -3,6 +3,20 @@
 * [SEO for SPA](https://snipcart.com/spa-seo)
 * [SEO Mark](https://www.seomark.co.uk)
 * [SEO Tools](https://ahrefs.com/blog/free-seo-tools/)
+
+# Steps to implement SEO
+* [Steps to SEO](https://www.hostgator.com/blog/7-steps-to-proper-new-website-seo/)
+1. Choose a good Domain Name 
+2. Choose a good web hosting service (fast and reliable)
+3. Perform Keyword Research (Google Keyword Planner - think long-tail keywords)
+4. Plan Site Architecture
+5. Mobile friendly design
+6. Unique primary keywords for each page
+7. Optimize title tag
+8. Include target keywords in - Name of images 
+9. Include target keywords in - Headings 
+10. Include target keywords in - Page
+
 # How to improve SEO ranking
 ### Increase number of backlinks: number of links from other credible sites pointing to the target URL
 * Contact other website owners/builder and build relationship
