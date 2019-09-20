@@ -48,4 +48,5 @@
 @ [Git](https://github.com/alanchu9222/react-bootcamp/wiki/Git) 
 @ [Debugging](https://github.com/alanchu9222/react-bootcamp/wiki/Debugging) 
 @ [Responsive Design](https://github.com/alanchu9222/react-bootcamp/wiki/Responsive) 
-
+@ [Landing Pages](https://github.com/alanchu9222/react-bootcamp/wiki/Landing) 
+@ [SEO](https://github.com/alanchu9222/react-bootcamp/wiki/SEO)
