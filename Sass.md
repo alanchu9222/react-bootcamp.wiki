@@ -27,3 +27,4 @@ h1 {
   }
 }
 ```
+* background-color: lighten($primary-color,2)
