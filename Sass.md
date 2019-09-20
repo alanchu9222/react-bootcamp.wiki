@@ -17,7 +17,7 @@
 # SCSS
 * To reference a class of a tag
 ```
-      <h1 class="lg-heading">Alan <span class="text-secondary">Chu</span></h1>
+<h1 class="lg-heading">Alan <span class="text-secondary">Chu</span></h1>
 ```
 * scss below
 ```
