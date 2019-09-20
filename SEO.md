@@ -2,6 +2,7 @@
 * [SEO-React](https://medium.com/@prestonwallace/3-ways-improve-react-seo-without-isomorphic-app-a6354595e400)
 * [SEO for SPA](https://snipcart.com/spa-seo)
 * [SEO Mark](https://www.seomark.co.uk)
+* [SEO Tools](https://ahrefs.com/blog/free-seo-tools/)
 # How to improve SEO ranking
 ### Increase number of backlinks: number of links from other credible sites pointing to the target URL
 * Contact other website owners/builder and build relationship
