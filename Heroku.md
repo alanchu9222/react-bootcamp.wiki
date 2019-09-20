@@ -3,6 +3,13 @@
 * Scroll down to find the Delete button
 * Enter App name to confirm
 
+# Renaming an App in Heroku
+```
+$ heroku apps:rename foozball
+Renaming gentle-mesa-5445 to foozball... done
+http://foozball.herokuapp.com/ | git@heroku.com:foozball.git
+Git remote heroku updated
+```
 # Remote command line instructions for heroku
 ```
 C:\work\react-bootcamp\15_FOOD_TRUCK>heroku run ls
