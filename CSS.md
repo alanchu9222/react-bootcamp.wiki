@@ -8,3 +8,5 @@
     box-sizing:border-box;
 }
 ```
+### Remove underline on anchor tags
+* text-decoration: none;
