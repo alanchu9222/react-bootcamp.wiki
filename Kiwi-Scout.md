@@ -1,5 +1,14 @@
 # SEO for React Applications
 * You should at least use prerendering or server-side rendering to make SPA content easier to discover, understand, and index for search engines.
+# Ranking Factors for SEO - (Ref)[https://snipcart.com/spa-seo]
+* Discoverable Quality Content: Meta tags: Title and Description
+* Valid SSL Certificate
+* Mobile SEO [Mobile Optimization](https://optinmonster.com/mobile-seo/) 
+* Performance and User Engagement
+1. Time on page, pages/session
+2. Back-and-forth between results & SERP (frequency + speed)
+3. Click-through rates on SERP
+
 # To do list
 * React Router to set page for [trips] vs [travel guide] 
 * Redux to manage state changes
