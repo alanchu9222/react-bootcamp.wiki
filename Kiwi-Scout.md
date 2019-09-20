@@ -1,3 +1,5 @@
+# SEO for React Applications
+* You should at least use prerendering or server-side rendering to make SPA content easier to discover, understand, and index for search engines.
 # To do list
 * React Router to set page for [trips] vs [travel guide] 
 * Redux to manage state changes
