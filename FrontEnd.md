@@ -1,1 +1,4 @@
-Test
+[Be a full stack developer to avoid stigma of the front end](https://www.thoughtworks.com/insights/blog/dividing-frontend-backend-antipattern)
+```
+And yet, I come across the frontend/backend mindset regularly, even at the most technologically progressive companies. After spending a year introducing modern JavaScript on my previous project, I was told to stop focusing on frontend because “we’re application developers”. Every developer I’ve ever met who has exceptional ability in client-side work has similar stories to tell. This dismissive attitude speaks both of a failure to understand how much JavaScript and the whole frontend ecosystem have evolved in recent years, and of a close-mindedness that makes it hard for our teams to adapt and deliver software to the expectations of the modern market.
+```
