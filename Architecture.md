@@ -4,3 +4,8 @@
 * [Headless CMS - Microservices Architecture](https://altkomsoftware.pl/en/blog/headless-cms-as-a-microservice/)
 * [JAM Stack + Strappi](https://strapi.io/blog/jamstack)
 * [Strapi in 5 Mins](https://www.infracloud.io/strapi-api-quickstart/) 
+* Front End in 2019 (NOT 2009!)
+* [Thoughtworks - Front End in 2018](https://www.thoughtworks.com/insights/blog/dividing-frontend-backend-antipattern)
+* "And yet, I come across the frontend/backend mindset regularly, even at the most technologically progressive companies. After spending a year introducing modern JavaScript on my previous project, I was told to stop focusing on frontend because “we’re application developers”. Every developer I’ve ever met who has exceptional ability in client-side work has similar stories to tell. This dismissive attitude speaks both of a failure to understand how much JavaScript and the whole frontend ecosystem have evolved in recent years, and of a close-mindedness that makes it hard for our teams to adapt and deliver software to the expectations of the modern market."
+* The distinction lies in:  testability, maintainability, persistence, asynchronicity, state management, and API design.
+
