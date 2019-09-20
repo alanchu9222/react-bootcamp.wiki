@@ -12,8 +12,10 @@
 * .classname [tab] produces: div with classname
 * .classname*3 [tab] produces: div with classname (three copies)
 * nav.menu [tab] produces: nav with classname=menu
-* i.fab.fa-twitter produces <i class="fab fa-twitter"></i>
-
+* i.fab.fa-twitter produces 
+```
+<i class="fab fa-twitter"></i>
+```
 # Extensions Installed
 * Prettier - On VSCode remember to set to true: Format on save Setting
 * ES7/React/Redux/GraphQL Snippets
