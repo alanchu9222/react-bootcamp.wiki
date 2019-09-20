@@ -17,6 +17,7 @@
 **Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/Javascript)
 * [CSS](https://github.com/alanchu9222/react-bootcamp/wiki/CSS)
+* [Html](https://github.com/alanchu9222/react-bootcamp/wiki/HTML5)
 * [VSCode](https://github.com/alanchu9222/react-bootcamp/wiki/VSCode)
 * [Node JS](https://github.com/alanchu9222/react-bootcamp/wiki/Node-JS)
 * [CI](https://github.com/alanchu9222/react-bootcamp/wiki/CI)
