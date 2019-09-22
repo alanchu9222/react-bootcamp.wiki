@@ -20,6 +20,7 @@
 * ease means fast-slow-fast
 * ease-out means fast-fast-slow
 * ease-in means slow-slow-fast
+* Note: alternatives to ease are linear and step
 ```
 div {
   transition: all 0.5s ease;
