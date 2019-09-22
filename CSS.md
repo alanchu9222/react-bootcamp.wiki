@@ -13,3 +13,28 @@
 ### Navbar conventions
 * z-index:2
 * position:fixed
+
+### Transitions
+* transition all 0.5s ease-out
+* all means the rule applies to both background and padding (all properties specified for the particular scope)
+* ease means fast-slow-fast
+* ease-out means fast-fast-slow
+* ease-in means slow-slow-fast
+```
+div {
+  transition: all 0.5s ease;
+  background: red;
+  padding: 10px;
+}
+div:hover {
+  background: green;
+  padding: 20px;
+}
+```
+
+### Browser prefixes
+* Android/Safari/iOS/Chrome: -webkit-
+* Chrome: -webkit-
+* Firefox: -moz-
+* Internet Explorer: -ms-
+* Opera: -o-
