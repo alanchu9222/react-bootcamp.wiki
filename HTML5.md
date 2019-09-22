@@ -22,3 +22,8 @@ function listener(event) {
   document.getElementById("output").appendChild(l);
 }
 ```
+* html for above
+```
+<ul id="output">
+</ul>
+```
