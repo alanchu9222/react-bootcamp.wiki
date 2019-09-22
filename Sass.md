@@ -1,6 +1,11 @@
 *  Folder structure
-* Root - dist - index.html
-*      - scss - main.scss
+```
+ Root - dist - index.html
+             - css --- css files
+             - js --- javascript files
+      - scss - main.scss
+      - node-modules --- node modules
+```
 * npm init
 * npm install node-sass
 * Modify package.json
