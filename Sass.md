@@ -41,3 +41,14 @@ h1 {
 ```
 
 * background-color: lighten($primary-color,2)
+### Reusable snippets
+* @mixin - definition
+```
+@mixin easeOut {
+  transition: all 0.5s ease-out;
+}
+```
+* @mixin - usage
+```
+@include easeOut();
+```
