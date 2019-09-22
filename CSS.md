@@ -32,7 +32,65 @@ div:hover {
   padding: 20px;
 }
 ```
+### Transform
+* rotate, skew, scale
+```
+div.a {
+  transform: rotate(20deg);
+}
+div.b {
+  transform: skewY(20deg);
+}
+div.c {
+  transform: scaleY(1.5);
+}
+```
+### Animation
+* animation: 3s infinite alternate slidein;
+* The p tag has 3s animation that uses the "slidein" animation
+* The animation will repeat indefinitely: "infinite"
+* The animation "alternate": will run start-end, end-start, start-end
+```
+p {
+  animation: 3s infinite alternate slidein;
+}
+```
+* The slidein animation is defined as follows: from and to means there are only two frames.
+```
+@keyframes slidein {
+  from {
+    margin-left: 100%;
+    width: 300%; 
+  }
 
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+}
+```
+* The slidein can have additional frames in between, specify the % duration inside the animation. e.g.
+```
+75% {
+  font-size: 300%;
+  margin-left: 25%;
+  width: 150%;
+}
+```
+* Multiple animation effects can be applied on the same element: example below.
+```
+animation-name: fadeInOut, moveLeft300px, bounce;
+animation-duration: 2.5s, 5s, 1s;
+animation-iteration-count: 2, 1, 5;
+```
+* Add event listener to animation
+```
+var element = document.getElementById("watchme");
+element.addEventListener("animationstart", listener, false);
+element.addEventListener("animationend", listener, false);
+element.addEventListener("animationiteration", listener, false);
+element.className = "slidein";
+```
 ### Browser prefixes
 * Android/Safari/iOS/Chrome: -webkit-
 * Firefox: -moz-
