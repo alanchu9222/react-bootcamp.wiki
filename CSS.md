@@ -34,7 +34,6 @@ div:hover {
 
 ### Browser prefixes
 * Android/Safari/iOS/Chrome: -webkit-
-* Chrome: -webkit-
 * Firefox: -moz-
 * Internet Explorer: -ms-
 * Opera: -o-
