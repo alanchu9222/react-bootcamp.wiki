@@ -1,5 +1,5 @@
-### Sass Features
-1. Partial files
+## Sass Features
+### 1. Partial files
 ```
 // the following partials will compile into one CSS file
 @import 'globals';
@@ -14,7 +14,7 @@
 ```
 _header.scss
 ```
-2. Nesting
+### 2. Nesting
 * Standard selectors
 ```
 .parent {
@@ -50,7 +50,7 @@ a {
   }
 }
 ```
-3. Variables - manage colors, adjust colors: lighten, perform calculations: percentage
+### 3. Variables - manage colors, adjust colors: lighten, perform calculations: percentage
 ```
 $light-blue: #176BEC
 darken($color, $amount) 
@@ -59,8 +59,8 @@ lighten($light-blue, 10%)
 percentage($width/$height);
 ```
 Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The alpha parameter is a number between 0.0 (fully transparent) and 1.0 (fully opaque).
-4. Minification - SASS combines all CSS in the project into one single minified CSS file.
-5. Mixins
+### 4. Minification - SASS combines all CSS in the project into one single minified CSS file.
+### 5. Mixins
 ```
 @mixin easeOut {
   transition: all 0.5s ease-out;
