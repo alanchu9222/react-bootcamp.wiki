@@ -49,7 +49,10 @@ overflow: hidden;
 2. hidden - The overflow is clipped, and the rest of the content will be invisible
 3. scroll - The overflow is clipped, and a scrollbar is added to see the rest of the content
 4. auto - Similar to scroll, but it adds scrollbars only when necessary
-
+### Make the text all Upper Case
+```
+text-transform(uppercase);
+```
 ### Remove bullet point from line items
 ```
 list-style:none;
@@ -303,6 +306,14 @@ flex: 0 1 auto
 * display: inline; Does not force a new line after the block. Does not allow the height and width to be specified.
 * display: inline-block; Does not force a new line after the block. Allows the height and width to be specified.
 * SPAN is the same as INLINE
+
+## Position: Fixed, Absolute, Relative, Static
+* position: Fixed - is relative to the viewport. It will stay fixed, regardless of the position of the web page. Acts as anchor to the child.
+* position:relative - is relative to the adjacent element. Acts as anchor to the child. Cannot overlap other components.
+* position:absolute - is relative to web-page. Acts as anchor to the child. Can overlap other components.
+* position: static - cannot be positioned manually. Strictly follows the flow on the page. Acts as anchor to the child. Cannot overlap other components.
+* [Position Reference](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_position2)
+
 ## 3d Translation
 ### Make a panel slide from the top of the screen
 ```
