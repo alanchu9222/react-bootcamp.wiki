@@ -335,4 +335,14 @@ flex: 0 1 auto
 ### Grid vs Flexbox
 * Grid is 2D, FlexBox is 1D
 * Flexbox is older and more widely used.
+* Grid dimensions driven by the layout. Flexbox dimensions driven by the content,
 *[Reference](https://www.webdesignerdepot.com/2018/09/grid-vs-flexbox-which-should-you-choose/)
+* Notes on Grid:
+* html
+```
+<div class=”wrapper”>  <div class=”item”>1</div>  <div class=”item”>2</div>  <div class=”item”>3</div>  <div class=”item”>4</div>  <div class=”item”>5</div>  <div class=”item”>6</div></div
+```
+* CSS
+```
+.wrapper {    display: grid;    grid-template-columns: 10rem 10rem 10rem;}
+```
