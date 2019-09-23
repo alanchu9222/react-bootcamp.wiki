@@ -175,3 +175,26 @@ h3 {
 <div class="sm-heading"></div>
 </h3>
 ```
+
+### & an dnesting in SASS
+* Html
+```
+     <nav class="menu">
+        <div class="menu-branding">
+          <div class="portrait"></div>
+        </div>
+        <ul class="menu-nav">
+        </ul>
+     </nav>
+```
+* SASS
+```
+.menu {
+  &.show {
+    visibility: visible;
+  }
+  &-branding,
+  &-nav {
+    ...
+  }
+```
