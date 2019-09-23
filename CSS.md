@@ -138,6 +138,28 @@ element.addEventListener("animationend", listener, false);
 element.addEventListener("animationiteration", listener, false);
 element.className = "slidein";
 ```
+### nth child in a hamburger menu
+* The hamburger menu is a stack of three divs in a div container
+* Note: the nth-child starts with a value of 1 
+* Note: To make line two disappear, opacity = 0;
+* Note to morph three bars into an X: each bars can be transformed with rotate and translate.
+```
+    .btn-line {
+      // Line 1 - Rotate
+      &:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+      // Line 2 - Hide
+      &:nth-child(2) {
+        opacity: 0;
+      }
+      // Line 3 - Rotate
+      &:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+      }
+    }
+```
+
 ### Browser prefixes
 * Android/Safari/iOS/Chrome: -webkit-
 * Firefox: -moz-
