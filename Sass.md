@@ -136,11 +136,13 @@ h3 {
 }
 ```
 * Common error 
+```
 h3 {
 ...
   .lg-heading {...}
   .sm-heading {...}
 }
+```
 * Above case incorrectly assumes the following html:
 ```
 <h3> 
