@@ -366,3 +366,5 @@ grid-gap: 1rem;}
 ```
 grid-template-columns: repeat(3, 10rem);
 ```
+* Or use Fractional Units to represent proportional fraction per row.
+
