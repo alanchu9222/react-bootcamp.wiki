@@ -356,3 +356,13 @@ flex: 0 1 auto
     grid-template-columns: 10rem 10rem 10rem;
 }
 ```
+* CSS with grid gap
+```
+.wrapper {  display: grid;  
+grid-template-columns: 10rem 10rem 10rem;  
+grid-gap: 1rem;}
+```
+* Above can be simplified with repeat() feature
+```
+grid-template-columns: repeat(3, 10rem);
+```
