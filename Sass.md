@@ -120,3 +120,33 @@ h1 {
 ```
 @include easeOut();
 ```
+# Newbie Pitfalls
+* Example below refers to <h3 class="lg-heading"> and <h3 class="sm-heading" 
+```
+// Headings
+h3 {
+  margin: 0;
+  font-weight: 400;
+  &.lg-heading {
+    font-size: 6rem;
+  }
+  &.sm-heading {
+    margin-bottom: 32px;
+  }
+}
+```
+* Common error 
+h3 {
+...
+  .lg-heading {...}
+  .sm-heading {...}
+}
+* Above case incorrectly assumes the following html:
+```
+<h3> 
+<div class="lg-heading"></div>
+</h3> 
+<h3> 
+<div class="sm-heading"></div>
+</h3>
+```
