@@ -137,3 +137,26 @@ element.className = "slidein";
 ```
 * The html has additional content added " <- EXCITING "
 * The styling for this content is Green
+* Example below: An overlay is added on the condition that the control Flag $show-home-image is true
+```
+@mixin background {
+  @if $show-home-image {
+    &#bg-img {
+      background: $home-image;
+      background-attachment: fixed;
+      background-size: cover;
+      &:after {
+        content:'';
+        z-index: -1;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba($primary-color, $background-opacity);
+      }
+    }
+  }
+}
+
+```
