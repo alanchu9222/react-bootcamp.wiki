@@ -1,4 +1,4 @@
-* Default font size: 1rem = 16px (default html font size)
+1. * Default font size: 1rem = 16px (default html font size)
 * To change 1rem size: redefine the font size for html tag
 * 1em refers to the font size of the parent element
 ## Commonly used Patterns
@@ -208,11 +208,11 @@ element.className = "slidein";
 }
 
 ```
-### Flexbox
+## Flexbox
 * The following key parameters for flexbox
-* display: flex (specify flexbox as the mode of display)
-* flex-direction: row (default), row-reverse, column, column-reverse
-* flex-wrap: wrap (default), nowrap
+### display: flex (specify flexbox as the mode of display)
+### flex-direction: row (default), row-reverse, column, column-reverse
+### flex-wrap: wrap (default), nowrap
 * Note: wrap will over flow to the next row, nowrap will shrink everything to fit in the same row
 * flex-basis: auto (default) --- Note: flex-basis one of the three settings for flex
 * Example:
@@ -222,12 +222,12 @@ flex: 0 1 auto
 * Above example flex: flex-grow flex-shrink flex-basis
 * By default flex-basis=auto means the starting value is the value specified as width/height of the element
 * flex-grow and flex-shrink is used to specify the proportion of change in relation to other elements in the same flex container 
-* align-items: stretch(default), flex-start, flex-end, center
+### align-items: stretch(default), flex-start, flex-end, center
 * Note: align-items in the cross axis (if flex direction is row, cross axis is Y)
-* justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
+### justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
 * Note: justify-content aligns items in the flex-direction.
 * Note: space-between takes all the space from the end and divides evenly with all the items
-* The CSS flex-flow is a shorthand for both flex-direction and flex-wrap properties. It sets the direction of flex items and whether they wrap in a single statement.
+### flex-flow is a shorthand for both flex-direction and flex-wrap properties. It sets the direction of flex items and whether they wrap in a single statement.
 * Example:
 ```
       .box {
