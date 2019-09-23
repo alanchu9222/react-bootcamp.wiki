@@ -41,6 +41,26 @@ a {
 * z-index:2
 * position:fixed
 
+### Background Image
+* Multiple images - the first one will be on top
+```
+background-image: url("../../media/examples/star.png"),
+                  url("../../media/examples/lizard.png");
+```
+* Use transparent color-gradient screen as a filter for an image
+```
+background-image: linear-gradient(rgba(0, 0, 255, 0.5), rgba(255, 255, 0, 0.5)),
+                  url("../../media/examples/lizard.png");
+```
+* Background attachement: fixed (the image will not scroll) or scroll (is default setting)
+```
+  background-image: url("img_tree.gif");
+  min-height: 500px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+```
 ### Transitions
 * transition all 0.5s ease-out
 * all means the rule applies to both background and padding (all properties specified for the particular scope)
