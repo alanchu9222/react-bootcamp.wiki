@@ -50,6 +50,10 @@ overflow: hidden;
 3. scroll - The overflow is clipped, and a scrollbar is added to see the rest of the content
 4. auto - Similar to scroll, but it adds scrollbars only when necessary
 
+### Remove bullet point from line items
+```
+list-style:none;
+```
 ### Remove underline on anchor tags
 * text-decoration: none;
 ```
