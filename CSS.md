@@ -209,19 +209,11 @@ element.className = "slidein";
 
 ```
 ## Flexbox
-* The following key parameters for flexbox
-### display: flex (specify flexbox as the mode of display)
-### flex-direction: row (default), row-reverse, column, column-reverse
-### flex-wrap: wrap (default), nowrap
+### Flex Container
+* display: flex (specify flexbox as the mode of display)
+* flex-direction: row (default), row-reverse, column, column-reverse
+* flex-wrap: wrap (default), nowrap
 * Note: wrap will over flow to the next row, nowrap will shrink everything to fit in the same row
-* flex-basis: auto (default) --- Note: flex-basis one of the three settings for flex
-* Example:
-```
-flex: 0 1 auto
-```
-* Above example flex: flex-grow flex-shrink flex-basis
-* By default flex-basis=auto means the starting value is the value specified as width/height of the element
-* flex-grow and flex-shrink is used to specify the proportion of change in relation to other elements in the same flex container 
 ### align-items: stretch(default), flex-start, flex-end, center
 * Note: align-items in the cross axis (if flex direction is row, cross axis is Y)
 ### justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
@@ -234,4 +226,38 @@ flex: 0 1 auto
         display: flex;
         flex-flow: row wrap;
       }
+```
+### Flex Item
+* flex-basis: auto (default) --- Note: flex-basis one of the three settings for flex
+* Example:
+```
+flex: 0 1 auto
+```
+* Above example flex: flex-grow flex-shrink flex-basis
+* By default flex-basis=auto means the starting value is the value specified as width/height of the element
+* flex-grow and flex-shrink is used to specify the proportion of change in relation to other elements in the same flex container 
+### Example Flexbox CSS
+```
+      .box {
+        display: flex;
+      }
+
+      .one {
+        flex: 1 1 auto;
+      }
+
+      .two {
+        flex: 1 1 auto;
+      }
+
+      .three {
+        flex: 1 1 auto;
+```
+### Example Flexbox HTML
+```
+      <div class="box">
+        <div class="one">One</div>
+        <div class="two">Two</div>
+        <div class="three">Three</div>
+      </div>
 ```
