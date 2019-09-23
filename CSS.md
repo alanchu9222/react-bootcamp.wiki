@@ -31,6 +31,12 @@ overflow: hidden;
 ```
 ### Remove underline on anchor tags
 * text-decoration: none;
+```
+a {
+  color: #fff;
+  text-decoration: none;
+}
+```
 ### Navbar conventions
 * z-index:2
 * position:fixed
