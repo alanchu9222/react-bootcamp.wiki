@@ -370,3 +370,8 @@ grid-template-columns: repeat(3, 10rem);
 ```
 grid-template-columns: 1fr 1fr 1fr;
 ```
+* An item can span multiple columns
+```
+.item5 {  grid-column: span 2;}
+```
+* [Refer to this guide](https://www.freecodecamp.org/news/a-beginners-guide-to-css-grid-3889612c4b35/)
