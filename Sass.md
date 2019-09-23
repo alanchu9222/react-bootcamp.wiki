@@ -75,6 +75,15 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
       }
     }
 ```
+### 6. For Loops
+```
+@for $x from 1 through 4 {
+  .nav-item:nth-child(#{$x}) {
+    transition-delay: $x * 0.1s;
+  }
+}
+
+```
 # Quick Start
 ### Folder structure
 ```
