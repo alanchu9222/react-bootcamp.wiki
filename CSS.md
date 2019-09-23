@@ -302,7 +302,7 @@ flex: 0 1 auto
 * display: block; Forces a new line after the block
 * display: inline; Does not force a new line after the block. Does not allow the height and width to be specified.
 * display: inline-block; Does not force a new line after the block. Allows the height and width to be specified.
-
+* SPAN is the same as INLINE
 ## 3d Translation
 ### Make a panel slide from the top of the screen
 ```
