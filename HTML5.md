@@ -27,3 +27,15 @@ function listener(event) {
 <ul id="output">
 </ul>
 ```
+
+### Header, main, footer
+```
+<body>
+<header></header>
+<main></main>
+<footer></footer>
+</body>
+```
+* Header: navbar
+* Main: main content of the web app
+* Footer: author, copyright info, sitemap, contact info, related docs
