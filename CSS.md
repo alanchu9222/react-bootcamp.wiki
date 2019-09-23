@@ -137,7 +137,7 @@ element.className = "slidein";
 ```
 * The html has additional content added " <- EXCITING "
 * The styling for this content is Green
-* Example below: An overlay is added on the condition that the control Flag $show-home-image is true
+* Example below: A background image with a transparent overlay above it is added on the condition that the control Flag $show-home-image is true
 ```
 @mixin background {
   @if $show-home-image {
