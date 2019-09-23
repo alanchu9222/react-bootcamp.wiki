@@ -297,3 +297,21 @@ flex: 0 1 auto
         <div class="three">Three</div>
       </div>
 ```
+## 3d Translation
+### Make a panel slide from the top of the screen
+```
+  &-nav {
+    margin: 0;
+    padding: 0;
+    background: darken($primary-color, 5);
+    transform: translate3d(0, -100%, 0);
+    @include easeOut;
+
+    &.show {
+      // Slide in from top
+      transform: translate3d(0, 0, 0);
+    }
+  }
+```
+* Note: Initial position is x=0, y=-100%, z=0;
+* Note: Final position is x=0, y=0, z=0;
