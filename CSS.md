@@ -227,3 +227,11 @@ flex: 0 1 auto
 * justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
 * Note: justify-content aligns items in the flex-direction.
 * Note: space-between takes all the space from the end and divides evenly with all the items
+* The CSS flex-flow is a shorthand for both flex-direction and flex-wrap properties. It sets the direction of flex items and whether they wrap in a single statement.
+* Example:
+```
+      .box {
+        display: flex;
+        flex-flow: row wrap;
+      }
+```
