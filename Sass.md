@@ -1,4 +1,67 @@
-*  Folder structure
+### Sass Features
+1. Partial files
+```
+// the following partials will compile into one CSS file
+@import 'globals';
+@import 'type';
+@import 'images';
+@import 'header';
+@import 'nav';
+@import 'page';
+@import 'footer';
+```
+* Note the partials files are named with underscore prefix:
+```
+_header.scss
+```
+2. Nesting
+* Standard selectors
+```
+.parent {
+  display: block;
+ 
+  .child {
+    color: #fff;
+  }
+}
+```
+* Pseudo selectors
+```
+a {
+  color: #369;
+  text-decoration: none;
+ 
+  &:hover {
+    color: #666;
+    text-decoration: underline;
+  }
+ 
+  &:active {
+    outline: 0;
+  }
+}
+```
+* Media queries
+```
+.box {
+  width: 33%;
+  @media screen and (max-width: 600px) {
+    width: 100%;
+  }
+}
+```
+3. Variables - manage colors, adjust colors: lighten, perform calculations: percentage
+```
+$light-blue: #176BEC
+darken($color, $amount) 
+rgba($color, $alpha)
+lighten($light-blue, 10%) 
+percentage($width/$height);
+```
+Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The alpha parameter is a number between 0.0 (fully transparent) and 1.0 (fully opaque).
+4. Minification - SASS combines all CSS in the project into one single minified CSS file.
+
+### Folder structure
 ```
  Root - dist - index.html
              - css --- css files
