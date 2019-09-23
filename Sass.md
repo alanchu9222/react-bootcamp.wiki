@@ -110,6 +110,10 @@ h1 {
 
 * background-color: lighten($primary-color,2)
 ### Reusable snippets
+* Lighten the background color and make it transparent
+```
+background-color: rgba(lighten($primary-color, 2), 0.5);
+```
 * @mixin - definition
 ```
 @mixin easeOut {
