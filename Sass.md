@@ -84,7 +84,7 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
 }
 
 ```
-### 7. Funcions
+### 7. Functions
 ```
 // Set Text Color
 @function set-text-color($color) {
