@@ -41,6 +41,10 @@ services:
     ports:
       - "80:3000"
 ```
+* Note: Port 3000 is expose and Port 3000 is mapped to Port 80 
+* To view the app just: use URL localhost 
+* Port 80 is the default port for http
+* [Reference](https://docs.docker.com/config/containers/container-networking/)
 * .dockerignore
 ```
 node_module
