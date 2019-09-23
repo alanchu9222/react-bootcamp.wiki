@@ -52,7 +52,7 @@ background-image: url("../../media/examples/star.png"),
 background-image: linear-gradient(rgba(0, 0, 255, 0.5), rgba(255, 255, 0, 0.5)),
                   url("../../media/examples/lizard.png");
 ```
-* Background attachement: fixed (the image will not scroll) or scroll (is default setting)
+* Background attachment: fixed (the image will not scroll) or scroll (is default setting)
 ```
   background-image: url("img_tree.gif");
   min-height: 500px;
