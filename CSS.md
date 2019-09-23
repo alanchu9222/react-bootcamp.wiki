@@ -8,6 +8,9 @@
     box-sizing:border-box;
 }
 ```
+### Disable scrollbars on the home page
+```
+```
 ### Remove underline on anchor tags
 * text-decoration: none;
 ### Navbar conventions
