@@ -332,3 +332,7 @@ flex: 0 1 auto
 ```
 * Note: Initial position is x=0, y=-100%, z=0;
 * Note: Final position is x=0, y=0, z=0;
+### Grid vs Flexbox
+* Grid is 2D, FlexBox is 1D
+* Flexbox is older and more widely used.
+*[Reference](https://www.webdesignerdepot.com/2018/09/grid-vs-flexbox-which-should-you-choose/)
