@@ -176,7 +176,7 @@ h3 {
 </h3>
 ```
 
-### & an dnesting in SASS
+### '&' operator and nesting in SASS
 * Html
 ```
      <nav class="menu">
