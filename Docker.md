@@ -1,1 +1,21 @@
-Docker
+# Docker for windows
+1. Upgrade from Windows 10 to Windows 10 Pro
+* Action Center -> Gear Symbol (Settings) -> Update and Security -> Activation -> Store -> Purchase the Update for USD$99
+2. Enable HyperV
+* Enable Virtualisation in BIOS - ESC-F10 on boot - Select SECURITY TAB - Enable Virtualization
+* Enable Virtualisation with Power shell - Launch PowerShell in Admins mode:
+```
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
+``` 
+3. Download and install Docker for windows: Select option to build Linux Containers (not Windows Containers)
+4. Test
+* docker --version
+* docker run hello-world
+* [Reference](https://docs.docker.com/docker-for-windows/)
+# Docker for Node JS and Express
+1. 
+2.
+3.
+4.
+5.
+6.
