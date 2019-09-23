@@ -227,6 +227,17 @@ element.className = "slidein";
         flex-flow: row wrap;
       }
 ```
+
+```
+/* Positional alignment */
+justify-content: center;     /* Pack items around the center */
+justify-content: start;      /* Pack items from the start */
+justify-content: end;        /* Pack items from the end */
+justify-content: flex-start; /* Pack flex items from the start */
+justify-content: flex-end;   /* Pack flex items from the end */
+justify-content: left;       /* Pack items from the left */
+justify-content: right;      /* Pack items from the right */
+```
 ### Flex Item
 * flex-basis: auto (default) --- Note: flex-basis one of the three settings for flex
 * Example:
