@@ -60,8 +60,6 @@ percentage($width/$height);
 ```
 Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The alpha parameter is a number between 0.0 (fully transparent) and 1.0 (fully opaque).
 4. Minification - SASS combines all CSS in the project into one single minified CSS file.
-# Quick Start
-
 5. Mixins
 ```
 @mixin easeOut {
@@ -77,6 +75,7 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
       }
     }
 ```
+# Quick Start
 ### Folder structure
 ```
  Root - dist - index.html
