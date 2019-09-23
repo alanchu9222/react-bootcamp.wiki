@@ -84,6 +84,18 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
 }
 
 ```
+### 7. Funcions
+```
+// Set Text Color
+@function set-text-color($color) {
+    @if (lightness($color) > 40) {
+      @return #000;
+    } @else {
+      @return #fff;
+    }
+  }
+
+```
 # Quick Start
 ### Folder structure
 ```
