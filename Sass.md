@@ -85,6 +85,7 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
 
 ```
 ### 7. Functions
+* Define function in SCSS
 ```
 // Set Text Color
 @function set-text-color($color) {
@@ -94,6 +95,13 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
       @return #fff;
     }
   }
+```
+* Use function in the SCSS
+```
+@import "config"; // The function is defined in the file '_config.scss'
+body {
+  color:set-text-color($primary-color);
+}
 
 ```
 # Quick Start
