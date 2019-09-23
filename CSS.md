@@ -124,7 +124,10 @@ element.className = "slidein";
 * Internet Explorer: -ms-
 * Opera: -o-
 ### Pseudo element: after
-* <p class="exciting-text">Contributing to MDN is easy and fun.</p>
+* Html
+```
+<p class="exciting-text">Contributing to MDN is easy and fun.</p>
+```
 * CSS
 ```
 .exciting-text::after {
