@@ -1,6 +1,21 @@
-1. * Default font size: 1rem = 16px (default html font size)
+* Default font size: 1rem = 16px (default html font size)
 * To change 1rem size: redefine the font size for html tag
 * 1em refers to the font size of the parent element
+* Viewport height/width: VH/VW
+```
+  &-branding,
+  &-nav {
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+    float: left;
+    width: 50%;
+    height: 100vh;
+    overflow: hidden;
+  }
+```
+
 ## Commonly used Patterns
 ### box-sizing: Set the box size to include the borders.
 ```
