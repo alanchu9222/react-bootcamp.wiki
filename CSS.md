@@ -237,10 +237,10 @@ flex: 0 1 auto
 * By default flex-basis=auto means the starting value is the value specified as width/height of the element
 * flex-grow and flex-shrink is used to specify the proportion of change in relation to other elements in the same flex container 
 * Shorthand for flex items: initial, auto, none, <number>
-* flex initial means:  flex: 0 1 auto - items will not grow more than flex-basis size
-* flex auto means:  flex: 1 1 auto - items grow and shrink as required
-* flex none means:  flex: 0 0 auto - items cannot grow or shrink
-* flex <number> means: flex <num> <num> auto - items will shrink and grow based on given proportion
+* flex: initial means:  flex: 0 1 auto - items will not grow more than flex-basis size
+* flex: auto means:  flex: 1 1 auto - items grow and shrink as required
+* flex: none means:  flex: 0 0 auto - items cannot grow or shrink
+* flex: <number> means: flex <num> <num> auto - items will shrink and grow based on given proportion
 
 ### Example Flexbox CSS
 ```
