@@ -417,3 +417,16 @@ grid-template-columns: 1fr 1fr 1fr;
 }
 
 ```
+* Example from abive for mobile device layout
+```
+  .about-info {
+    grid-template-areas:
+      "bioimage"
+      "bio"
+      "job1"
+      "job2"
+      "job3";
+
+    grid-template-columns: 1fr;
+  }
+```
