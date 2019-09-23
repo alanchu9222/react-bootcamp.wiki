@@ -96,6 +96,7 @@ Note: An RGBA color value is specified with: rgba(red, green, blue, alpha). The 
 * Note: node-sass will watch main.scss for changes
 * When change is detected the corresponding file will be updated in /dist/css i.e. in this case main.css
 * Note: The css file is linked in the "head" of the html files concerned
+* From VSCode - run with live server
 
 # SCSS
 * To reference a class of a tag e.g. lg-heading
