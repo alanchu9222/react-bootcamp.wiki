@@ -214,12 +214,12 @@ element.className = "slidein";
 * flex-direction: row (default), row-reverse, column, column-reverse
 * flex-wrap: wrap (default), nowrap
 * Note: wrap will over flow to the next row, nowrap will shrink everything to fit in the same row
-### align-items: stretch(default), flex-start, flex-end, center
+* align-items: stretch(default), flex-start, flex-end, center
 * Note: align-items in the cross axis (if flex direction is row, cross axis is Y)
-### justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
+* justify-content: flex-start(default), flex-end, center, space-around, space-between, space-evenly
 * Note: justify-content aligns items in the flex-direction.
 * Note: space-between takes all the space from the end and divides evenly with all the items
-### flex-flow is a shorthand for both flex-direction and flex-wrap properties. It sets the direction of flex items and whether they wrap in a single statement.
+* flex-flow is a shorthand for both flex-direction and flex-wrap properties. It sets the direction of flex items and whether they wrap in a single statement.
 * Example:
 ```
       .box {
