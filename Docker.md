@@ -13,9 +13,48 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
 * docker run hello-world
 * [Reference](https://docs.docker.com/docker-for-windows/)
 # Docker for Node JS and Express
-1. 
-2.
-3.
-4.
-5.
-6.
+1. At root folder: create Dockerfile, docker-compose.yml, .dockerignore
+* Dockerfile
+```
+FROM node:10
+
+WORKDIR /usr/src/app
+
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .
+
+EXPOSE 3000
+
+CMD ["npm","start"]
+```
+* docker-compose.yml
+```
+version: "3"
+services:
+  app:
+    container_name: food-trucks
+    restart: always
+    build: .
+    ports:
+      - "80:3000"
+```
+* .dockerignore
+```
+node_module
+npm-debug.log
+```
+2. To Run
+```
+docker-compose up
+```
+3. To Run - background
+```
+docker-compose up -d
+```
+4. To  Cleanup 
+```
+docker-compose down
+```
