@@ -121,7 +121,10 @@ h1 {
 @include easeOut();
 ```
 # Newbie Pitfalls
-* Example below refers to <h3 class="lg-heading"> and <h3 class="sm-heading" 
+* Example below refers to 
+```
+<h3 class="lg-heading"> and <h3 class="sm-heading"> 
+```
 ```
 // Headings
 h3 {
