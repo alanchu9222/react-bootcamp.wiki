@@ -442,6 +442,29 @@ grid-template-columns: 1fr 1fr 1fr;
     grid-template-columns: 1fr;
   }
 ```
+* When grid-template-areas are not specified, all the blocks within the class will be dropped into the grid in sequence
+* E.g.
+```
+.projects {
+  display: grid;
+  grid-gap: 0.7rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+```
+```
+    <div class="projects">
+      <div class="item">
+         ...
+      </div>
+      <div class="item">
+         ...
+      </div>
+      <div class="item">
+         ...
+      </div>
+    </div>
+
+```
 ### Border radius
 * The 100px number represents the radius of the rounded border of the element 
 ```
