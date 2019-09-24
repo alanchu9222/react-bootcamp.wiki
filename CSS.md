@@ -417,7 +417,19 @@ grid-template-columns: 1fr 1fr 1fr;
 }
 
 ```
-* Example from abive for mobile device layout
+* Grid setup from above example for desktop
+```
+  display: grid;
+  grid-gap: 30px;
+  grid-template-areas:
+    "bioimage bio bio"
+    "job1 job2 job3";
+  grid-template-columns: repeat(3, 1fr);
+```
+* Note: Two rows, the first row has content that occupy 2 columns. The class BIO occupies two columns.
+* Note: The grid is declared as having three columns.
+
+* Example from above for mobile device layout
 ```
   .about-info {
     grid-template-areas:
