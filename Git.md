@@ -11,3 +11,5 @@ node_modules
 * Note: in windows use the bash shell and vi
 * git add .
 * git commit .
+
+* [Split a folder to a new repository](https://help.github.com/en/articles/splitting-a-subfolder-out-into-a-new-repository)
