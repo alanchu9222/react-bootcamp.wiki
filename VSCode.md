@@ -16,6 +16,10 @@
 ```
 <i class="fab fa-twitter"></i>
 ```
+* i.fas.fa-eye
+```
+<i class="fas fa-eye"></i>
+```
 # Extensions Installed
 * Prettier - On VSCode remember to set to true: Format on save Setting
 * ES7/React/Redux/GraphQL Snippets
