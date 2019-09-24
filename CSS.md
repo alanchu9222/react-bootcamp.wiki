@@ -443,3 +443,11 @@ grid-template-columns: 1fr 1fr 1fr;
   }
 ```
 ### Border radius
+* The 100px number represents the radius of the rounded border of the element 
+```
+#example1 {
+  border: 2px solid red;
+  padding: 10px;
+  border-radius: 100px;
+}
+```
