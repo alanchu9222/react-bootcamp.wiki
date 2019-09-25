@@ -13,6 +13,7 @@ code
 
 # Emmet
 * ![tab] produces boiler plate
+* link[tab] to enter link to stylesheet
 * .classname [tab] produces: div with classname
 * .classname*3 [tab] produces: div with classname (three copies)
 * nav.menu [tab] produces: nav with classname=menu
