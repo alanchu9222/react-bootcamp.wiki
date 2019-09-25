@@ -7,6 +7,7 @@
 * Identify the Action Creators (to change the state):
 * E.g. Select song (An action -> will trigger a reducer to change a state)
 * E.g. App components: App, Song List, Song Detail
+*
 **142 - How Redux App Works**
 * Redux Store = all the Reducers combined - contains the state for the application
 * Provider - accepts the store as a Prop. The APP is inside the provider. It provides information to ALL the components in the App.
