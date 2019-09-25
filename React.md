@@ -32,7 +32,8 @@
 * Import packages : import React from "react";
 
 ## Execute the Application
-* npm start
+* npm start (this will launch browser at localhost:3000) 
+* Note: the app will automatically update when the file is saved next time 
 
 ## Structure of an application
 * hierarchy of components 
