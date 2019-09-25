@@ -1,3 +1,18 @@
+# Git - Ignore 
+```
+touch .gitignore
+vi .gitignore
+
+[insert text] node_modules
+```
+* Remove existing added items in the cache and renew it with the rules specified in gitignore
+```
+git rm -r --cached .
+git add .
+git commit -m "remove gitignore files"
+git push `
+```
+
 # Git
 
 * Unstage all files: git checkout -- .
