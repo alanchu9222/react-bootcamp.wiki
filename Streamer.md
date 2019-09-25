@@ -1,4 +1,18 @@
 # 13 - Integrate React and Redux
+**141 - Design of a Redux App**
+* Function components vs Class based components: With Redux state management, no longer need class based components, Use Function based components instead.
+* Design process
+* Identify the reducers: functions that handle individual states in the applications
+* E.g. Song list reducer, Selected song reducer
+* Identify the Action Creators (to change the state):
+* E.g. Select song (An action -> will trigger a reducer to change a state)
+* E.g. App components: App, Song List, Song Detail
+**142 - How Redux App Works**
+* Redux Store = all the Reducers combined - contains the state for the application
+* Provider - accepts the store as a Prop. The APP is inside the provider. It provides information to ALL the components in the App.
+* Connect - an instance is created for any component that needs to talk to the provider. Connect is a Wrapper for the Component.
+* Context System - Allows any child to connect with any parent without passing through intermediate components. This is used by CONNECT to link the component to the PROVIDER 
+* 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
 # 16 - React Router
