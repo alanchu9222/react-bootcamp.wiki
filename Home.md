@@ -32,7 +32,7 @@
 * [MERN Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
 * [Express Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * [Testing with Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
-
+* [SSH Crash Course - and some DevOps](https://www.youtube.com/watch?v=hQWRp-FdTpc)
 ## Miscellaneous
 [ES6](https://github.com/alanchu9222/react-bootcamp/wiki/ES6)
 @ [ES8](https://github.com/alanchu9222/react-bootcamp/wiki/ES8)
