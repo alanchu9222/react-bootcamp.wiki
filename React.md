@@ -5,11 +5,14 @@
 
 * [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
-**Setting Up a New Computer**
-
-* [Hooks](https://reactjs.org/docs/hooks-intro.html)
-* [Hooks](https://reactjs.org/docs/hooks-intro.html)
-
+**State Management with Redux**
+* Function components vs Class based components: With Redux state management, no longer need class based components, Use Function based components instead.
+* Design process
+* Identify the reducers: functions that handle individual states in the applications
+* E.g. Song list reducer, Selected song reducer
+* Identify the Action Creators (to change the state):
+* E.g. Select song (An action -> will trigger a reducer to change a state)
+* E.g. App components: App, Song List, Song Detail
 
 **Running an application**
 
