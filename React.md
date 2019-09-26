@@ -71,6 +71,7 @@ const selectSong=(song)=>{
 * Example of map state to props 
 * Props accessed directly: instead of "this.props" prefix "props" prefix is used.
 * In this example: song is passed into SongDetail as {song}
+* [Destructuring for Functions](https://dev.to/arnas/destructuring-react-props-for-the-cleaner-code-293)
 * { song } == props.song
 ```
 import React from 'react';
