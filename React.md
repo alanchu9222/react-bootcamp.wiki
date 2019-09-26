@@ -69,7 +69,7 @@ const selectSong=(song)=>{
 ## Patterns
 * Using Redux Connect with Functions
 * Example of map state to props 
-* Props access directly without the "this.props" prefix
+* Props accessed directly without the "this.props" prefix
 ```
 import React from 'react';
 import { connect } from 'react-redux';
