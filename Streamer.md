@@ -50,6 +50,26 @@ const selectSong=(song)=>{
     }
 }
 ```
+**144 - Create reducers index.js file**
+* The reducer handles the static data e.g. song list
+* The reducer handles the getting data from the store e.g. what is the selected song?
+```
+const songReducer = () => {
+  return [
+    { title: "Macarena", duration: "3:00" },
+    { title: "We are the world", duration: "3:18" },
+    { title: "Dilemma", duration: "4:00" },
+    { title: "Careless Whisper", duration: "3:20" },
+    { title: "All Star", duration: "3:15" }
+  ];
+};
+const songSelected = (selectedSong = null, action) => {
+  if (action.type === "SONG_SELECTED") {
+    return action.payload;
+  }
+  return selectedSong;
+};
+```
 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
