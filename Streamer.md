@@ -100,6 +100,7 @@ ReactDOM.render(
 ```
 **147, 148 - Connect Function**
 * Create a component that is wrapped by { connect } 
+* Map the State from the store to the Props in the component
 ```
 import React from "react";
 import { connect } from "react-redux";
