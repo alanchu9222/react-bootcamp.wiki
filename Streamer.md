@@ -113,6 +113,7 @@ const mapStateToProps = state => {
 };
 export default connect(mapStateToProps)(SongList);
 ```
+**150, 151 - Connect Action Creators**
 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
