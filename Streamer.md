@@ -40,9 +40,16 @@ ReactDOM.render(<App />, document.querySelector("#root"));
 ```
 **144 - Create actions index.js file**
 * what is the action we want to create? E.g. Select Song
-*
-*
-
+* /actions/index.js
+```
+// Action Creator
+const selectSong=(song)=>{
+    return {
+        type: "SONG_SELECTED",
+        payload: song
+    }
+}
+```
 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
