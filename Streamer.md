@@ -170,7 +170,7 @@ export default connect(
 # 17 - Authentication with React
 # 18 - Redux Dev Tools
 # 19 - Redux Forms
-# 20 - Video Streamer Project
+# 20 - REST based React App
 # 21 - React Portal
 # 22 - Implementing Streaming Video
 
