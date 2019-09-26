@@ -35,6 +35,15 @@ const selectSong=(song)=>{
 
 ### [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
+# Workflows
+### Set up redux application
+1. Create folder structure with subfolders: components, reducers, actions
+2. Create actions/index.js
+3. Create reducers/index.js
+4. Import Provider into index.js
+
+
+
 # State Management with Redux
 * Function components vs Class based components: With Redux state management, no longer need class based components, Use Function based components instead.
 * Design process
