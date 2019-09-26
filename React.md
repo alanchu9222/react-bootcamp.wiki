@@ -111,11 +111,9 @@ export default connect(mapStateToProps)(SongDetail);
 * npm start (this will launch browser at localhost:3000) 
 * Note: the app will automatically update when the file is saved next time 
 
-## Structure of an application
-* hierarchy of components 
+# React Router
+# React Authentication
+# Redux Form Handling
+# CRUD with React Redux
+# CRUD Application Error Handling 
 
-## Code editor
-* vscode
-
-## Code editor setup
-* 
