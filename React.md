@@ -113,7 +113,7 @@ export default connect(mapStateToProps)(SongDetail);
 
 # React Router
 * npm install react-router-dom
-* Components used: <BrowserRouter> and <Route>
+* Components used: BrowserRouter, Route, Link
 ```
 const App = () => {
   return (
