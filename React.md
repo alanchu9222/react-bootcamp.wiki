@@ -112,6 +112,26 @@ export default connect(mapStateToProps)(SongDetail);
 * Note: the app will automatically update when the file is saved next time 
 
 # React Router
+* npm install react-router-dom
+* Components used: <BrowserRouter> and <Route>
+```
+const App = () => {
+  return (
+    <div>
+      <BrowserRouter>
+        <div>
+          <Route path="/" exact component={Page1}></Route>
+          <Route path="/page2" component={Page2}></Route>
+        </div>
+      </BrowserRouter>
+    </div>
+  );
+};
+```
+* To link to the routes use: <Link>
+```
+<Link to="/"> Navigate to Page One </Link>
+```
 # React Authentication
 # Redux Form Handling
 # CRUD with React Redux
