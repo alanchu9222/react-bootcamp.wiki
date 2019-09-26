@@ -1,5 +1,5 @@
-#Concepts
-###Default vs Named Exports
+# Concepts
+### Default vs Named Exports
 
 
 * Server Side vs Client Side Rendering
