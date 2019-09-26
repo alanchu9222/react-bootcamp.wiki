@@ -70,6 +70,36 @@ const songSelected = (selectedSong = null, action) => {
   return selectedSong;
 };
 ```
+**145 - Set up the Provider**
+* Setup Provider: combineReducer in the reducer/index.js
+```
+import { combineReducers } from "redux";
+
+export default combineReducers({
+  songs: songsReducer,
+  selectedSong: selectedSongReducer
+});
+```
+* Setup the Provider: src/index.js
+* Goal: Get Provider to the top of the Component Heirarchy
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+ReactDOM.render(
+  <Provider store={createStore(reducers)}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
+*
+*
 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
