@@ -1,13 +1,24 @@
 # Concepts
 ### Default vs Named Exports
-
-
-* Server Side vs Client Side Rendering
+* Default export : exports one function 
+```
+// some component description
+export default App 
+```
+* Named export : exports multiple function 
+```
+const selectSong=(song)=>{
+    return {
+        type: "SONG_SELECTED",
+        payload: song
+    }
+}```
+### Server Side vs Client Side Rendering
 * [SSR vs CSR](https://www.freecodecamp.org/news/server-side-rendering-your-react-app-in-three-simple-steps-7a82b95db82e/)
 
-* [Hooks](https://reactjs.org/docs/hooks-intro.html)
+### [Hooks](https://reactjs.org/docs/hooks-intro.html)
 
-**State Management with Redux**
+# State Management with Redux
 * Function components vs Class based components: With Redux state management, no longer need class based components, Use Function based components instead.
 * Design process
 * Identify the reducers: functions that handle individual states in the applications
