@@ -1,3 +1,6 @@
+* [Object Literal](https://www.dyn-web.com/tutorials/object-literal/)
+* A JavaScript object literal is a comma-separated list of name-value pairs wrapped in curly braces. Object literals encapsulate data, enclosing it in a tidy package. This minimizes the use of global variables which can cause problems when combining code.
+
 * [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 ```
 var promise1 = new Promise(function(resolve, reject) {
