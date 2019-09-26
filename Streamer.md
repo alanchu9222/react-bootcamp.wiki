@@ -149,6 +149,19 @@ export default connect(
   }
 )(SongList);
 ```
+### The Connect wrapper function
+* First argument: list of all the props
+* Second argument: list of action creators: when called, they are passed to the "STORE DISPATCHER" to trigger the appropriate reducer function to cause an ACTION
+```
+export default connect(
+  mapStateToProps,
+  {
+    selectSong
+  }
+)(SongList);
+```
+
+
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
 # 16 - React Router
