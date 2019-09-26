@@ -66,7 +66,37 @@ const selectSong=(song)=>{
 **Tricky problems**
 * [Change in state array does not trigger UI change](https://stackoverflow.com/questions/40686956/change-element-in-state-array-does-not-trigger-ui-change)
 * [How does fetch differ from axios](https://github.com/axios/axios/issues/314)
+## Patterns
+* Using Redux Connect with Functions
+* Example of map state to props 
+* Props access directly without the "this.props" prefix
+```
+import React from 'react';
+import { connect } from 'react-redux';
 
+const SongDetail = ({ song }) => {
+  if (!song) {
+    return <div>Select a song</div>;
+  }
+
+  return (
+    <div>
+      <h3>Details for:</h3>
+      <p>
+        Title: {song.title}
+        <br />
+        Duration: {song.duration}
+      </p>
+    </div>
+  );
+};
+
+const mapStateToProps = state => {
+  return { song: state.selectedSong };
+};
+
+export default connect(mapStateToProps)(SongDetail);
+```
 
 ## Standard Workflow
 * create-react-app to-do-list
