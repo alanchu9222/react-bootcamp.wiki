@@ -1,3 +1,16 @@
+# Starting point
+create-react-app project
+cd project
+delete everything in the src folder
+create components folder
+create index.js file
+create app.js in the components folder
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import App from "./components/App";
+ReactDOM.render(<App />, document.querySelector("#root"));
+```
 # 13 - Integrate React and Redux
 **141 - Design of a Redux App**
 * Function components vs Class based components: With Redux state management, no longer need class based components, Use Function based components instead.
