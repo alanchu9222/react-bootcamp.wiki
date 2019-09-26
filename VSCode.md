@@ -12,6 +12,19 @@ code
 [alt][shift][down]
 
 # Emmet
+* Enable Emmet for React JSX files
+```
+File->Preferences->Settings
+Look for icon at the top right hand side (page with a turnaround arrow) - Open Settings (JSON)
+Edit the JSON settings file
+    "emmet.includeLanguages": {
+        "javascript": "javascriptreact"
+    }
+Restart VSCode
+Test: div.ui.container[tab]
+ 
+
+```
 * ![tab] produces boiler plate
 * link[tab] to enter link to stylesheet
 * .classname [tab] produces: div with classname
