@@ -7,6 +7,8 @@ create components folder
 create index.js file
 create app.js in the components folder
 ```
+* npm install redux
+* npm install react-redux
 * npm start to execute and automatically reload when files are updated
 ```
 import React from "react";
