@@ -117,3 +117,5 @@ export default connect(mapStateToProps)(SongDetail);
 # CRUD with React Redux
 # CRUD Application Error Handling 
 
+# Error when running create-react-app
+* Delete files in C:\Users\alan\AppData\Roaming\npm-cache
