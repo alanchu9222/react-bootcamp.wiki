@@ -114,7 +114,39 @@ const mapStateToProps = state => {
 export default connect(mapStateToProps)(SongList);
 ```
 **150, 151 - Connect Action Creators**
+* Action Creator is passed into the component as a Prop by Connect
+* The Action Creator is the event hander for a click event
+```
+import { connect } from "react-redux";
+import { selectSong } from "../actions";
 
+class SongList extends React.Component {
+  renderList() {
+    return this.props.songs.map(song => {
+      return (
+            <button
+              className="ui button primary"
+              onClick={() => this.props.selectSong(song)}
+            >
+              Select
+            </button>
+      );
+    });
+  }
+  render() {
+    return <div>{this.renderList()}</div>;
+  }
+}
+const mapStateToProps = state => {
+  return { songs: state.songs };
+};
+export default connect(
+  mapStateToProps,
+  {
+    selectSong
+  }
+)(SongList);
+```
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
 # 16 - React Router
