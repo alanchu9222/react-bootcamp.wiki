@@ -7,6 +7,7 @@ create components folder
 create index.js file
 create app.js in the components folder
 ```
+* npm start to execute and automatically reload when files are updated
 ```
 import React from "react";
 import ReactDOM from "react-dom";
