@@ -1,10 +1,12 @@
 # Starting point
+```
 create-react-app project
 cd project
 delete everything in the src folder
 create components folder
 create index.js file
 create app.js in the components folder
+```
 ```
 import React from "react";
 import ReactDOM from "react-dom";
