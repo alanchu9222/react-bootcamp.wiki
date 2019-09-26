@@ -70,7 +70,7 @@ const selectedSongReducer = (selectedSong = null, action) => {
   return selectedSong;
 };
 ```
-**145 - Set up the Provider**
+**145, 146 - Set up the Provider**
 * Setup Provider: combineReducer in the src/reducer/index.js
 ```
 import { combineReducers } from "redux";
@@ -98,8 +98,19 @@ ReactDOM.render(
   document.querySelector("#root")
 );
 ```
-*
-*
+**147, 148 - Connect Function**
+* Create a component that is wrapped by { connect } 
+```
+import React from "react";
+import { connect } from 'react-redux';
+
+class SongList extends React.Component {
+  render() {
+    return <div>SongList</div>;
+  }
+}
+export default connect()(SongList);
+```
 
 # 14 - Async Actions with Redux Thunk
 # 15 - Redux Store Design
