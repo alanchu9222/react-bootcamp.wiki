@@ -3,7 +3,7 @@
 touch .gitignore
 vi .gitignore
 
-[insert text] node_modules
+[insert text] node_modules/
 ```
 * Remove existing added items in the cache and renew it with the rules specified in gitignore
 ```
