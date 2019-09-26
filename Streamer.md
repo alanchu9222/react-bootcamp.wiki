@@ -151,7 +151,7 @@ export default connect(
 ```
 ### The Connect wrapper function
 * First argument: list of all the props
-* Second argument: list of action creators: when called, they are passed to the "STORE DISPATCHER" to trigger the appropriate reducer function to cause an ACTION
+* Second argument: list of action creators: when called, they are passed to the "STORE DISPATCHER" to trigger the appropriate reducer function to cause an ACTION. E.g. selectedSongReducer (scroll up and see above)
 ```
 export default connect(
   mapStateToProps,
