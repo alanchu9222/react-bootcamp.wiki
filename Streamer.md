@@ -71,7 +71,7 @@ const songSelected = (selectedSong = null, action) => {
 };
 ```
 **145 - Set up the Provider**
-* Setup Provider: combineReducer in the reducer/index.js
+* Setup Provider: combineReducer in the src/reducer/index.js
 ```
 import { combineReducers } from "redux";
 
