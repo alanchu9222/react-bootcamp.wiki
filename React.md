@@ -1,3 +1,15 @@
+# Conventions
+### Capital letters
+* Used for Component names: e.g. Provider
+* library names are lower case: e.g. 'react-redux';
+### Curly Braces
+* Named export vs default exports: named exports are imported with curly braces
+```
+import { Provider } from 'react-redux';
+``` 
+###
+###
+
 # Concepts
 ### What is a Reducer
 * The reason why a redux reducer is called a reducer is because you could "reduce" a collection of actions and an initial state (of the store) on which to perform these actions to get the resulting final state . ... The reducer is a pure function that takes the current state and an action, and returns the next state.
