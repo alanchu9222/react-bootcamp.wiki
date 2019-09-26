@@ -40,7 +40,8 @@ const selectSong=(song)=>{
 1. Create folder structure with subfolders: components, reducers, actions
 2. Create actions/index.js
 3. Create reducers/index.js
-4. Import Provider into index.js
+4. Import Provider into index.js. Import createStore from 'redux'
+5. import reducers
 
 
 
