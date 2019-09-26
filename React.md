@@ -14,6 +14,8 @@ const selectSong=(song)=>{
     }
 }
 ```
+* When importing named export, use curly braces
+* When importing default export, don't use curly braces
 ### Server Side vs Client Side Rendering
 * [SSR vs CSR](https://www.freecodecamp.org/news/server-side-rendering-your-react-app-in-three-simple-steps-7a82b95db82e/)
 
