@@ -11,8 +11,10 @@ import { Provider } from 'react-redux';
 ###
 ### Local Private Variables - can be used
 * Not necessary to declare type var or const or let 
+* Not necessary to be state or a prop
+* The private variable scope is valid component wide
 * Example: this.auth is declared on first use. and is neither a component state variable nor a prop.
-* The private variable is passed onto the component state to make it available component wide
+* The private variable is available component wide
 ```
 class GoogleAuth extends React.Component {
   componentDidMount() {
