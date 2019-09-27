@@ -63,6 +63,44 @@ var parallelPromise = function() {
 ### Async is only required if followed by Await
 * Async functions enable us to write promise based code as if it were synchronous, but without blocking the execution thread.
 
+### Promise - resolve
+```
+var resolveAfter1Second = function() {
+  console.log("starting fast promise");
+  return new Promise(resolve => {
+    setTimeout(function() {
+      resolve("fast");
+      console.log("fast promise is done");
+    }, 1000);
+  });
+};
+```
+* The promise has a "resolve" passed in 
+* The "resolve" is to return the value when the Promise has completed.
+* The "resolve" value is collected by the .then() function when the Promise is concluded
+
+### Promise - reject
+```
+var willIGetNewPhone = new Promise(
+    function (resolve, reject) {
+        if (isMomHappy) {
+            var phone = {
+                brand: 'Samsung',
+                color: 'black'
+            };
+            resolve(phone); // fulfilled
+        } else {
+            var reason = new Error('mom is not happy');
+            reject(reason); // reject
+        }
+
+    }
+);
+```
+* A 'reject' property can be defined for a promise
+* The logic can lead to a negative outcome, whereby the "reject" method is used to trigger an error for the caller
+* The "error" is caught by the .catch() method attached to the caller function. 
+
 ## ES6
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
