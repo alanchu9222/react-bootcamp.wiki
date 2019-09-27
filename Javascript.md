@@ -102,6 +102,19 @@ var willIGetNewPhone = new Promise(
 * The "error" is caught by the .catch() block attached to the caller function. 
 
 ## ES6
+### Destructuring for Reducers in Redux
+```
+export default (state = INTIAL_STATE, action) => {
+  switch (action.type) {
+    case SIGN_IN:
+      return { ...state, isSignedIn: true, userId: action.payload };
+    case SIGN_OUT:
+      return { ...state, isSignedIn: false, userId: null };
+    default:
+      return state;
+  }
+};
+```
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
 ```
