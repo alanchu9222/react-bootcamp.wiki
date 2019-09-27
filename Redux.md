@@ -1,3 +1,9 @@
+# Redux dev tools
+* Install Redux Dev Tools Chrome Extension
+* at index.js file
+```
+import { createStore, applyMiddleware, compose } from "redux";
+```
 **Store**
 * Stores the state of React Components
 * Receives an Action from the Action Creator
