@@ -1,13 +1,66 @@
+## Javascript
+* JavaScript is a bit like The Faceless Men of the programming world.
+It can be Asynchronous. It can be Functional. It can be Object-oriented. It can be Client-side. It can be Server-side. The list goes on.
+
 ## \_\_proto\_\_
 * When examining the gapi.auth2.getInstance().isSignedIn() there is no get() function even though we can call the get() function
 * The reason? Inheritance. The get() function is specified in the \_\_proto\_\_ or the prototype of the function.
 * Reference: grider.213@2:37
 
 
+
 ## High Order Array Methods
 * array.forEach()
 * 
 
+## Asynchronous function
+* An asynchronous function is a function which operates asynchronously via the event loop
+* It comes with a promise: that a result will be returned in the future.
+* It is declared with async
+* It expects a Promise at the points marked by await
+* Note: await is blocking the code
+* When await is removed, the functions that are called are executed concurrently
+```
+var resolveAfter2Seconds = function() {
+  console.log("starting slow promise");
+  return new Promise(resolve => {
+    setTimeout(function() {
+      resolve("slow");
+      console.log("slow promise is done");
+    }, 2000);
+  });
+};
+
+var resolveAfter1Second = function() {
+  console.log("starting fast promise");
+  return new Promise(resolve => {
+    setTimeout(function() {
+      resolve("fast");
+      console.log("fast promise is done");
+    }, 1000);
+  });
+};
+
+var sequentialStart = async function() {
+  console.log('==SEQUENTIAL START==');
+
+  // 1. Execution gets here almost instantly
+  const slow = await resolveAfter2Seconds();
+  console.log(slow); // 2. this runs 2 seconds after 1.
+
+  const fast = await resolveAfter1Second();
+  console.log(fast); // 3. this runs 3 seconds after 1.
+}
+```
+### TO CATCH A SPECIFIC ASYNC CALL, Use the .then() extension
+```
+// This function does not handle errors. See warning below!
+var parallelPromise = function() {
+  console.log('==PARALLEL with Promise.then==');
+  resolveAfter2Seconds().then((message)=>console.log(message));
+  resolveAfter1Second().then((message)=>console.log(message));
+}
+```
 ## ES6
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
