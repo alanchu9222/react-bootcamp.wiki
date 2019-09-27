@@ -177,7 +177,7 @@ const App = () => {
 * Offer option to sign in if currently signed out: Provide the button with auth.signin()
 * Offer option to sign out if currently signed in: Provide the button with auth.signout()
 
-# Redux Form Handling
+# Redux Quick Start - Boiler Plate
 * npm install redux react-redux
 * Create files: actions/index.js and reducers/index.js
 * Update the src/index.js with following boilerplate format:
@@ -204,6 +204,8 @@ ReactDOM.render(
 import { combineReducers } from "redux";
 export default combineReducers({ replaceMe: () => "Apple" });
 ```
+# Redux Form Handling
+
 # CRUD with React Redux
 # CRUD Application Error Handling 
 
