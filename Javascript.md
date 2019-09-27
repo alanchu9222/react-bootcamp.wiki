@@ -75,8 +75,8 @@ var resolveAfter1Second = function() {
   });
 };
 ```
-* The promise has a "resolve" property declared with a return value on a successful outcome
-* The "resolve" value is collected by the .then() function when the Promise is concluded
+* The promise has a "resolve" value that is returned on a successful outcome
+* The "resolve" value is collected by the .then() block attached to the caller function
 
 ### Promise - reject
 ```
