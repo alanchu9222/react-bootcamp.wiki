@@ -132,6 +132,9 @@ export default connect(
 ```
 * [Ref](https://react-redux.js.org/6.x/using-react-redux/connect-mapdispatch#connect-dispatching-actions-with-mapdispatchtoprops)
 
+***
+
+
 # Usage Example - Getting JSON data from external API and loading the response to the Store
 
 ## App.js
@@ -356,10 +359,15 @@ const mapStateToProps = state => ({
 
 # Reference
 
-[Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM) 
+* [Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM) 
 * Start at 22:00 mins
 
+
+***
+
+
 # Redux Quick Start - Boiler Plate
+
 * npm install redux react-redux
 * Create files: actions/index.js and reducers/index.js
 * Update the src/index.js with following boilerplate format:
@@ -482,5 +490,8 @@ const mapStateToProps = state => {
   return { isSignedIn: state.auth.isSignedIn };
 };
 ```
+
+***
+
 # Redux Form Handling
 
