@@ -132,7 +132,12 @@ const App = () => {
 ```
 <Link to="/"> Navigate to Page One </Link>
 ```
-# React Authentication
+# React Authentication (OAUTH 2.0)
+* Oauth Authentication: Google, Facebook, Linkedin, Github
+*
+*
+*
+*
 # Redux Form Handling
 # CRUD with React Redux
 # CRUD Application Error Handling 
