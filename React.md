@@ -171,7 +171,7 @@ const App = () => {
 * gapi.auth2.getAuthInstance().signOut
 * gapi.auth2.getAuthInstance().isSignedIn.get()
 * gapi.auth2.getAuthInstance().isSignedIn.listen()
-* gapi.auth2.getAuthInstance().currentUser
+* gapi.auth2.getAuthInstance().currentUser.get().getId();
 
 ### Functions within a GoogleAuth Component
 * ComponentDidMount(): Load GoogleAPI and create an instance of auth (use the client id provided)
