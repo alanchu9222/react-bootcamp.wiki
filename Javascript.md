@@ -61,6 +61,9 @@ var parallelPromise = function() {
   resolveAfter1Second().then((message)=>console.log(message));
 }
 ```
+### Async is only required if followed by Await
+* Async functions enable us to write promise based code as if it were synchronous, but without blocking the execution thread.
+
 ## ES6
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
