@@ -16,8 +16,7 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 ## Asynchronous function
 * An asynchronous function is a function which operates asynchronously via the event loop
 * It comes with a promise: that a result will be returned in the future.
-* It is declared with async
-* It expects a Promise at the points marked by await
+* When a function is declared with async. It expects a Promise at the points marked by await
 * Note: await is blocking the code
 * When await is removed, the functions that are called are executed concurrently
 ```
