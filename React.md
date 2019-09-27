@@ -132,10 +132,30 @@ const App = () => {
 ```
 <Link to="/"> Navigate to Page One </Link>
 ```
+
 # React Authentication (OAUTH 2.0)
 * Oauth Authentication: Google, Facebook, Linkedin, Github
-*
-*
+### Local Private Variables - can be used
+* Not necessary to use component state for all variables
+* Example: this.auth is declared on first use. and is neither a component state variable nor a prop.
+```
+class GoogleAuth extends React.Component {
+  componentDidMount() {
+    window.gapi.load("client:auth2", () => {
+      window.gapi.client
+        .init({
+          clientId:
+            "720958182445-5c4rlda25ekg8ep4m0d1qstpr6qnnmdu.apps.googleusercontent.com",
+          scope: "email"
+        })
+        .then(() => {
+          this.auth = window.gapi.auth2.getAuthInstance();
+          //   this.onAuthChange(this.auth.isSignedIn.get());
+          this.auth.isSignedIn.listen(this.onAuthChange);
+        });
+    });
+  }
+```
 *
 *
 # Redux Form Handling
