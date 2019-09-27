@@ -64,3 +64,4 @@
 @ [Video Streamer](https://github.com/alanchu9222/react-bootcamp/wiki/Streamer)
 @ [Balsamiq](https://github.com/alanchu9222/react-bootcamp/wiki/Balsamiq)
 @ [WebPack](https://github.com/alanchu9222/react-bootcamp/wiki/WebPack)
+@ [Authentication](https://github.com/alanchu9222/react-bootcamp/wiki/Authentication)
