@@ -1,3 +1,16 @@
+# Three types of Authentication
+## Traditional
+## OAuth for Servers
+* A token is generated so the server can make requests on behalf of the user
+* Used to access user data when they are not logged in
+* Complicated, the server manages the flow
+## OAuth for JS Browser Apps
+* A token is generated so the browser can make requests on behalf of the user
+* Used to access user data when they are logged in
+* Simple: Google Javascript Libraries manage the workflow
+
+
+
 # Three factors possible to authenticate a person
 * Something that person KNOWS, the person IS, or the person HAS
 * E.g. Knows: Password, DOB
