@@ -235,7 +235,39 @@ export default connect(
 
 ### Integrate reducers with the component
 * Note: REDUCERS COMBINED => State of the Application
+*
+```
+// Use the state isSignedIn as a Prop
+  renderAuthButton() {
+    if (this.props.isSignedIn === null) {
+      return null;
+    } else if (this.props.isSignedIn) {
+      return (
+        <button onClick={this.onSignOutClick} className="ui red google button">
+          <i className="google icon" />
+          Sign Out
+        </button>
+      );
+    } else {
+      return (
+        <button onClick={this.onSignInClick} className="ui red google button">
+          <i className="google icon" />
+          Sign In with Google
+        </button>
+      );
+    }
+  }
+// Map the state isSignedIn to props
+const mapStateToProps = state => {
+  return { isSignedIn: state.auth.isSignedIn };
+};
+// Map State to Props: The first Argument in connect()
+export default connect(
+  mapStateToProps,
+  { signIn, signOut }
+)(GoogleAuth);
 
+```
 # Redux Form Handling
 
 # CRUD with React Redux
