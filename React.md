@@ -226,10 +226,13 @@ import { signIn, signOut } from "../actions";
     }
 // Connect the actions using connect()
 export default connect(
-  mapStateToProps,
+  null,
   { signIn, signOut }
 )(GoogleAuth);
 ```
+* Note: the first argument in the connect function is NULL
+* The actions have been specified, but not yet the reducers
+
 ### Integrate reducers with the component
 
 # Redux Form Handling
