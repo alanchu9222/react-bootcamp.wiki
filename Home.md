@@ -65,3 +65,4 @@
 @ [Balsamiq](https://github.com/alanchu9222/react-bootcamp/wiki/Balsamiq)
 @ [WebPack](https://github.com/alanchu9222/react-bootcamp/wiki/WebPack)
 @ [Authentication](https://github.com/alanchu9222/react-bootcamp/wiki/Authentication)
+@ [Design Templates](https://github.com/alanchu9222/react-bootcamp/wiki/Templates)
