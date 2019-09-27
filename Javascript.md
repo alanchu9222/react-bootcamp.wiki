@@ -13,7 +13,7 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 * array.forEach()
 * 
 
-## Asynchronous function
+## Asynchronous function: caller example - synchronous
 * An asynchronous function is a function which operates asynchronously via the event loop
 * It comes with a promise: that a result will be returned in the future.
 * When a function is declared with async. It expects a Promise at the points marked by await
@@ -51,7 +51,9 @@ var sequentialStart = async function() {
   console.log(fast); // 3. this runs 3 seconds after 1.
 }
 ```
-### TO CATCH the return value of an ASYNC CALL, Use the .then() extension
+### Caller example:Asynchronous/Concurrent
+* To catch the return value of an ASYNC CALL, Use the .then() extension
+* async/await is not required
 ```
 // This function does not handle errors. See warning below!
 var parallelPromise = function() {
