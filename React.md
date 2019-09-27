@@ -206,7 +206,12 @@ export default combineReducers({ replaceMe: () => "Apple" });
 ```
 * Confirm Boiler Plate install is successful - RUN THE APP - MAKE SURE NO ERRORS
 * npm start
-
+* Construct a list of actions creators with following formt
+```
+export const signIn = () => {
+  return { type: "SIGN_IN" };
+};
+```
 # Redux Form Handling
 
 # CRUD with React Redux
