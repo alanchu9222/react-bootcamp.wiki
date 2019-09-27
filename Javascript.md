@@ -75,8 +75,7 @@ var resolveAfter1Second = function() {
   });
 };
 ```
-* The promise has a "resolve" property declared
-* The "resolve" is to return the value when the Promise has completed.
+* The promise has a "resolve" property declared with a return value on a successful outcome
 * The "resolve" value is collected by the .then() function when the Promise is concluded
 
 ### Promise - reject
@@ -97,9 +96,8 @@ var willIGetNewPhone = new Promise(
     }
 );
 ```
-* A 'reject' property can be defined for a promise
-* The logic can lead to a negative outcome, whereby the "reject" method is used to trigger an error for the caller
-* The "error" is caught by the .catch() method attached to the caller function. 
+* A 'reject' value is returned on the unsuccessful outcome as an "error"
+* The "error" is caught by the .catch() block attached to the caller function. 
 
 ## ES6
 * When passing a prop into a function: pass in the individual props as a destructured list.
