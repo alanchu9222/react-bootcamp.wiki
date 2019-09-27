@@ -1,3 +1,17 @@
+## React State Management
+### Form Input Elements - Without Redux
+* The component holds the real state of the object not the DOM
+* The value of the form element: is set by a value contained in component state
+* On change of an input value, the component state is updated to reflect the change
+### Form Input Elements - With Redux-Forms
+* The Store holds the state of the component
+* On change of a form input: an action creator is called
+* The value of the form input is determined by the value in the Store
+* To handle forms specifically: Redux FOrms provides two services
+(1) ReduxForm MapStateToProps
+(2) ReduxForm Action Creator
+
+
 # Conventions
 ### Capital letters
 * Used for Component names: e.g. Provider
