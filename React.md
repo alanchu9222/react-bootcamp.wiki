@@ -212,6 +212,26 @@ export const signIn = () => {
   return { type: "SIGN_IN" };
 };
 ```
+### Integrate action creators with the component
+* Modify the component: e.g. GoogleAuth
+```
+import { connect } from "react-redux";
+import { signIn, signOut } from "../actions";
+// The code that triggers the actions below
+  onAuthChange = isSignedIn => {
+    if (isSignedIn) {
+      this.props.signIn();
+    } else {
+      this.props.signOut();
+    }
+// Connect the actions using connect()
+export default connect(
+  mapStateToProps,
+  { signIn, signOut }
+)(GoogleAuth);
+```
+### Integrate reducers with the component
+
 # Redux Form Handling
 
 # CRUD with React Redux
