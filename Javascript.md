@@ -52,7 +52,7 @@ var sequentialStart = async function() {
   console.log(fast); // 3. this runs 3 seconds after 1.
 }
 ```
-### TO CATCH A SPECIFIC ASYNC CALL, Use the .then() extension
+### TO CATCH the return value of an ASYNC CALL, Use the .then() extension
 ```
 // This function does not handle errors. See warning below!
 var parallelPromise = function() {
