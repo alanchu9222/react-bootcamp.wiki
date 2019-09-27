@@ -171,6 +171,11 @@ const App = () => {
 * gapi.auth2.getAuthInstance().signOut
 * gapi.auth2.getAuthInstance().isSignedIn.get()
 * gapi.auth2.getAuthInstance().isSignedIn.listen()
+### Functions within a GoogleAuth Component
+* ComponentDidMount(): Load GoogleAPI and creathe an instance of auth (use the client id provided)
+* hook up event listener to check if signed in : onAuthChanged
+* Offer option to sign in if currently signed out: Provide the button with auth.signin()
+* Offer option to sign out if currently signed in: Provide the button with auth.signout()
 
 
 # Redux Form Handling
