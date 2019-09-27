@@ -204,6 +204,9 @@ ReactDOM.render(
 import { combineReducers } from "redux";
 export default combineReducers({ replaceMe: () => "Apple" });
 ```
+* Confirm Boiler Plate install is successful - RUN THE APP - MAKE SURE NO ERRORS
+* npm start
+
 # Redux Form Handling
 
 # CRUD with React Redux
