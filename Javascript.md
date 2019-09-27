@@ -75,7 +75,7 @@ var resolveAfter1Second = function() {
   });
 };
 ```
-* The promise has a "resolve" passed in 
+* The promise has a "resolve" property declared
 * The "resolve" is to return the value when the Promise has completed.
 * The "resolve" value is collected by the .then() function when the Promise is concluded
 
