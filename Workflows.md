@@ -1,3 +1,5 @@
+### GAPI documentation for Javascript
+* [GAPI Docs](https://github.com/google/google-api-javascript-client)
 ## Workflows for Authentication
 ### Setting Up OAuth
 1. Create a new project on console.developers.google.com
