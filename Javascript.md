@@ -1,4 +1,4 @@
-## /_/_proto/_/_
+## \_\_proto\_\_
 * When examining the gapi.auth2.getInstance().isSignedIn() there is no get() function even though we can call the get() function
 * The reason? Inheritance. The get() function is specified in the __proto__ or the prototype of the function.
 * Reference: grider.213@2:37
