@@ -358,3 +358,129 @@ const mapStateToProps = state => ({
 
 [Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM) 
 * Start at 22:00 mins
+
+# Redux Quick Start - Boiler Plate
+* npm install redux react-redux
+* Create files: actions/index.js and reducers/index.js
+* Update the src/index.js with following boilerplate format:
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+const store = createStore(reducers);
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
+* Fill in the contents of reducers/index.js as below (Test code to confirm the setup has gone well):
+```
+import { combineReducers } from "redux";
+export default combineReducers({ replaceMe: () => "Apple" });
+```
+* Confirm Boiler Plate install is successful - RUN THE APP - MAKE SURE NO ERRORS
+* npm start
+* Construct a list of actions creators with following formt
+```
+export const signIn = () => {
+  return { type: "SIGN_IN" };
+};
+```
+### Integrate action creators with the component
+* Modify the component: e.g. GoogleAuth
+```
+import { connect } from "react-redux";
+import { signIn, signOut } from "../actions";
+// The code that triggers the actions below
+  onAuthChange = isSignedIn => {
+    if (isSignedIn) {
+      this.props.signIn();
+    } else {
+      this.props.signOut();
+    }
+// Connect the actions using connect()
+export default connect(
+  null,
+  { signIn, signOut }
+)(GoogleAuth);
+```
+* Note: the first argument in the connect function is NULL
+* The actions have been specified, but not yet the reducers
+
+### Integrate reducers with the component
+* Note: REDUCERS COMBINED => State of the Application
+*
+```
+// Use the state isSignedIn as a Prop
+  renderAuthButton() {
+    if (this.props.isSignedIn === null) {
+      return null;
+    } else if (this.props.isSignedIn) {
+      return (
+        <button onClick={this.onSignOutClick} className="ui red google button">
+          <i className="google icon" />
+          Sign Out
+        </button>
+      );
+    } else {
+      return (
+        <button onClick={this.onSignInClick} className="ui red google button">
+          <i className="google icon" />
+          Sign In with Google
+        </button>
+      );
+    }
+  }
+// Map the state isSignedIn to props
+const mapStateToProps = state => {
+  return { isSignedIn: state.auth.isSignedIn };
+};
+// Map State to Props: The first Argument in connect()
+export default connect(
+  mapStateToProps,
+  { signIn, signOut }
+)(GoogleAuth);
+
+```
+### Define the reducers
+```
+// authreducer.js
+const INTIAL_STATE = {
+  isSignedIn: null
+};
+
+export default (state = INTIAL_STATE, action) => {
+  switch (action.type) {
+    case "SIGN_IN":
+      return { ...state, isSignedIn: true };
+    case "SIGN_OUT":
+      return { ...state, isSignedIn: false };
+    default:
+      return state;
+  }
+};
+```
+```
+// index.js
+import { combineReducers } from "redux";
+import authReducer from "./authreducer";
+export default combineReducers({
+  auth: authReducer
+});
+```
+* Note: the reducer component "auth" is referred to in the GoogleAuth component in MapStateToProps
+```
+const mapStateToProps = state => {
+  return { isSignedIn: state.auth.isSignedIn };
+};
+```
+# Redux Form Handling
+
