@@ -500,4 +500,8 @@ const mapStateToProps = state => {
 ***
 
 # Redux Form Handling
-
+* Use this version: latest version has bugs
+```
+npm install redux-form@8.1.0
+```
+* 
