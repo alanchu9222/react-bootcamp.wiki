@@ -293,7 +293,12 @@ import authReducer from "./authreducer";
 export default combineReducers({
   auth: authReducer
 });
-
+```
+* Note: the reducer component "auth" is referred to in the GoogleAuth component in MapStateToProps
+```
+const mapStateToProps = state => {
+  return { isSignedIn: state.auth.isSignedIn };
+};
 ```
 # Redux Form Handling
 
