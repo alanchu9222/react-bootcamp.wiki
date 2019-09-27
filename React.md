@@ -234,6 +234,7 @@ export default connect(
 * The actions have been specified, but not yet the reducers
 
 ### Integrate reducers with the component
+* Note: REDUCERS COMBINED => State of the Application
 
 # Redux Form Handling
 
