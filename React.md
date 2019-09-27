@@ -156,8 +156,12 @@ const App = () => {
 
 # React Authentication (OAUTH 2.0)
 * Oauth Authentication: Google, Facebook, Linkedin, Github
-*
-*
+* gapi.auth2.getAuthInstance().signIn
+* gapi.auth2.getAuthInstance().signOut
+* gapi.auth2.getAuthInstance().isSignedIn.get()
+* gapi.auth2.getAuthInstance().isSignedIn.listen()
+
+
 # Redux Form Handling
 # CRUD with React Redux
 # CRUD Application Error Handling 
