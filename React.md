@@ -8,8 +8,8 @@
 * On change of a form input: an action creator is called
 * The value of the form input is determined by the value in the Store
 * To handle forms specifically: Redux FOrms provides two services
-(1) ReduxForm MapStateToProps
-(2) ReduxForm Action Creator
+1. ReduxForm MapStateToProps
+2. ReduxForm Action Creator
 
 
 # Conventions
