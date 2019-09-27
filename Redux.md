@@ -3,7 +3,14 @@
 * at index.js file
 ```
 import { createStore, applyMiddleware, compose } from "redux";
+const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
+const store = createStore(
+  reducers,
+  composeEnhancers(applyMiddleware())
+);
 ```
+# Concepts
+
 **Store**
 * Stores the state of React Components
 * Receives an Action from the Action Creator
