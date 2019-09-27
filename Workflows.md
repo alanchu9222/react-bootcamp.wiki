@@ -13,4 +13,7 @@
 ```
     <script src="https://apis.google.com/js/api.js"></script>
 ```
+* Test: run the app. npm start
+* Open the console: type gapi
+* Expect the response of an object {Load}
 ## Workflows for APIs
