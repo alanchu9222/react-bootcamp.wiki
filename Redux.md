@@ -9,6 +9,10 @@ const store = createStore(
   composeEnhancers(applyMiddleware())
 );
 ```
+* Debug session
+```
+localhost:3000?debug_session=somerandomstring
+```
 # Concepts
 
 **Store**
