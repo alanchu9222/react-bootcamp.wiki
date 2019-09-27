@@ -7,4 +7,10 @@
 5. Make sure lib gets called whenever user clicks on the Login button
 6. Ref: Grider 209@0:30
 
+### Install Google API Library
+* Update the file /public/index/html
+* insert the following in the head section
+```
+    <script src="https://apis.google.com/js/api.js"></script>
+```
 ## Workflows for APIs
