@@ -177,8 +177,33 @@ const App = () => {
 * Offer option to sign in if currently signed out: Provide the button with auth.signin()
 * Offer option to sign out if currently signed in: Provide the button with auth.signout()
 
-
 # Redux Form Handling
+* npm install redux react-redux
+* Create files: actions/index.js and reducers/index.js
+* Update the src/index.js with following boilerplate format:
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+const store = createStore(reducers);
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
+* Fill in the contents of reducers/index.js as below (Test code to confirm the setup has gone well):
+```
+import { combineReducers } from "redux";
+export default combineReducers({ replaceMe: () => "Apple" });
+```
 # CRUD with React Redux
 # CRUD Application Error Handling 
 
