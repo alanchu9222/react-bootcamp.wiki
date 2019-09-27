@@ -357,7 +357,9 @@ const mapStateToProps = state => ({
 ## Install redux in the client folder
 * npm install redux redux-thunk react-redux
 
-# Reference
+***
+
+# Reference - Traversy
 
 * [Redux Crash Course](https://www.youtube.com/watch?v=93p3LxR9xfM) 
 * Start at 22:00 mins
@@ -366,7 +368,7 @@ const mapStateToProps = state => ({
 ***
 
 
-# Redux Quick Start - Boiler Plate
+# Redux Quick Start - Boiler Plate - Grider
 
 * npm install redux react-redux
 * Create files: actions/index.js and reducers/index.js
