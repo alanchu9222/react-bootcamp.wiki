@@ -14,8 +14,12 @@
 
 # Conventions
 ### Capital letters
-* Used for Component names: e.g. Provider
-* library names are lower case: e.g. 'react-redux';
+* Used for Component names: e.g. Provider, Field
+* Function names are lower case: e.g. connect, reduxForm;
+* Example
+```
+import {Field, reduxForm} from 'redux-form';
+```
 ### Curly Braces
 * Named export vs default exports: named exports are imported with curly braces
 ```
