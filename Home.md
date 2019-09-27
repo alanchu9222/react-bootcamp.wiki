@@ -67,4 +67,3 @@
 @ [Authentication](https://github.com/alanchu9222/react-bootcamp/wiki/Authentication)
 @ [Design Templates](https://github.com/alanchu9222/react-bootcamp/wiki/Templates)
 @ [Quick Start Workflows](https://github.com/alanchu9222/react-bootcamp/wiki/Workflows)
-@ [npm](https://github.com/alanchu9222/react-bootcamp/wiki/npm)
