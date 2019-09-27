@@ -12,6 +12,7 @@ import { Provider } from 'react-redux';
 ### Local Private Variables - can be used
 * Not necessary to use component state for all variables
 * Example: this.auth is declared on first use. and is neither a component state variable nor a prop.
+* The scope of this.auth is valid across the entire component
 ```
 class GoogleAuth extends React.Component {
   componentDidMount() {
@@ -24,7 +25,6 @@ class GoogleAuth extends React.Component {
         })
         .then(() => {
           this.auth = window.gapi.auth2.getAuthInstance();
-          //   this.onAuthChange(this.auth.isSignedIn.get());
           this.auth.isSignedIn.listen(this.onAuthChange);
         });
     });
