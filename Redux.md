@@ -504,7 +504,7 @@ const mapStateToProps = state => {
 ```
 npm install redux-form@8.1.0
 ```
-*** Field Handling (Grider 231) ***
+**Field Handling (Grider 231)**
 * Use the Field component for connecting the form to every field
 * Notice: component={this.renderInput}
 ```
@@ -533,7 +533,7 @@ npm install redux-form@8.1.0
     );
   }
 ```
-*** Form Handling (Grider 232) ***
+**Form Handling (Grider 232)**
 * Use a prop from redux-forms for connecting the event handler: this.props.handleSubmit
 ```
       <form
