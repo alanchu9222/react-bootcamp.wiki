@@ -8,3 +8,7 @@
 | Create Record    | POST   | /streams     | Single Record    |
 | Update Record    | PUT    | /streams/:id | Single Record    |
 | Delete Record    | DELETE | /streams/:id | Nothing          |
+
+* Resources
+* [jsonplaceholder](http://jsonplaceholder.typicode.com/)
+* [jsonserver](http://jsonplaceholder.typicode.com/)
