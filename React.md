@@ -9,7 +9,8 @@
 ```
 {...formProps}, label
 ```
-
+* formProps include ...input and meta
+* where ...input = onChange and value
 ## React State Management
 ### Form Input Elements - Without Redux
 * The component holds the real state of the object not the DOM
