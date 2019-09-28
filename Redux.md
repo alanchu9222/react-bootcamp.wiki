@@ -550,3 +550,23 @@ npm install redux-form@8.1.0
 ```
 * Old way: onSubmit is handling an event object
 * New way: onSubmit is handling the form values: i.e. title, description, etc
+
+# Redux Thunk - middleware to help make requests in a redux application
+* npm install redux react-redux axios redux-thunk
+* Boilerplate index.js
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+ReactDOM.render(
+  <Provider store={createStore(reducers)}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
