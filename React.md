@@ -5,7 +5,7 @@
     <Field name="title" component={this.renderInput} label="Enter Title" />
 </form>
 ```
-* Within the Field Component, the props are:
+* Within the renderInput Component, the props are:
 ```
 {...formProps}, label
 ```
