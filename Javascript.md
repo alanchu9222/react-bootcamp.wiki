@@ -115,7 +115,6 @@ var willIGetNewPhone = new Promise(
   }
 ```
 * With destructuring
-### Destructuring for Reducers in Redux
 ```
   renderInput(formProps) {
     return <input {...formProps.input} />;
@@ -127,7 +126,7 @@ var willIGetNewPhone = new Promise(
     return <input {...input} />;
   }
 ```
-
+### Destructuring for Reducers in Redux
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
 ```
