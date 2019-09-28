@@ -1,3 +1,9 @@
+## UI Design Conventions
+* Turn Off AutoComplete on Form Input
+```
+         <input {...input} autoComplete="off" />
+```
+* 
 ## What is a Prop?
 * Example: this is a Field component being used in a React App
 ```
