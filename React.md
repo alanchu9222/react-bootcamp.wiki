@@ -24,6 +24,40 @@
 1. ReduxForm MapStateToProps
 2. ReduxForm Action Creator
 
+## Redux Form Validation
+* A redux form has a the following features
+1. Each input is connected via a "Field" component
+```
+        <Field name="title" component={this.renderInput} label="Enter Title" />
+```
+2. The submit handler passes through the handleSubmit prop from redux form
+```
+      <form
+        onSubmit={this.props.handleSubmit(this.onSubmit)}
+        className="ui form error"
+      >
+```
+3. Form validation is handled by a middleware function: normally called "validate"
+```
+const validate = formValues => {
+    const errors = {};
+  
+    if (!formValues.title) {
+      errors.title = 'You must enter a title';
+    }
+  
+    if (!formValues.description) {
+      errors.description = 'You must enter a description';
+    }
+  
+    return errors;
+  };
+export default reduxForm({
+  form: "streamCreate", 
+  validate
+})(StreamCreate);
+```
+4. The component does not need to handle event objects, only "formValues" maintained by redux-forms
 
 # Conventions
 ### Capital letters
