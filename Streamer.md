@@ -171,6 +171,7 @@ export default connect(
 # 18 - Redux Dev Tools
 # 19 - Redux Forms
 # 20 - REST based React App
+### 340 - Asynchronous Actions with Redux Thunk
 # 21 - React Portal
 # 22 - Implementing Streaming Video
 
