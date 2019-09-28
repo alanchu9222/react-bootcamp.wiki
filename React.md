@@ -1,3 +1,15 @@
+## What is a Prop?
+* Example: this is a Field component being used in a React App
+```
+<form>
+    <Field name="title" component={this.renderInput} label="Enter Title" />
+</form>
+```
+* Within the Field Component, the props are:
+```
+{...formProps}, label
+```
+
 ## React State Management
 ### Form Input Elements - Without Redux
 * The component holds the real state of the object not the DOM
