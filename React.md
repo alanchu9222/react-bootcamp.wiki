@@ -65,7 +65,58 @@ export default reduxForm({
 ```
 4. The component does not need to handle event objects, only "formValues" maintained by redux-forms
 5. Instead of connect() helper function. the reduxForm helper function is used.
+## Redux Form Error Handling
+1. The redux-form Field is passed the props that contain "meta" field
+```
+         <Field name="title" component={this.renderInput} label="Enter Title" />
+```
+* Notice: component={this.renderInput}
+```
+  render() {
+    return (
+      <form
+        onSubmit={this.props.handleSubmit(this.onSubmit)}
+        className="ui form error"
+      >
+        <Field name="title" component={this.renderInput} label="Enter Title" />
+        <Field
+          name="description"
+          component={this.renderInput}
+          label="Enter Description"
+        />
+        <button className="ui button primary">Submit</button>
+      </form>
+    );
+  }
+```
+2. The "meta" property contains "error" message for the field that is populated during validation process.
+* The error is displayed together with the input element
+```
+  renderInput = ({ input, label, meta }) => {
+    const className = `field ${meta.error && meta.touched ? "error" : ""}`;
+    return (
+      <div className={className}>
+        <label>{label}</label>
+        <input {...input} autoComplete="off" />
+        {this.renderError(meta)}
+      </div>
+    );
+  };
+```
+3. The error message is conditionally rendered. depending on the "meta.touched" state.
+* touch is true when the input element is inFocus and false when not inFocus
+```
+  renderError({ error, touched }) {
+    if (touched && error) {
+      return (
+        <div className="ui error message">
+          <div className="header">{error}</div>
+        </div>
+      );
+    }
+  }
 
+```
 # Conventions
 ### Capital letters
 * Used for Component names: e.g. Provider, Field
