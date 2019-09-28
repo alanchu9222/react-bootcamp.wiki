@@ -20,6 +20,7 @@
 * [Html](https://github.com/alanchu9222/react-bootcamp/wiki/HTML5)
 * [VSCode](https://github.com/alanchu9222/react-bootcamp/wiki/VSCode)
 * [Node JS](https://github.com/alanchu9222/react-bootcamp/wiki/Node-JS)
+* [RESTful Convention](https://github.com/alanchu9222/react-bootcamp/wiki/RESTfulConvention)
 * [CI](https://github.com/alanchu9222/react-bootcamp/wiki/CI)
 * [Mocha/Jasmine](https://github.com/alanchu9222/react-bootcamp/wiki/Mocha)
 * [Git](https://github.com/alanchu9222/react-bootcamp/wiki/Git)
