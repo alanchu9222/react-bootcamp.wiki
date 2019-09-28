@@ -541,3 +541,11 @@ npm install redux-form@8.1.0
         className="ui form error"
       >
 ```
+* onSubmit no longer required to handle the event.preventDefault() 
+* Input props is not an "event" input props is a set of form related values. 
+```
+    onSubmit = formValues => {
+      this.props.createStream(formValues);
+    };
+
+```
