@@ -103,6 +103,22 @@ var willIGetNewPhone = new Promise(
 
 # ES6
 ### Destructuring in Redux Form
+* Form is declared as follows. Notice the mapping of a compinent to each field in the form
+```
+  render() {
+    return (
+      <form>
+        <Field name="title" component={this.renderInput} label="Enter Title" />
+        <Field
+          name="description"
+          component={this.renderInput}
+          label="Enter Description"
+        />
+        <button className="ui button primary">Submit</button>
+      </form>
+    );
+  }
+```
 * Old way
 ```
   renderInput(formProps) {
