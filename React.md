@@ -66,7 +66,7 @@ export default reduxForm({
 4. The component does not need to handle event objects, only "formValues" maintained by redux-forms
 5. Instead of connect() helper function. the reduxForm helper function is used.
 ## Redux Form Error Handling
-1. The redux-form Field is passed the props that contain "meta" field
+1. The redux-form Field is connected to the component that renders the input element via form-props that contain "meta" field
 ```
          <Field name="title" component={this.renderInput} label="Enter Title" />
 ```
