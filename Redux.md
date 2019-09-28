@@ -547,5 +547,6 @@ npm install redux-form@8.1.0
     onSubmit = formValues => {
       this.props.createStream(formValues);
     };
-
 ```
+* Old way: onSubmit is handling an event object
+* New way: onSubmit is handling the form values: i.e. title, description, etc
