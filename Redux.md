@@ -552,6 +552,7 @@ npm install redux-form@8.1.0
 * New way: onSubmit is handling the form values: i.e. title, description, etc
 
 # Redux Thunk - middleware to help make requests in a redux application
+# Blog demo App - Grider 156
 * npm install redux react-redux axios redux-thunk
 * Boilerplate index.js
 ```
