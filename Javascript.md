@@ -103,7 +103,7 @@ var willIGetNewPhone = new Promise(
 
 # ES6
 ### Destructuring in Redux Form
-* Form is declared as follows. Notice the mapping of a compinent to each field in the form
+* Form is declared as follows. Notice the mapping of an input component to each field in the form
 ```
   render() {
     return (
