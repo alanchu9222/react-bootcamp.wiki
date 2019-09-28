@@ -58,6 +58,7 @@ export default reduxForm({
 })(StreamCreate);
 ```
 4. The component does not need to handle event objects, only "formValues" maintained by redux-forms
+5. Instead of connect() helper function. the reduxForm helper function is used.
 
 # Conventions
 ### Capital letters
