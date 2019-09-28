@@ -101,20 +101,33 @@ var willIGetNewPhone = new Promise(
 * A 'reject' value is returned on the unsuccessful outcome as an "error"
 * The "error" is caught by the .catch() block attached to the caller function. 
 
-## ES6
+# ES6
+### Destructuring in Redux Form
+* Old way
+```
+  renderInput(formProps) {
+    return (
+      <input
+        onChange={formProps.input.onChange}
+        value={formProps.input.value}
+      />
+    );
+  }
+```
+* With destructuring
 ### Destructuring for Reducers in Redux
 ```
-export default (state = INTIAL_STATE, action) => {
-  switch (action.type) {
-    case SIGN_IN:
-      return { ...state, isSignedIn: true, userId: action.payload };
-    case SIGN_OUT:
-      return { ...state, isSignedIn: false, userId: null };
-    default:
-      return state;
+  renderInput(formProps) {
+    return <input {...formProps.input} />;
   }
-};
 ```
+* Destructuring the form input to further simplify the code
+```
+  renderInput({input}) {
+    return <input {...input} />;
+  }
+```
+
 * When passing a prop into a function: pass in the individual props as a destructured list.
 * Example: { firstName, lastName, email, doSomethingAmazing } instead of passing in props
 ```
