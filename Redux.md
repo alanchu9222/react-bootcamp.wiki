@@ -1,5 +1,7 @@
-# Redux Cycle: Grider 163
+### Redux Cycle: Grider 163
 * Action Creator - Action - dispatch - Reducers - State
+### Redux Cycle: Grider 164
+* Action Creator - Action - dispatch - MiddleWare - Reducers - State
 
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
