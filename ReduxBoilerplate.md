@@ -118,7 +118,7 @@ const formWrapped = reduxForm({
 
 export default connect(null, {createStream})(formWrapped);
 ```
-* Note: createStream is the Action Creator called on submit of the form
+* Note: **createStream** is the Action Creator called on submit of the form
 * Note: connect() the first argument is mapStateToProps, the second argument is a list of Action Creators
 * At the Action Creators. E.g. /src/actions/index.js
 ```
