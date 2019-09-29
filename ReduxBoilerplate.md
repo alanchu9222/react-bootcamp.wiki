@@ -158,3 +158,5 @@ ReactDOM.render(
 ```
 * Test: chrome-dev-tools
 * Look at the network panel: filter for XHR requests 
+* Test: db.json
+* Look at the db.json file contents: confirm that new record has been added
