@@ -1,7 +1,9 @@
 ## Redux Thunk - middleware to help make requests in a redux application
 ### Blog demo App - Grider 156
+* create-react-app blog
 * npm install redux react-redux axios redux-thunk
-* Boilerplate index.js
+* remove all contents from src folder
+* Boilerplate src/index.js
 ```
 import React from "react";
 import ReactDOM from "react-dom";
