@@ -1,5 +1,5 @@
 ## Redux Thunk - middleware to help make requests in a redux application
-### Blog demo App - Grider 156
+### Blog demo App - Grider 156 (Part 14)
 * create-react-app blog
 * npm install redux react-redux axios redux-thunk
 * remove all contents from src folder
