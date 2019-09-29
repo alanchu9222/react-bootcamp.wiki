@@ -8,6 +8,7 @@
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
+* [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
 * [MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/AWS)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
