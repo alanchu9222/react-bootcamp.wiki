@@ -56,6 +56,13 @@ export const fetchPosts = async () => {
   };
 };
 ```
+* Json Placeholder example code
+```
+import axios from "axios";
+export default axios.create({
+  baseURL: "https://jsonplaceholder.typeicode.com"
+});
+```
 * Note: dispatch will get a value when the response is obtained sometime in the future
 * **Refactored action creator with ES6**
 ```
