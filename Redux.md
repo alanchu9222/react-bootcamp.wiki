@@ -602,3 +602,8 @@ export default App;
 4. Action Creator calls an action with the data as payload
 5. A reducer sees the action, and updates the state
 6. The component rerenders because the state has been updated.
+* Notes:
+1. ComponentDidMount makes a Call to the API using the ACTION CREATOR
+2. ACTION CREATOR is responsible for making an API Request
+3. MapStateToProps - when state changes, the component will re-render
+
