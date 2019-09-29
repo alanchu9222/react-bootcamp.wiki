@@ -21,8 +21,9 @@ ReactDOM.render(
 * Boilerplate: src/reducers/index.js
 ```
 import { combineReducers } from "redux";
-export default combineReducers({});
-
+export default combineReducers({
+  dummy: () => "This is a dummy reducer"
+});
 ```
 * Boilerplate: src/componente/App.js
 ```
