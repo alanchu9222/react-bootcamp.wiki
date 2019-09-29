@@ -27,7 +27,7 @@ export default combineReducers({
   dummy: () => "This is a dummy reducer"
 });
 ```
-* Boilerplate: src/componente/App.js
+* Boilerplate: src/components/App.js
 ```
 import React from "react";
 
@@ -37,6 +37,14 @@ const App = () => {
 
 export default App;
 
+```
+* Boilderplate: src/actions/index.js
+```
+export const fetchPosts = () => {
+  return {
+    type: "FETCH_POSTS"
+  };
+};
 ```
 * Semantic UI CDN
 * https://cdnjs.com/libraries/semantic-ui
