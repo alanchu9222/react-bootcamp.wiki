@@ -102,10 +102,24 @@ export default axios.create({
   baseURL: "http://localhost:3001"
 });
 ```
-* At the Create Record Component 
+* At the Create Record Component. E.g. components/streams/StreamCreate.js 
 ```
 import streams from "../apis/streams";
+import { connect } from "react-redux";
+import { createStream } from "../../actions";
+  onSubmit = formValues => {
+    this.props.onSubmit(formValues);
+  };
+
+const formWrapped = reduxForm({
+  form: "streamCreate",
+  validate
+})(StreamCreate);
+
+export default connect(null, {createStream})(formWrapped);
 ```
+* Note: createStream is the Action Creator called on submit of the form
+* Note: connect() the first argument is mapStateToProps, the second argument is a list of Action Creators
 * At the Action Creators. E.g. /src/actions/index.js
 ```
 import streams from "../apis/streams";
