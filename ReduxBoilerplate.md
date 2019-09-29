@@ -106,8 +106,7 @@ export default axios.create({
 ```
 import streams from "../apis/streams";
 ```
-* At the Action Creators
-* E.g. /src/actions/index.js
+* At the Action Creators. E.g. /src/actions/index.js
 ```
 import streams from "../apis/streams";
 
