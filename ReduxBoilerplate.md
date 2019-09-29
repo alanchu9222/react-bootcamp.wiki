@@ -91,7 +91,7 @@ export const fetchPosts = () => {
 ```
 * npm start
 * The server is now running at port 3001
-### Create a Record Redux/REST - Grider 240-241
+### Create a Record Redux/REST - Grider 240-241 - Action Creator Setup
 * npm install axios redux-thunk
 * Create the file containing api 
 * Example: src/apis/streams.js
