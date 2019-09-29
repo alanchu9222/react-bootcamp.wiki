@@ -104,7 +104,7 @@ export default connect(null, {fetchPosts:fetchPosts})(PostList);
 * Note: instead of mutating the state, return the new state so that the Application will trigger an update
 * Rules for implementing reducers
 ![Reducers](https://github.com/alanchu9222/react-bootcamp/blob/master/reducers.png)
-* Example of a reducer
+* Example of a reducer: src/reducer/authReducer.js
 ```
 import { SIGN_IN, SIGN_OUT } from '../actions/types';
 
@@ -124,7 +124,7 @@ export default (state = INTIAL_STATE, action) => {
   }
 };
 ```
-* Example of a Redux Store
+* Example of a Redux Store : src/reducer/index.js
 ```
 import { combineReducers } from 'redux';
 import { reducer as formReducer } from 'redux-form';
