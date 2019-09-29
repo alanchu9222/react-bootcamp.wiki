@@ -39,7 +39,7 @@ ReactDOM.render(
 ```
 **Action Creators Synchronous action**
 ```
-export const fetchPosts = async () => {
+export const fetchPosts = () => {
   return {
     type: "FETCH_POSTS",
     payload: response
