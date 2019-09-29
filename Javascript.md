@@ -102,6 +102,19 @@ var willIGetNewPhone = new Promise(
 * The "error" is caught by the .catch() block attached to the caller function. 
 
 # ES6
+### Key interpolation Syntax
+```
+export default (state = {}, action) => {
+  switch (action.type) {
+    case FETCH_STREAM:
+      return { ...state, [action.payload.id]: action.payload };
+    default:
+      return state;
+  }
+};
+
+```
+
 ### Destructuring in Redux Form
 * Form is declared as follows. Notice the mapping of an input component to each field in the form
 ```
