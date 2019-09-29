@@ -49,7 +49,7 @@ export const fetchPosts = () => {
 **Action creators - Asynchronous action - with thunk middleware**
 ```
 import jsonPlaceholder from "../apis/jsonPlaceholder";
-export const fetchPosts = async () => {
+export const fetchPosts = () => {
   return async function(dispatch, getState) {
     const response = await jsonPlaceholder.get("/posts");
     dispatch({ type: "FETCH_POSTS", payload: response });
