@@ -37,7 +37,7 @@ ReactDOM.render(
   document.querySelector("#root")
 );
 ```
-** Action Creators Synchronous action **
+**Action Creators Synchronous action**
 ```
 export const fetchPosts = async () => {
   return {
@@ -46,7 +46,7 @@ export const fetchPosts = async () => {
   };
 };
 ```
-** Action creators - Asynchronous action - with thunk middleware **
+**Action creators - Asynchronous action - with thunk middleware**
 ```
 import jsonPlaceholder from "../apis/jsonPlaceholder";
 export const fetchPosts = async () => {
