@@ -122,10 +122,11 @@ export default connect(null, {createStream})(formWrapped);
 * Note: connect() the first argument is mapStateToProps, the second argument is a list of Action Creators
 * At the Action Creators. E.g. /src/actions/index.js
 ```
+import { CREATE_STREAM } from "./types";
 import streams from "../apis/streams";
-
-export const createStream =formValues => async dispatch => {
-  streams.post('/streams', formValues)
+export const createStream = formValues => async dispatch => {
+  streams.post("/streams", formValues);
+  dispatch({ type: CREATE_STREAM, payload: response });
 };
 ``` 
 * Ensure that the src/index.js has Middleware capability all set up
