@@ -1,0 +1,38 @@
+# Redux Boiler Plate
+## Redux Thunk - middleware to help make requests in a redux application
+### Blog demo App - Grider 156
+* npm install redux react-redux axios redux-thunk
+* Boilerplate index.js
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+ReactDOM.render(
+  <Provider store={createStore(reducers)}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
+* Boilerplate: src/reducers/index.js
+```
+import { combineReducers } from "redux";
+export default combineReducers({});
+
+```
+* Boilerplate: src/componente/App.js
+```
+import React from "react";
+
+const App = () => {
+  return <div className="ui container">App</div>;
+};
+
+export default App;
+
+```
