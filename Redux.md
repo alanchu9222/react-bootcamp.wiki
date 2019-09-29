@@ -1,3 +1,4 @@
+## Redux - Action Creators for Asynchronous Events
 ### Redux Cycle without Middleware: Grider 163 - Synchronous Events
 * Action Creator - Action - dispatch - Reducers - State
 * Reducers handle ONLY a plain object: {type, payload}
