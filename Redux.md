@@ -9,10 +9,9 @@
 
 ### Redux Cycle with Redux Thunk: Grider 165
 * Redux Thunk Cycle
-* Is the Action an Object or a Function
-* If Plain Object do nothing: dispatch it to Redux-Reducers
-* If Function then: make the async request
-* When the Response is completed, dispatch a Plain object to Redux-Reducers 
+1. Is the Action an Object or a Function?
+2. If Plain Object do nothing: dispatch it to Redux-Reducers: If Function then: make the async request
+3. When the Response is completed, dispatch a Plain object to Redux-Reducers 
 
 ### Application of Redux Thunk: Grider 166
 * src/index.js
