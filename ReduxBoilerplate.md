@@ -93,3 +93,25 @@ export const fetchPosts = () => {
 * The server is now running at port 3001
 ### Create a Record Redux/REST - Grider 240-241
 * npm install axios redux-thunk
+* Create the file containing api 
+* Example: src/apis/streams.js
+```
+import axios from "axios";
+
+export default axios.create({
+  baseURL: "http://localhost:3001"
+});
+```
+* At the Create Record Component 
+```
+import streams from "../apis/streams";
+```
+* At the Action Creators
+* E.g. /src/actions/index.js
+```
+import streams from "../apis/streams";
+
+export const createStream =formValues => async dispatch => {
+  streams.post('/streams', formValues)
+};
+``` 
