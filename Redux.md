@@ -552,9 +552,11 @@ npm install redux-form@8.1.0
 * New way: onSubmit is handling the form values: i.e. title, description, etc
 
 # Redux Thunk - middleware to help make requests in a redux application
-# Blog demo App - Grider 156
+### Blog demo App - Grider 156 (Part 14)
+* create-react-app blog
 * npm install redux react-redux axios redux-thunk
-* Boilerplate index.js
+* remove all contents from src folder
+* Boilerplate src/index.js
 ```
 import React from "react";
 import ReactDOM from "react-dom";
@@ -571,3 +573,32 @@ ReactDOM.render(
   document.querySelector("#root")
 );
 ```
+* Boilerplate: src/reducers/index.js
+```
+import { combineReducers } from "redux";
+export default combineReducers({
+  dummy: () => "This is a dummy reducer"
+});
+```
+* Boilerplate: src/componente/App.js
+```
+import React from "react";
+
+const App = () => {
+  return <div className="ui container">App</div>;
+};
+
+export default App;
+
+```
+* Semantic UI CDN
+* https://cdnjs.com/libraries/semantic-ui
+* https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.css
+### Grider 159 - Fetching Data from an API
+* The flow: 
+1. ComponentDidMount calls an Action Creator
+2. Action Creator makes an API request
+3. API responds with Data
+4. Action Creator calls an action with the data as payload
+5. A reducer sees the action, and updates the state
+6. The component rerenders because the state has been updated.
