@@ -57,8 +57,13 @@ export const fetchPosts = async () => {
 };
 ```
 * Note: dispatch will get a value when the response is obtained sometime in the future
-* Refactored version of code with ES6
+**Refactored action creator with ES6**
 ```
+import jsonPlaceholder from "../apis/jsonPlaceholder";
+export const fetchPosts = () => async dispatch => {
+  const response = await jsonPlaceholder.get("/posts");
+  dispatch({ type: "FETCH_POSTS", payload: response });
+};
 ```
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
