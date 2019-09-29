@@ -1,4 +1,3 @@
-# Redux Boiler Plate
 ## Redux Thunk - middleware to help make requests in a redux application
 ### Blog demo App - Grider 156
 * npm install redux react-redux axios redux-thunk
