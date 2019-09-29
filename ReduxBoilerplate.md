@@ -130,18 +130,24 @@ export const createStream =formValues => async dispatch => {
 ``` 
 * Ensure that the src/index.js has Middleware capability all set up
 1. import { createStore, applyMiddleware, compose } from "redux";
-2. const store = createStore(reducers, composeEnhancers(applyMiddleware()));
+2. const store = createStore(reducers, composeEnhancers(applyMiddleware(reduxThunk)));
+3. import reduxThunk from "redux-thunk";
+
 ```
 import React from "react";
 import ReactDOM from "react-dom";
 import { Provider } from "react-redux";
 import { createStore, applyMiddleware, compose } from "redux";
+import reduxThunk from "redux-thunk";
 
 import App from "./components/App";
 import reducers from "./reducers";
 
 const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
-const store = createStore(reducers, composeEnhancers(applyMiddleware()));
+const store = createStore(
+  reducers,
+  composeEnhancers(applyMiddleware(reduxThunk))
+);
 
 ReactDOM.render(
   <Provider store={store}>
@@ -149,5 +155,6 @@ ReactDOM.render(
   </Provider>,
   document.querySelector("#root")
 );
-
-``` 
+```
+* Test: chrome-dev-tools
+* Look at the network panel: filter for XHR requests 
