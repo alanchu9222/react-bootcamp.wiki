@@ -1,7 +1,12 @@
 ### Redux Cycle: Grider 163 - Synchronous Events
 * Action Creator - Action - dispatch - Reducers - State
+* Reducers handle ONLY a plain object: {type, payload}
 ### Redux Cycle: Grider 164 - Asynchronous Events
 * Action Creator - Action - dispatch - MiddleWare - Reducers - State
+* Middleware will handle a function(dispatch, getState)
+* dispatch() is the function to send actions to all the middlewares and eventually the reducers. To Change Any State in the System.
+* getState() is a function that will get the state of all the reducers. To get the state in the System.
+
 ### Redux Cycle: Grider 165
 * Redux Thunk Cycle
 * Is the Action an Object or a Function
