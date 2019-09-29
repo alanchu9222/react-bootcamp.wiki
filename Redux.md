@@ -613,4 +613,17 @@ export const fetchPosts = () => {
 1. ComponentDidMount makes a Call to the API using the ACTION CREATOR
 2. ACTION CREATOR is responsible for making an API Request
 3. MapStateToProps - when state changes, the component will re-render
+### Grider 160 - Connecting the Action Creator
+* PostList.js
+```
+import React from "react";
+import {connect} from 'react-redux'
+import {fetchPosts} from '../actions'
+class PostList extends React.Component {
+  render() {
+    return <div>PostList</div>;
+  }
+}
+export default connect(null, {fetchPosts:fetchPosts})(PostList);
 
+```
