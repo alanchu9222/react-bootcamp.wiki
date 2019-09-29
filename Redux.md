@@ -104,7 +104,40 @@ export default connect(null, {fetchPosts:fetchPosts})(PostList);
 * Note: instead of mutating the state, return the new state so that the Application will trigger an update
 * Rules for implementing reducers
 ![Reducers](https://github.com/alanchu9222/react-bootcamp/blob/master/reducers.png)
+* Example of a reducer
+```
+import { SIGN_IN, SIGN_OUT } from '../actions/types';
 
+const INTIAL_STATE = {
+  isSignedIn: null,
+  userId: null
+};
+
+export default (state = INTIAL_STATE, action) => {
+  switch (action.type) {
+    case SIGN_IN:
+      return { ...state, isSignedIn: true, userId: action.payload };
+    case SIGN_OUT:
+      return { ...state, isSignedIn: false, userId: null };
+    default:
+      return state;
+  }
+};
+```
+* Example of a Redux Store
+```
+import { combineReducers } from 'redux';
+import { reducer as formReducer } from 'redux-form';
+import authReducer from './authReducer';
+import streamReducer from './streamReducer';
+
+export default combineReducers({
+  auth: authReducer,
+  form: formReducer,
+  streams: streamReducer
+});
+
+```
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
 1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
