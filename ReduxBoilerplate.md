@@ -128,3 +128,26 @@ export const createStream =formValues => async dispatch => {
   streams.post('/streams', formValues)
 };
 ``` 
+* Ensure that the src/index.js has Middleware capability all set up
+1. import { createStore, applyMiddleware, compose } from "redux";
+2. const store = createStore(reducers, composeEnhancers(applyMiddleware()));
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore, applyMiddleware, compose } from "redux";
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
+const store = createStore(reducers, composeEnhancers(applyMiddleware()));
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+
+``` 
