@@ -102,6 +102,9 @@ export default connect(null, {fetchPosts:fetchPosts})(PostList);
 * Note: the reducer is a pure function: Given the same input, will always return the same output.
 * Note: the reducer = (state=Initial_state, action)=> {}
 * Note: instead of mutating the state, return the new state so that the Application will trigger an update
+
+*![https://github.com/alanchu9222/react-bootcamp/blob/master/reducers.png](Reducers)
+
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
 1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
