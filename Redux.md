@@ -614,7 +614,7 @@ export const fetchPosts = () => {
 2. ACTION CREATOR is responsible for making an API Request
 3. MapStateToProps - when state changes, the component will re-render
 ### Grider 160 - Connecting the Action Creator
-* PostList.js
+* PostList.js: import {connect}, import {actionCreators}, insert connect() to export default statement
 ```
 import React from "react";
 import {connect} from 'react-redux'
