@@ -13,6 +13,54 @@
 * If Plain Object do nothing: dispatch it to Redux-Reducers
 * If Function then: make the async request
 * When the Response is completed, dispatch a Plain object to Redux-Reducers 
+
+### Application of Redux Thunk: Grider 166
+* src/index.js
+1. import { applyMiddleware }
+2. import thunk
+3. const store = createStore(reducers, applyMiddleware(thunk))
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import { Provider } from "react-redux";
+import { createStore, applyMiddleware } from "redux";
+import thunk from 'redux-thunk';
+
+import App from "./components/App";
+import reducers from "./reducers";
+
+const store = createStore(reducers, applyMiddleware(thunk))
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.querySelector("#root")
+);
+```
+### Action creators - synchronous, and asynchronous actions
+* Synchronous action
+```
+export const fetchPosts = async () => {
+  return {
+    type: "FETCH_POSTS",
+    payload: response
+  };
+};
+```
+* Asynchronous action - with thunk middleware
+```
+import jsonPlaceholder from "../apis/jsonPlaceholder";
+export const fetchPosts = async () => {
+  return async function(dispatch, getState) {
+    const response = await jsonPlaceholder.get("/posts");
+    dispatch({ type: "FETCH_POSTS", payload: response });
+  };
+};```
+* Note: dispatch will get a value when the response is obtained sometime in the future
+* Refactored version of code with ES6
+```
+```
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
 1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
