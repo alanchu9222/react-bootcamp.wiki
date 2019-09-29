@@ -1,6 +1,6 @@
-### Redux Cycle: Grider 163
+### Redux Cycle: Grider 163 - Synchronous Events
 * Action Creator - Action - dispatch - Reducers - State
-### Redux Cycle: Grider 164
+### Redux Cycle: Grider 164 - Asynchronous Events
 * Action Creator - Action - dispatch - MiddleWare - Reducers - State
 ### Redux Cycle: Grider 165
 * Redux Thunk Cycle
