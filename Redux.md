@@ -2,7 +2,12 @@
 * Action Creator - Action - dispatch - Reducers - State
 ### Redux Cycle: Grider 164
 * Action Creator - Action - dispatch - MiddleWare - Reducers - State
-
+### Redux Cycle: Grider 165
+* Redux Thunk Cycle
+* Is the Action an Object or a Function
+* If Plain Object do nothing: dispatch it to Redux
+* If Function then: make the async request
+* When the Response is completed, dispatch a Plain object to Redux 
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
 1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
