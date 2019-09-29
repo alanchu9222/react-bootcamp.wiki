@@ -91,7 +91,7 @@ export const fetchPosts = () => {
 ```
 * npm start
 * The server is now running at port 3001
-### Create a Record Redux/REST - Grider 240-241 - Action Creator Setup
+### Create a Record Redux/REST - Grider 240-242 - Action Creator Setup
 * npm install axios redux-thunk
 * Create the file containing api 
 * Example: src/apis/streams.js
@@ -161,3 +161,36 @@ ReactDOM.render(
 * Look at the network panel: filter for XHR requests 
 * Test: db.json
 * Look at the db.json file contents: confirm that new record has been added
+
+### Bulk Action Creators Redux/REST - Grider 243
+```
+export const createStream = formValues => async dispatch => {
+  const response = await streams.post("/streams", formValues);
+  dispatch({ type: CREATE_STREAM, payload: response.data });
+};
+
+export const fetchStreams = formValues => async dispatch => {
+  const response = await streams.get("/streams");
+  dispatch({ type: FETCH_STREAMS, payload: response.data });
+};
+
+export const fetchStreams = () => async dispatch => {
+  const response = await streams.get("/streams", formValues);
+  dispatch({ type: FETCH_STREAMS, payload: response.data });
+};
+
+export const fetchStream = id => async dispatch => {
+  const response = await streams.get(`/streams/${id}`);
+  dispatch({ type: FETCH_STREAM, payload: response.data });
+};
+
+export const editStream = (id,formValues) => async dispatch => {
+  const response = await streams.put(`/streams/${id}`, formValues);
+  dispatch({ type: EDIT_STREAM, payload: response.data });
+};
+
+export const deleteStream = id => async dispatch => {
+  await streams.delete(`/streams/${id}`);
+  dispatch({ type: DELETE_STREAM, payload: id });
+};
+```
