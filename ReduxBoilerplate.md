@@ -49,3 +49,43 @@ export const fetchPosts = () => {
 * Semantic UI CDN
 * https://cdnjs.com/libraries/semantic-ui
 * https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.css
+
+# Redux and Restful Conventions
+
+| Action           | Method | Route        | Response         |
+|------------------|--------|--------------|------------------|
+| List all Records | GET    | /streams     | Array of Records |
+| Get One Record   | GET    | /streams/:id | Single Record    |
+| Create Record    | POST   | /streams     | Single Record    |
+| Update Record    | PUT    | /streams/:id | Single Record    |
+| Delete Record    | DELETE | /streams/:id | Nothing          |
+
+## Resources
+* [jsonplaceholder](http://jsonplaceholder.typicode.com/)
+* [jsonserver](http://jsonplaceholder.typicode.com/)
+### JSON Server Setup - Grider 239
+* Create a folder api
+* npm install json-server
+* create a file src/api/db.json
+```
+{
+  "streams": []
+}
+```
+* Update the package.json
+```
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server -p 3001 -w db.json"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.15.1"
+  }
+}
+```
