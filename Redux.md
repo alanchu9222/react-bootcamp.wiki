@@ -37,8 +37,7 @@ ReactDOM.render(
   document.querySelector("#root")
 );
 ```
-### Action creators - synchronous, and asynchronous actions
-* Synchronous action
+** Action Creators Synchronous action **
 ```
 export const fetchPosts = async () => {
   return {
@@ -47,7 +46,7 @@ export const fetchPosts = async () => {
   };
 };
 ```
-* Asynchronous action - with thunk middleware
+** Action creators - Asynchronous action - with thunk middleware **
 ```
 import jsonPlaceholder from "../apis/jsonPlaceholder";
 export const fetchPosts = async () => {
@@ -55,7 +54,8 @@ export const fetchPosts = async () => {
     const response = await jsonPlaceholder.get("/posts");
     dispatch({ type: "FETCH_POSTS", payload: response });
   };
-};```
+};
+```
 * Note: dispatch will get a value when the response is obtained sometime in the future
 * Refactored version of code with ES6
 ```
