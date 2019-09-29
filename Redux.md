@@ -1,3 +1,10 @@
+# Redux Cycle: Grider 163
+* Action Creator - Action - dispatch - Reducers - State
+
+# Commonly encountered Errors when debugging
+### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
+1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
+2. The Request process takes time to execute, the plain object returned before the request is completed.
 # Redux dev tools
 * Install Redux Dev Tools Chrome Extension
 * at index.js file
