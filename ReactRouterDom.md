@@ -43,4 +43,41 @@
 * Note. Step 5 is Programmatic Navigation
 ### The History component in the react-router-dom is used for Programmatic Navigation
 ![Browser Router](https://raw.githubusercontent.com/alanchu9222/react-bootcamp/master/browser-router.png)
+* Grider 257: Replace the BrowserRouter with the Router Component - and maintain Browser History separately
+* App.js
+```
+import history from "../history";
 
+const App = () => {
+  return (
+    <div className="ui container">
+      <Router history={history}>
+        <div>
+          <Header />
+          <Route path="/" exact component={StreamList} />
+          <Route path="/streams/new" exact component={StreamCreate} />
+          <Route path="/streams/edit" exact component={StreamEdit} />
+          <Route path="/streams/delete" exact component={StreamDelete} />
+          <Route path="/streams" exact component={StreamShow} />
+        </div>
+      </Router>
+    </div>
+  );
+```
+* history.js
+```
+import { createBrowserHistory } from "history";
+export default createBrowserHistory();
+```
+* Example to Navigate programmatically in an Action Creator
+```
+import history from "../history";
+
+export const createStream = formValues => async (dispatch, getState) => {
+  const { userId } = getState().auth;
+  const response = await streams.post("/streams", { ...formValues, userId });
+  dispatch({ type: CREATE_STREAM, payload: response.data });
+  history.push("/");
+};
+
+```
