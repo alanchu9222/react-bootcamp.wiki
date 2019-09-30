@@ -1,3 +1,4 @@
+# Concepts
 ## Javascript
 * JavaScript is a bit like The Faceless Men of the programming world.
 It can be Asynchronous. It can be Functional. It can be Object-oriented. It can be Client-side. It can be Server-side. The list goes on.
@@ -102,6 +103,12 @@ var willIGetNewPhone = new Promise(
 * The "error" is caught by the .catch() block attached to the caller function. 
 
 # ES6
+### Convert Object into and Array
+* Object.values() returns an array of values specified by the Object Field specified in the argument
+```
+Object.values(state.streams)
+```
+
 ### Key interpolation Syntax
 ```
 export default (state = {}, action) => {
