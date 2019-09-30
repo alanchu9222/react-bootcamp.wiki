@@ -9,6 +9,7 @@
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
 * [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
+* [Redux Dev Tools](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxDevTools)
 * [MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/AWS)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
