@@ -146,6 +146,17 @@ export default combineReducers({
 });
 
 ```
+## mapStateToProps - Grider 263
+* Two arguments: ownProps and state
+* ownProps refer to the props of the component
+* state refers to the store
+``
+const mapStateToProps = (state, ownProps) => {
+  return { stream: state.streams[ownProps.match.params.id] };
+};
+``
+
+
 # Commonly encountered Errors when debugging
 ### Error: Actions must be plain objects. Use custom middleware for async actions (Grider 163)
 1. The transpiler produces two possible return values. The first return value is a REQUEST object, not a Plain Object.
