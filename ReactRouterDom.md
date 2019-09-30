@@ -82,3 +82,8 @@ export const createStream = formValues => async (dispatch, getState) => {
 
 ```
 * Above is how to accomplish "Step 5" in the example scenario
+
+## Grider 260 - Url Based Selection (vs Reducer Based Selection)
+* Example:  the record being edited has id:12345
+* The Router navigates the user to the page /streams/edit/12345
+* The benefits of URL based Selection
