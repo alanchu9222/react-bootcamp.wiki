@@ -8,6 +8,7 @@
 * dispatch() is the function to send actions to all the middlewares and eventually the reducers. To Change Any State in the System.
 * getState() is a function that will get the state of all the reducers. To get the state in the System.
 * The ACTION CREATOR can access the entire STORE and use the information when Event handling 
+* Example: Grider 252
 ```
 export const createStream = formValues => async (dispatch, getState) => {
   const {userId} = getState.auth();
