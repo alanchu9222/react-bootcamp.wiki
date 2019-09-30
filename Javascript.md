@@ -105,6 +105,7 @@ var willIGetNewPhone = new Promise(
 # ES6
 ### Convert Object into and Array
 * Object.values() returns an array of values specified by the Object Field specified in the argument
+* Grider 250
 ```
 Object.values(state.streams)
 ```
