@@ -7,7 +7,14 @@
 * Middleware will handle a function(dispatch, getState)
 * dispatch() is the function to send actions to all the middlewares and eventually the reducers. To Change Any State in the System.
 * getState() is a function that will get the state of all the reducers. To get the state in the System.
-
+* The ACTION CREATOR can access the entire STORE and use the information when Event handling 
+```
+export const createStream = formValues => async (dispatch, getState) => {
+  const {userId} = getState.auth();
+  const response = await streams.post("/streams", {...formValues, userId});
+  dispatch({ type: CREATE_STREAM, payload: response.data });
+};
+```
 ### Redux Cycle with Redux Thunk: Grider 165
 * Redux Thunk Cycle
 1. Is the Action an Object or a Function?
