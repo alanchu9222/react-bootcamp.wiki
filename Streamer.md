@@ -172,6 +172,9 @@ export default connect(
 # 19 - Redux Forms
 # 20 - REST based React App
 ### 340 - Asynchronous Actions with Redux Thunk
+* Setup json-server (refer Grider-339)
+* npm install axios redux-thunk
+
 # 21 - React Portal
 # 22 - Implementing Streaming Video
 
