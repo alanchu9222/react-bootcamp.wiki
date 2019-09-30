@@ -12,4 +12,4 @@ export default combineReducers({
 });
 
 ```
-* ![Redux Dev Tool](https://github.com/alanchu9222/react-bootcamp/reduxdevtool.png)
+* ![React Dev Tool](https://github.com/alanchu9222/react-bootcamp/blob/master/reduxdevtool.png?raw=true)
