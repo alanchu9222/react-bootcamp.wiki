@@ -81,3 +81,4 @@ export const createStream = formValues => async (dispatch, getState) => {
 };
 
 ```
+* Above is how to accomplish "Step 5" in the example scenario
