@@ -11,7 +11,7 @@ code
 **Replicate a block of code and place below**
 [alt][shift][down]
 
-**Select Multiple Cursors**
+**Select Multiple Cursors** [ALT][Click]
 * [CTRL][D] Select a Word with Multiple Cursors
 # Emmet
 * Enable Emmet for React JSX files
