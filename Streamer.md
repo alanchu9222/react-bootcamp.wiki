@@ -195,6 +195,8 @@ export default connect(
 </html>
 ```
 * Modal.js
+* Notice the event handler to route the application back to main page if user clicks on the background or anywhere on the screen
+*     <div onClick={props.onDismiss} className="ui dimmer modals visible active">
 ```
 import React from "react";
 import ReactDOM from "react-dom";
@@ -235,13 +237,32 @@ class StreamDelete extends React.Component {
 
 
 ```
-* Note: Event bubbling occurs when the user clicks on a button described inside "renderActions"
-* If the propagation is not blocked, the onclick handler of the Modal will respond to any click on the modal panel and shut down the panel.
-* We want to keep the panel active if the user clicks outside of the buttons but on the panel.
+* Note: When the user clicks on a button described inside "renderActions", application is routed back to main page (dismissing the modal screen)
+* However if the user clicks on the modal outside of the button. The panel is dismissed and routed back to the main screen. We want to keep the panel active if the user clicks outside of the buttons but on the panel.
 * The code below is required to stop propagation of the event to the parent
 ```
 onClick={e => e.stopPropagation()}
 ```
+* The React code fragment describing the Button handling is shown below.
+```
+ renderActions() {
+    const { id } = this.props.match.params;
 
+    return (
+      <React.Fragment>
+        <button
+          onClick={() => this.props.deleteStream(id)}
+          className="ui button negative"
+        >
+          Delete
+        </button>
+        <Link to="/" className="ui button">
+          Cancel
+        </Link>
+      </React.Fragment>
+    );
+  }
+
+```
 # 22 - Implementing Streaming Video
 
