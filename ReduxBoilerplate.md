@@ -203,5 +203,5 @@ export const editStream = (id, formValues) => async dispatch => {
   dispatch({ type: EDIT_STREAM, payload: response.data });
   history.push("/");
 };
-
-``` 
+```
+* [Details on React Router DOM/history](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouterDom) 
