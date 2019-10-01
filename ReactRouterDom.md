@@ -87,3 +87,22 @@ export const createStream = formValues => async (dispatch, getState) => {
 * Example:  the record being edited has id:12345
 * The Router navigates the user to the page /streams/edit/12345
 * The benefits of URL based Selection
+
+## Grider 284 - Pitfall when using React Router
+* When using the pattern below, the case of StreamCreate is recognized as the same route as StreamShow since /streams/:id means /streams/*
+* The router will render /streams/new then render /streams/:id (with id = "new")
+
+```
+    <div className="ui container">
+      <Router history={history}>
+        <div>
+          <Header />
+          <Route path="/" exact component={StreamList} />
+          <Route path="/streams/new" exact component={StreamCreate} />
+          <Route path="/streams/edit/:id" exact component={StreamEdit} />
+          <Route path="/streams/delete/:id" exact component={StreamDelete} />
+          <Route path="/streams/:id" exact component={StreamShow} />
+        </div>
+      </Router>
+    </div>
+```
