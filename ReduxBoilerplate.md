@@ -194,3 +194,14 @@ export const deleteStream = id => async dispatch => {
   dispatch({ type: DELETE_STREAM, payload: id });
 };
 ```
+### Additional considerations for Action Creators (Grider 271)
+* history component is used to route the application back to main page
+* For a put request, patch is used instead. The put request will overwrite existing data with new data. While the patch request will modify the specified fields, while maintaining existing content
+```
+export const editStream = (id, formValues) => async dispatch => {
+  const response = await streams.patch(`/streams/${id}`, formValues);
+  dispatch({ type: EDIT_STREAM, payload: response.data });
+  history.push("/");
+};
+
+``` 
