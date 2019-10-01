@@ -176,5 +176,64 @@ export default connect(
 * npm install axios redux-thunk
 
 # 21 - React Portal
+### 274 Creating a portal/modal 
+* index.html
+```
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.css"
+    />
+    <title>React App</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="modal"></div>
+  </body>
+</html>
+```
+* Modal.js
+```
+import React from "react";
+import ReactDOM from "react-dom";
+const Modal = props => {
+  return ReactDOM.createPortal(
+    <div onClick={props.onDismiss} className="ui dimmer modals visible active">
+      <div
+        onClick={e => e.stopPropagation()}
+        className="ui standard modal visible active"
+      >
+        <div className="header">{props.title}</div>
+        <div className="content">{props.content}</div>
+        <div className="actions">{props.actions}</div>
+      </div>
+    </div>,
+    document.querySelector("#modal")
+  );
+};
+export default Modal;
+```
+* Usage example in StreamDelete.js
+```
+import Modal from '../Modal';
+class StreamDelete extends React.Component {
+...
+...
+  render() {
+    return (
+      <Modal
+        title="Delete Stream"
+        content={this.renderContent()}
+        actions={this.renderActions()}
+        onDismiss={() => history.push('/')}
+      />
+    );
+  }
+}
+
+
+```
 # 22 - Implementing Streaming Video
 
