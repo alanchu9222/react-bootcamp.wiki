@@ -1,3 +1,45 @@
+## Event Listeners in React
+* Instead of adding an event listener the old way
+```
+   document.getElementById("myVideo").addEventListener(
+       "loadedmetadata",
+       function() {
+         this.currentTime = 10;
+       },
+       false
+     );
+```
+* Specify the events when the component is rendered
+```
+        <video
+          id="myVideo"
+          onLoadedMetadata={this.setupVideo2}
+          controls
+        >
+```
+* Instead of using the ID to reference the component instance, use REF
+```
+  constructor(props) {
+    super(props);
+    this.videoRef = React.createRef();
+  }
+render() {
+
+return(<div>
+        <video
+          ref={this.videoRef}
+          onLoadedMetadata={this.setupVideo2}
+          height="380"
+          controls
+        >)
+```
+* When accessing the properties in the DOM - remember to precede the property name with "CURRENT"
+```
+  setupVideo2 = () => {
+    this.videoRef.current.currentTime = 20;
+  };
+
+```
 ## UI Design Conventions
 * Turn Off AutoComplete on Form Input
 ```
