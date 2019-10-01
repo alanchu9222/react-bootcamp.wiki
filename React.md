@@ -1,3 +1,14 @@
+## State Management - Temporal Pitfalls
+* Sometimes - the state does not exist yet... they exist after the the component is properly initialised
+* Use the && operator to conditionally render a variable only when the information becomes avalable
+```
+this.state && this.state.playtime
+```
+* This is a useful approach. Sometimes the ternary operator is similarly useful
+```
+condition?(case true): (case false)
+```
+
 ## Event Listeners in React
 * Instead of adding an event listener the old way
 ```
