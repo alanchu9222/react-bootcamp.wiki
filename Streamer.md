@@ -264,5 +264,9 @@ onClick={e => e.stopPropagation()}
   }
 
 ```
+* A react Fragment (Grider 277) is a way to encapsulate the functionality of the DOM without using an additional DIV conainer
+
+![react-fragment](https://raw.githubusercontent.com/alanchu9222/react-bootcamp/master/ReactFragment.png)
+
 # 22 - Implementing Streaming Video
 
