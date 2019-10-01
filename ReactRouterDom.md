@@ -106,3 +106,18 @@ export const createStream = formValues => async (dispatch, getState) => {
       </Router>
     </div>
 ```
+* To ensure that the router only selects First option that passes the selection criteria
+```
+import { Router, Route, Switch } from "react-router-dom";
+...
+...
+...
+          <Switch>
+            <Route path="/" exact component={StreamList} />
+            <Route path="/streams/new" exact component={StreamCreate} />
+            <Route path="/streams/edit/:id" exact component={StreamEdit} />
+            <Route path="/streams/delete/:id" exact component={StreamDelete} />
+            <Route path="/streams/:id" exact component={StreamShow} />
+          </Switch>
+
+```
