@@ -243,7 +243,7 @@ class StreamDelete extends React.Component {
 ```
 onClick={e => e.stopPropagation()}
 ```
-* The React code fragment describing the Button handling is shown below.
+* The React code fragment describing the Button handling is shown below. Grider 277
 ```
  renderActions() {
     const { id } = this.props.match.params;
