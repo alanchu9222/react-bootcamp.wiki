@@ -235,5 +235,13 @@ class StreamDelete extends React.Component {
 
 
 ```
+* Note: Event bubbling occurs when the user clicks on a button described inside "renderActions"
+* If the propagation is not blocked, the onclick handler of the Modal will respond to any click on the modal panel and shut down the panel.
+* We want to keep the panel active if the user clicks outside of the buttons but on the panel.
+* The code below is required to stop propagation of the event to the parent
+```
+onClick={e => e.stopPropagation()}
+```
+
 # 22 - Implementing Streaming Video
 
