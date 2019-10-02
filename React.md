@@ -23,16 +23,17 @@
   };
 
 ```
-## Webpack - Pitfalls - Loading an image from a local folder
-* Must specify the "require" in order to use local filesystem
-```
-      <img src={require("./salsa.jpg")} width="50px" alt="" />
-```
 * Example Usage in Salsa Application
 ```
               <div>
                 {this.showButton(time1)}
               </div>
+```
+
+## Webpack - Pitfalls - Loading an image from a local folder
+* Must specify the "require" in order to use local filesystem
+```
+      <img src={require("./salsa.jpg")} width="50px" alt="" />
 ```
 ## State Management - Temporal Pitfalls
 * Sometimes - the state does not exist yet... they exist after the the component is properly initialised
