@@ -1,3 +1,9 @@
+## Webpack - Pitfalls - Loading an image from a local folder
+* Must specify the "require" in order to use local filesystem
+```
+      <img src={require("./salsa.jpg")} width="50px" alt="" />
+```
+
 ## State Management - Temporal Pitfalls
 * Sometimes - the state does not exist yet... they exist after the the component is properly initialised
 * Use the && operator to conditionally render a variable only when the information becomes avalable
