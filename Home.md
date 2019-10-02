@@ -16,6 +16,7 @@
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/Kubernetes)
 * [SASS](https://github.com/alanchu9222/react-bootcamp/wiki/Sass)
+* [MERN Stack Deployment](https://github.com/alanchu9222/react-bootcamp/wiki/MernDeployment)
 
 **Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/Javascript)
