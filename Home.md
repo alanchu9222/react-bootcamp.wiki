@@ -73,3 +73,4 @@
 @ [Design Templates](https://github.com/alanchu9222/react-bootcamp/wiki/Templates)
 @ [Quick Start Workflows](https://github.com/alanchu9222/react-bootcamp/wiki/Workflows)
 @ [RTMP Server](https://github.com/alanchu9222/react-bootcamp/wiki/rtmpserver)
+@ [JSON Server](https://github.com/alanchu9222/react-bootcamp/wiki/jsonserver)
