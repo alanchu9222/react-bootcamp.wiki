@@ -1,4 +1,4 @@
-## Use HTML Dataset - to pass custom data to onCLick event handler
+## Use Html5 Dataset property - to pass custom data to onCLick event handler
 * Html5 - dataset property - is the capability of passing custom data into an event handler
 * [html DOMstringmap](https://tfrommen.de/using-html5-data-attributes/) 
 * Example: The render() function of a component uses {showButton(button-parameter)} where the button is rendered with any value on custom-parameter, this value is passed onto the event handler so that handling is custmised to the button-parameter
