@@ -1,3 +1,28 @@
+## Rendering content efficiently - with loops
+* Html5 - dataset property - is the capability of passing custom data into an event handler
+* [html DOMstringmap](https://tfrommen.de/using-html5-data-attributes/) 
+* Example: The render() function of a component uses {showButton(button-parameter)} where the button is rendered with any value on custom-parameter, this value is passed onto the event handler so that handling is custmised to the button-parameter
+* Note: the setup happens at "data-time" where time is the paramater
+* Note: the parameter value is retrieved by the click handler at e.currentTarget.dataset.time
+```
+  handleTimeClick = e => {
+    console.log("The time selected is " + e.currentTarget.dataset.time);
+  };
+  showButton = time => {
+    // Data-time store the parameter for the onCLick Call
+    // The value is retrieved using event.currentTarget.dataset.time
+    return (
+      <button
+        style={{ width: "4rem" }}
+        data-time={time}
+        onClick={this.handleTimeClick}
+      >
+        {time}
+      </button>
+    );
+  };
+
+```
 ## Webpack - Pitfalls - Loading an image from a local folder
 * Must specify the "require" in order to use local filesystem
 ```
