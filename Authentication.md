@@ -1,9 +1,14 @@
 # Three types of Authentication
 ## Setting Up GoogleAuth for Heroku
 * [Setting up Google Auth for Heroku](https://medium.com/@naz_islam/how-to-authenticate-google-cloud-services-on-heroku-for-node-js-app-dda9f4eda798)
-*
-*
-*
+* Note: Common error
+```
+"Not a valid origin for the client: http://salsa-studio.herokuapp.com has not been whitelisted for client ID 765104961052-db3elogts44han2bk5rk69j0r9oous8p.apps.googleusercontent.com. Please go to https://console.developers.google.com/ and whitelist this origin for your project's client ID."
+```
+* Solution: Add Authorized JavaScript origins
+ to whitelist the URL - as described in the error message above
+* Note: When accessing the website use "https" and not "http"
+* Observe that error in the message above
 
 ## Traditional
 ## OAuth for Servers
