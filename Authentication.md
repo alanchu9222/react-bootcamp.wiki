@@ -1,4 +1,10 @@
 # Three types of Authentication
+## Setting Up GoogleAuth for Heroku
+* [Setting up Google Auth for Heroku](https://medium.com/@naz_islam/how-to-authenticate-google-cloud-services-on-heroku-for-node-js-app-dda9f4eda798)
+*
+*
+*
+
 ## Traditional
 ## OAuth for Servers
 * A token is generated so the server can make requests on behalf of the user
