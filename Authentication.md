@@ -1,4 +1,3 @@
-# Three types of Authentication
 ## Setting Up GoogleAuth for Heroku
 * [Setting up Google Auth for Heroku](https://medium.com/@naz_islam/how-to-authenticate-google-cloud-services-on-heroku-for-node-js-app-dda9f4eda798)
 * Note: Common error
@@ -9,7 +8,7 @@
  to whitelist the URL - as described in the error message above
 * Note: When accessing the website use "https" and not "http"
 * Observe that error in the message above
-
+# Three types of Authentication
 ## Traditional
 ## OAuth for Servers
 * A token is generated so the server can make requests on behalf of the user
