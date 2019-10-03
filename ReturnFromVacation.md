@@ -1,4 +1,4 @@
-# After a long break, I might need to remind myself a few things
+# Easy to forget after a break
 
 ### Unable to run project with npm start
 ```
