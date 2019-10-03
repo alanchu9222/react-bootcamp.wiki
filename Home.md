@@ -40,6 +40,7 @@
 * [SSH Crash Course - and some DevOps](https://www.youtube.com/watch?v=hQWRp-FdTpc)
 * [Design Tool](https://www.draw.io/)
 * [Grid System](https://github.com/alanchu9222/react-bootcamp/wiki/GridSystem)
+* [Return From Vacation](https://github.com/alanchu9222/react-bootcamp/wiki/ReturnFromVacation)
 
 ## Miscellaneous
 [ES6](https://github.com/alanchu9222/react-bootcamp/wiki/ES6)
