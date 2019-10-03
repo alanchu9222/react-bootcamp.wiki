@@ -1,4 +1,5 @@
 * [Deploy Json-server on Heroku](https://spin.atomicobject.com/2018/10/08/mock-api-json-server/)
+* [json-server-heroku](https://github.com/jesperorb/json-server-heroku)
 * package.json
 ```
 {
