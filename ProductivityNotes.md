@@ -11,3 +11,5 @@
 # Docker 
 * Containerize every project and test it on heroku
 * This makes it instantly ready to deploy anytime when the need arises
+# Windows Updates
+* Restart the windows machine at the end of the day - to avoid nasty surprises with windows updates in the morning 
