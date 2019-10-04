@@ -1,3 +1,9 @@
+# Git - Remote
+* To check which URL the repo is referenced to
+```
+git remote -v
+``` 
+
 # Git - Ignore 
 ```
 touch .gitignore
