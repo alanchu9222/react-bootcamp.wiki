@@ -8,3 +8,6 @@
 # github-project
 * Quick and easy way to set up kanban board
 * Create notes - turn them into issues - set labels, associate repos, and set milestones
+# Docker 
+* Containerize every project and test it on heroku
+* This makes it instantly ready to deploy anytime when the need arises
