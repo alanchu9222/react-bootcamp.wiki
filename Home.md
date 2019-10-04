@@ -38,6 +38,7 @@
 * [MERN Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
 * [Express Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * [Testing with Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
+* [Testing with Jest](https://github.com/alanchu9222/react-bootcamp/wiki/Jest)
 * [SSH Crash Course - and some DevOps](https://www.youtube.com/watch?v=hQWRp-FdTpc)
 * [Design Tool](https://www.draw.io/)
 * [Grid System](https://github.com/alanchu9222/react-bootcamp/wiki/GridSystem)
