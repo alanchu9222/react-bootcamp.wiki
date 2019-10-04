@@ -17,6 +17,7 @@
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/Kubernetes)
 * [SASS](https://github.com/alanchu9222/react-bootcamp/wiki/Sass)
 * [MERN Stack Deployment](https://github.com/alanchu9222/react-bootcamp/wiki/MernDeployment)
+* [Productivity Notes](https://github.com/alanchu9222/react-bootcamp/wiki/ProductivityNotes)
 
 **Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/Javascript)
