@@ -11,6 +11,16 @@ slug: /^[a-z\d-]{8,20}$/,
 email: /^([a-z\d\.-]+)@([a-z\d-]+)\.([a-z]{2,8}])(\.[a-z]{2,8})?$/
 }
 ```
+* Note for email:
+```
+1. Any letters, numbers, dots or hyphens.
+2. @ separator
+3. Any letters, numbers or hyphens
+4. . separator
+5. Any latters
+6. . separator
+7. Any letters
+```
 
 # Regular expressions
 * Find the first match for <pattern>
