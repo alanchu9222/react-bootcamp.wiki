@@ -12,6 +12,14 @@ williamyeh/json-server   latest              ef4eacaae247        11 months ago  
 node                     9-slim              e20bb4abe4ee        14 months ago       182MB  
 PS C:\work\deployment\salsa\api> docker images
 ```
+
+```
+C:\work\deployment\salsa\api> docker ps
+CONTAINER ID        IMAGE                COMMAND                  CREATED             STATUS              PORTS                    NAMES
+38f0e4089001        salsa-server         "json-server --host …"   18 hours ago        Up 18 
+hours         0.0.0.0:3001->3000/tcp   zen_spence
+c21ccbaa73d7        15_food_trucks_app   "docker-entrypoint.s…"   13 days ago         Up 2 days           0.0.0.0:80->3000/tcp     food-trucks
+```
 # Docker quick reference
 * Docker build: To build a docker image using the Dockerfile
 ```
