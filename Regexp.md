@@ -65,3 +65,7 @@ email: /^([a-z\d\.-]+)@([a-z\d-]+)\.([a-z]{2,8}])(\.[a-z]{2,8})?$/
 /(p|t)weet/
 /(pet/toy/crazy) rabbit/
 ```
+* Additional characters
+```
+@ - : represent at and hyphen respectively, no special function
+```
