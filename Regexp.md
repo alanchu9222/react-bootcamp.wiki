@@ -91,6 +91,7 @@ $ Finally, this asserts that we're now at the end of the subject
 /pweet|tweet/
 /(p|t)weet/
 /(pet/toy/crazy) rabbit/
+const sanitized = s.toLowerCase().replace(/[^\w]|[_]/g, "");
 ```
 * Additional characters
 ```
