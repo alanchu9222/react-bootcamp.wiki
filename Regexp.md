@@ -26,3 +26,10 @@
 \s - space
 \t - tab
 ```
+* Special characters
+```
++ - one or more
+\ - escape
+[] - character set
+^ - negate the character or (NOT) condition
+```
