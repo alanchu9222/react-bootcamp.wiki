@@ -48,4 +48,5 @@
 * Or Operator 
 ```
 /pweet|tweet/
+/(p/t)weet/
 ```
