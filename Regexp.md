@@ -17,7 +17,7 @@ email: /^([a-z\d\.-]+)@([a-z\d-]+)\.([a-z]{2,8}])(\.[a-z]{2,8})?$/
 2. @ separator
 3. Any letters, numbers or hyphens
 4. . separator
-5. Any latters
+5. Any letters
 6. . separator
 7. Any letters
 ```
