@@ -49,4 +49,5 @@
 ```
 /pweet|tweet/
 /(p|t)weet/
+/(pet/toy/crazy) rabbit/
 ```
