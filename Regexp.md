@@ -33,3 +33,7 @@
 [] - character set
 [^] - (NOT) for the character set
 ```
+* Begin and end - of the input string - begin with ^ and end with $
+```
+/^[a-z]{5}$/
+```
