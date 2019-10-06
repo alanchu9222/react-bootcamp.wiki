@@ -21,6 +21,7 @@ email: /^([a-z\d\.-]+)@([a-z\d-]+)\.([a-z]{2,8}])(\.[a-z]{2,8})?$/
 6. . separator
 7. Any letters
 ```
+* Note the last pattern within parentheses is optional - marked by the symbol ?
 
 # Regular expressions
 * Find the first match for <pattern>
