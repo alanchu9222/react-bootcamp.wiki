@@ -1,3 +1,17 @@
+# Docker consumes a lot of memory and disk space
+```
+C:\work\deployment\salsa\api> docker images
+REPOSITORY               TAG                 IMAGE ID            CREATED             SIZE
+node-docker-tutorial     latest              922222d9d872        2 days ago          184MB  
+15_food_trucks_app       latest              f75688cf7059        12 days ago         945MB  
+ubuntu                   latest              2ca708c1c9cc        2 weeks ago         64.2MB 
+node                     10                  636ef87129d6        3 weeks ago         904MB  
+alpine                   latest              961769676411        6 weeks ago         5.58MB 
+hello-world              latest              fce289e99eb9        9 months ago        1.84kB 
+williamyeh/json-server   latest              ef4eacaae247        11 months ago       78.9MB 
+node                     9-slim              e20bb4abe4ee        14 months ago       182MB  
+PS C:\work\deployment\salsa\api> docker images
+```
 # Docker quick reference
 * Docker build: To build a docker image using the Dockerfile
 ```
