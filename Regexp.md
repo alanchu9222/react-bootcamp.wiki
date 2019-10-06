@@ -23,6 +23,22 @@ email: /^([a-z\d\.-]+)@([a-z\d-]+)\.([a-z]{2,8}])(\.[a-z]{2,8})?$/
 ```
 * Note the last pattern within parentheses is optional - marked by the symbol ?
 
+## An example
+```
+^[A-Za-z.\s_-]+$
+
+^ asserts that the regular expression must match at the beginning of the subject
+[] is a character class - any character that matches inside this expression is allowed
+A-Z allows a range of uppercase characters
+a-z allows a range of lowercase characters
+. matches a period rather than a range of characters
+\s matches whitespace (spaces and tabs)
+_ matches an underscore
+- matches a dash (hyphen); we have it as the last character in the character class so it doesn't get interpreted as being part of a character range. We could also escape it (\-) instead and put it anywhere in the character class, but that's less clear
++ asserts that the preceding expression (in our case, the character class) must match one or more times
+$ Finally, this asserts that we're now at the end of the subject
+```
+
 # Regular expressions
 * Find the first match for <pattern>
 ```
