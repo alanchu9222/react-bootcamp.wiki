@@ -15,7 +15,7 @@
 ```
 /<pattern>{5,}/gi
 ```
-* Use range to specify a <pattern>: e.g. to specify 11 digit number
+* Use range to specify a valid character: e.g. to specify 11 digit number
 ```
 /[0-9]{11}/
 ```
