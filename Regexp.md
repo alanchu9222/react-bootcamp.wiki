@@ -11,4 +11,12 @@
 ```
 /<pattern>/gi
 ```
+* Find five or more matches for <pattern>
+```
+/<pattern>{5,}/gi
+```
+* Use range to specify a <pattern>: e.g. to specify 11 digit number
+```
+/[0-9]{11}/
+```
 
