@@ -19,4 +19,10 @@
 ```
 /[0-9]{11}/
 ```
-
+* Meta characters
+```
+\d - digit
+\w - alpha numeric and underscore (case insensitive)
+\s - space
+\t - tab
+```
