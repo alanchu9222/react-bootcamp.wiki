@@ -1,3 +1,10 @@
+# Docker - enable disk sharing
+* Docker settings/Shared Drives/ Select C: drive for sharing
+* Test that it works
+```
+docker run --rm -v c:/Users:/data alpine ls /data
+```
+
 # Docker consumes a lot of memory and disk space
 ```
 C:\work\deployment\salsa\api> docker images
