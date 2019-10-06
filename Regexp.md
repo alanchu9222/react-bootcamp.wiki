@@ -37,3 +37,11 @@
 ```
 /^[a-z]{5}$/
 ```
+* Only care about the end with $
+```
+/[a-z]{5}$/
+```
+* Only care about the beginning with ^
+```
+/^[a-z]{5}/
+```
