@@ -1,3 +1,28 @@
+# Docker quick reference
+* Docker build: To build a docker image using the Dockerfile
+```
+docker build . -t salsa-server
+```
+* Docker images: list all the images available in the system
+* Docker ps: Show all the containers that are running
+* Docker stop <container id> : stop a running container
+* Docker rm <container id> : remove a running container
+* Docker run: To Run a container: Map the Local port to the container port
+```
+docker run -p 3001:3000 salsa-server
+```
+* Docker run: To run an existing container, map local port, map local data file to the files system inside the container
+```
+run -p 3001:3000  -v C:/work/deployment/salsa/api:/data williamyeh/json-server --watch db.json
+```
+* Docker file to use an existing container
+```
+FROM williamyeh/json-server
+
+COPY db.json /data/db.json
+
+CMD ["--watch", "db.json"] 
+```
 # Docker for windows
 1. Upgrade from Windows 10 to Windows 10 Pro
 * Action Center -> Gear Symbol (Settings) -> Update and Security -> Activation -> Store -> Purchase the Update for USD$99
