@@ -45,3 +45,7 @@
 ```
 /^[a-z]{5}/
 ```
+* Or Operator 
+```
+/pweet|tweet/
+```
