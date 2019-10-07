@@ -211,3 +211,7 @@ function getCar(make, model, value) {
 ```
 dpMatrix[row][col]
 ```
+* Maximum of two numbers
+```
+Math.max(num1,num2)
+```
