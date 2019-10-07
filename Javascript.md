@@ -200,3 +200,14 @@ function getCar(make, model, value) {
 ```
   let dpPositions = new Array(numbers.length).fill(false);
 ```
+* 2D Arrays (Matrix)
+```
+  let dpMatrix = [];
+  for (let x = 0; x < m; x++) {
+    dpMatrix.push(new Array(n).fill(0));
+  }
+```
+* To access values in 2D Matrix
+```
+dpMatrix[row][col]
+```
