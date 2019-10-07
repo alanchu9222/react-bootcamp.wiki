@@ -195,3 +195,8 @@ function getCar(make, model, value) {
     };
 }
 ```
+# Basic Javasecript
+* Initialise an array
+```
+  let dpPositions = new Array(numbers.length).fill(false);
+```
