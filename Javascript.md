@@ -215,3 +215,7 @@ dpMatrix[row][col]
 ```
 Math.max(num1,num2)
 ```
+* Creating a new entry in the hashmap: for counting the number of entries
+```
+hashMap['newKey'] = (hashMap['newKey']||0) + 1
+```
