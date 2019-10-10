@@ -9,7 +9,7 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 * Reference: grider.213@2:37
 
 ### What is a mixin
-* [Mixin](https://javascript.info/mixins)https://javascript.info/mixins)
+* [Mixin](https://javascript.info/mixins)
 
 ## High Order Array Methods
 * array.forEach()
