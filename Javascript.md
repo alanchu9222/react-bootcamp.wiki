@@ -8,7 +8,8 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 * The reason? Inheritance. The get() function is specified in the \_\_proto\_\_ or the prototype of the function.
 * Reference: grider.213@2:37
 
-
+### What is a mixin
+* [Mixin](https://javascript.info/mixins)https://javascript.info/mixins)
 
 ## High Order Array Methods
 * array.forEach()
