@@ -35,6 +35,42 @@ makeBurger(function (burger) => {
 })
 ```
 
+```
+const makeBurger = () => {
+  return getBeef()
+    .then(beef => cookBeef(beef))
+    .then(cookedBeef => getBuns(beef))
+    .then(bunsAndBeef => putBeefBetweenBuns(bunsAndBeef));
+};
+
+// Make and serve burger
+makeBurger().then(burger => serve(burger));
+```
+* Use of promises
+```
+const getBeefPromise = _ => {
+  const fridge = leftFright;
+  const beef = getBeefFromFridge(fridge);
+  
+  return new Promise((resolve, reject) => {
+    if (beef) {
+      resolve(beef);
+    } else {
+      reject(new Error(“No more beef!”));
+    }
+  });
+};
+
+const cookBeefPromise = beef => {
+  const workInProgress = putBeefinOven(beef);
+  
+  return new Promise((resolve, reject) => {
+    setTimeout(function() {
+      resolve(workInProgress);
+    }, 1000 * 60 * 20);
+  });
+};```
+
 ## \_\_proto\_\_
 * When examining the gapi.auth2.getInstance().isSignedIn() there is no get() function even though we can call the get() function
 * The reason? Inheritance. The get() function is specified in the \_\_proto\_\_ or the prototype of the function.
