@@ -4,6 +4,7 @@
 It can be Asynchronous. It can be Functional. It can be Object-oriented. It can be Client-side. It can be Server-side. The list goes on.
 
 ## Explanation of the Event Loop
+* Best reference - Jonas 121
 * [Event Loop](https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5)
 ```
 The Event Loop has one simple job — to monitor 
