@@ -6,7 +6,11 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 ## Explanation of the Event Loop
 * [Event Loop](https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5)
 ```
-The Event Loop has one simple job — to monitor the Call Stack and the Callback Queue. If the Call Stack is empty, it will take the first event from the queue and will push it to the Call Stack, which effectively runs it.
+The Event Loop has one simple job — to monitor 
+the Call Stack and the Callback Queue. If the 
+Call Stack is empty, it will take the first event 
+from the queue and will push it to the Call Stack, 
+which effectively runs it.
 ```
 
 
