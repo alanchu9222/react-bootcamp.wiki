@@ -13,6 +13,18 @@ from the queue and will push it to the Call Stack,
 which effectively runs it.
 ```
 
+## Explanation Callback Hell
+* An async function has input arguments and a Callback Function.
+* This when nested, leads to callback hell.
+```
+firstFunction(args, function() {
+  secondFunction(args, function() {
+    thirdFunction(args, function() {
+      // And so on…
+    });
+  });
+});
+```
 
 ## \_\_proto\_\_
 * When examining the gapi.auth2.getInstance().isSignedIn() there is no get() function even though we can call the get() function
