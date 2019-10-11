@@ -41,7 +41,10 @@ li {
 }
 ```
 * [Responsive Grid](https://jsfiddle.net/boilerplate/responsive-css-grid)
+
 * [Quick CSS Grid Tutorial](https://www.freecodecamp.org/news/learn-css-grid-in-5-minutes-f582e87b1228/)
+
+
 # Semantic UI - Grid System
 * Each row has max width of twenty
 ```
