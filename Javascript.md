@@ -71,7 +71,7 @@ const cookBeefPromise = beef => {
     }, 1000 * 60 * 20);
   });
 };```
-
+```
 ## \_\_proto\_\_
 * When examining the gapi.auth2.getInstance().isSignedIn() there is no get() function even though we can call the get() function
 * The reason? Inheritance. The get() function is specified in the \_\_proto\_\_ or the prototype of the function.
