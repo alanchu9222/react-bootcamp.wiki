@@ -17,13 +17,22 @@ which effectively runs it.
 * An async function has input arguments and a Callback Function.
 * This when nested, leads to callback hell.
 ```
-firstFunction(args, function() {
-  secondFunction(args, function() {
-    thirdFunction(args, function() {
-      // And so on…
-    });
-  });
-});
+const makeBurger = nextStep => {
+  getBeef(function (beef) {
+    cookBeef(beef, function (cookedBeef) {
+      getBuns(function (buns) {
+        putBeefBetweenBuns(buns, beef, function(burger) {
+          nextStep(burger)
+        })
+      })
+    })
+  })
+}
+
+// Make and serve the burger
+makeBurger(function (burger) => {
+  serve(burger)
+})
 ```
 
 ## \_\_proto\_\_
