@@ -51,5 +51,19 @@ a = (c)=>{ // the callback function }
 ```
 * Consume
 ```
+        async function asyncAwait() {
+            result1 = await doThing1();
+            result2 = await doThing2(result1);
+            result3 = await doThing3(result2);
+            result4 = await doThing4(result3);
+            result5 = await doThing5(result4);
+            return "all done";
+        }
+        asyncAwait().then((retval)=>console.log(`the message from async processes is ${retval}`));
 ```
+* Note: The .then() argument is a callback function.
+* Note: The .then() argument is not a function. e.g. console.log("blablabla");
+* Note: The console.log() function looks a lot better with template pattern `${retval}` 
+* Note: Compared to old method console.log("the message from async processes is"+retval);
+
 
