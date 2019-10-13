@@ -10,3 +10,7 @@ I.e.
 
 a = (c)=>{ // the callback function }
 ```
+
+# Callback Hell
+
+# Solving the callback Hell
