@@ -23,4 +23,27 @@ a = (c)=>{ // the callback function }
 
 * Note Terminology: create promises, consume promises
 
-## Example callback creation and consumption
+## Example callback production and consumption
+* Produce
+```
+        const doThing2 = () => {
+            return new Promise((resolve, reject) => {
+                console.log("doing thing2");
+                setTimeout(() => { resolve() }, 1000);
+            })
+        }
+        const doThing1 = () => {
+            return new Promise((resolve, reject) => {
+                console.log("doing thing1");
+                setTimeout(() => { resolve() }, 1000);
+            })
+        }
+```
+* Consume (ES6)
+```
+        doThing1().then(doThing2).catch((err)=>{console.log(err)}
+```
+* Async Await (ES8)
+```
+```
+
