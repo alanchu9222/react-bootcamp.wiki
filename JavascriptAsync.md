@@ -21,4 +21,4 @@ a = (c)=>{ // the callback function }
 * BY defining each call back function as a promise, the nested callbacks can be broken down into stages
 1. Easy to read and maintain
 
-* Not Terminology: create promises, consume promises
+* Note Terminology: create promises, consume promises
