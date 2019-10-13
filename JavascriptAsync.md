@@ -22,3 +22,5 @@ a = (c)=>{ // the callback function }
 1. Easy to read and maintain
 
 * Note Terminology: create promises, consume promises
+
+## Example callback creation and consumption
