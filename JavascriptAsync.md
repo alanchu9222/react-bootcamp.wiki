@@ -26,16 +26,18 @@ a = (c)=>{ // the callback function }
 ## Example callback production and consumption
 * Produce
 ```
-        const doThing2 = () => {
+        const doThing2 = (str) => {
+            console.log(str)
             return new Promise((resolve, reject) => {
                 console.log("doing thing2");
-                setTimeout(() => { resolve() }, 1000);
+                setTimeout(() => { resolve("done thing2") }, 1000);
             })
         }
-        const doThing1 = () => {
+        const doThing1 = (str) => {
+            console.log(str)
             return new Promise((resolve, reject) => {
                 console.log("doing thing1");
-                setTimeout(() => { resolve() }, 1000);
+                setTimeout(() => { resolve("done thing1") }, 1000);
             })
         }
 ```
