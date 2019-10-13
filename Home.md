@@ -21,6 +21,9 @@
 
 **Additional Reference**
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/Javascript)
+* [JavascriptES6](https://github.com/alanchu9222/react-bootcamp/wiki/JavascriptES6)
+* [JavascriptAsync](https://github.com/alanchu9222/react-bootcamp/wiki/JavascriptAsync)
+
 * [CSS](https://github.com/alanchu9222/react-bootcamp/wiki/CSS)
 * [Html](https://github.com/alanchu9222/react-bootcamp/wiki/HTML5)
 * [VSCode](https://github.com/alanchu9222/react-bootcamp/wiki/VSCode)
