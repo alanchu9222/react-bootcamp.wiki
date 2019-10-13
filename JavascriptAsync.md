@@ -10,7 +10,15 @@ I.e.
 
 a = (c)=>{ // the callback function }
 ```
-
 # Callback Hell
+* Is when an asynchronous calls are nested. An asynchronous call, calls another upon completion and this patterns happens in a chain. 
+1. Difficult to read
+2. Difficult to debug
+3. Difficult to maintain
 
 # Solving the callback Hell
+* Promise: Pending -> Resolved (Fulfilled or Rejected)
+* BY defining each call back function as a promise, the nested callbacks can be broken down into stages
+1. Easy to read and maintain
+
+* Not Terminology: create promises, consume promises
