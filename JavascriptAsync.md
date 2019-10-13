@@ -61,7 +61,7 @@ a = (c)=>{ // the callback function }
         }
         asyncAwait().then((retval)=>console.log(`the message from async processes is ${retval}`));
 ```
-* Note: The .then() argument is a callback function.
+* Note: **The .then() argument is a callback function.**
 * Note: The .then() argument is not a function. e.g. console.log("blablabla");
 * Note: The console.log() function looks a lot better with template pattern `${retval}` 
 * Note: Compared to old method console.log("the message from async processes is"+retval);
