@@ -45,7 +45,11 @@ a = (c)=>{ // the callback function }
 ```
         doThing1().then(doThing2).catch((err)=>{console.log(err)}
 ```
-* Async Await (ES8)
+### Async Await (ES8)
+* Produce
+```
+```
+* Consume
 ```
 ```
 
