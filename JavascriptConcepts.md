@@ -16,7 +16,7 @@ function foo()
 
 alert(foo());
 ```
-* Q2: 
+* Q2: “TypeError: hoisted is not a function”. Explain Why?
 ```
 function parent() {    
     var hoisted = "I'm a variable";    
@@ -27,3 +27,5 @@ function parent() {
 }
 console.log(parent());
 ```
+* Reason: The function has the same IDENTIFIER as the variable. The function supercedes the variable to use the IDENTIFIER "hoisted"
+* When the code var hoisted = "I am a variable" is executed, the interpreter is expecting a function. Hence the error.
