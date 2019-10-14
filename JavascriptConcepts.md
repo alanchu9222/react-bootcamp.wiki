@@ -50,3 +50,16 @@ console.log(parent());
 ```
 * Reason: The function has the same IDENTIFIER as the variable. The function supercedes the variable to use the IDENTIFIER "hoisted"
 * When the code var hoisted = "I am a variable" is executed, the interpreter is expecting a function. Hence the error.
+
+* Q3: “Original value was: undefined”, “New value is: bar”
+```
+var myVar = 'foo';
+
+(function() 
+{  console.log('Original value was: ' + myVar);  
+var myVar = 'bar';  
+console.log('New value is: ' + myVar);
+})();
+```
+* This is an IIFE
+* The declaration of myVar is hoisted to the top and given the value of undefined. Hence the output.
