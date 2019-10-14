@@ -8,7 +8,7 @@
 * Hoisting Interview Questions
 * [Hoisting Ref](https://www.freecodecamp.org/news/function-hoisting-hoisting-interview-questions-b6f91dbc2be8/)
 * Function declarations are hoisted. Function expressions are not. 
-* Q1: What value is returned (ans: 8)
+* Q1a: What value is returned (ans: 8)
 ```
 function foo()
 {    
@@ -23,6 +23,20 @@ function foo()
 
 alert(foo());
 ```
+* Q1b: What value is returned (ans: 3)
+```
+alert(foo());
+function foo() { 
+	var bar = function() {
+    		return 3;  
+	};  
+	return bar(); 	 
+	var bar = function() {    
+		return 8;  
+	};
+}
+```
+
 * Q2: “TypeError: hoisted is not a function”. Explain Why?
 ```
 function parent() {    
