@@ -69,7 +69,13 @@ a = (c)=>{ // the callback function }
 # What is AJAX
 * A-synchronous J-avascript [A]nd [X]ml
 * XMLhttprequest vs Fetch interface vs Axios -> Web APIs
-
+### Fetch
+```
+        fetch('https://cors-anywhere.herokuapp.com/https://www.metaweather.com/api/location/2487956/')
+            .then((retval) => { return retval.json() })
+            .then((retval) => { console.log(retval) })
+            .catch((err) => { console.log(err) });
+```
 
 ### Cross Origin Resource Sharing (CORS)
 ```
