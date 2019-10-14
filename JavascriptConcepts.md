@@ -48,7 +48,7 @@ for (var i = 0; i < arr.length; i++) {
   }(i), 3000);
 }
 ```
-* Note: Practise the IIKE pattern
+* Note: Practise the IIFE pattern
  
 *[Closure](https://medium.com/coderbyte/a-tricky-javascript-interview-question-asked-by-google-and-amazon-48d212890703)
 # Hoisting
