@@ -14,7 +14,8 @@ for (var i = 0; i < arr.length; i++) {
   }, 3000);
 }
 ```
-* The function has access to the outer scope: hence the result
+* Four functions are created. The functions have access to the outer scope when timer expires after 3 seconds.
+* All expire at around the same time
 * Index: 4, element undefined
 * Index: 4, element undefined
 * Index: 4, element undefined
@@ -31,6 +32,8 @@ for (let i = 0; i < arr.length; i++) {
   }, 3000);
 }
 ```
+* Note: With ES6 a new binding is created every time the function is called.
+
 * Solution 2
 ```
 const arr = [10, 12, 15, 21];
