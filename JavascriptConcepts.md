@@ -16,10 +16,7 @@ for (var i = 0; i < arr.length; i++) {
 ```
 * Four functions are created. The functions have access to the outer scope when timer expires after 3 seconds.
 * All expire at around the same time
-* Index: 4, element undefined
-* Index: 4, element undefined
-* Index: 4, element undefined
-* Index: 4, element undefined
+* Output: Index: 4, element undefined (4 times)
 * Note: Practice Solution 2
 * Solution 1
 ```
