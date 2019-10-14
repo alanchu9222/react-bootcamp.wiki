@@ -1,6 +1,6 @@
 * Top 5 topics - Javascript
 1. Event Loop
-2. Closure
+2. Closure 
 3. Hoisting
 4. Method Borrowing
 5. Module Pattern
@@ -20,6 +20,7 @@ for (var i = 0; i < arr.length; i++) {
 * Index: 4, element undefined
 * Index: 4, element undefined
 * Index: 4, element undefined
+* Note: Practice Solution 2
 * Solution 1
 ```
 const arr = [10, 12, 15, 21];
@@ -47,6 +48,8 @@ for (var i = 0; i < arr.length; i++) {
   }(i), 3000);
 }
 ```
+* Note: Practise the IIKE pattern
+ 
 *[Closure](https://medium.com/coderbyte/a-tricky-javascript-interview-question-asked-by-google-and-amazon-48d212890703)
 # Hoisting
 * Hoisting Interview Questions
