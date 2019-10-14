@@ -66,4 +66,19 @@ a = (c)=>{ // the callback function }
 * Note: The console.log() function looks a lot better with template pattern `${retval}` 
 * Note: Compared to old method console.log("the message from async processes is"+retval);
 
+# What is AJAX
+* A-synchronous J-avascript [A]nd [X]ml
+* XMLhttprequest vs Fetch interface vs Axios -> Web APIs
+
+
+### Cross Origin Resource Sharing (CORS)
+```
+Access to fetch at 'https://www.metaweather.com/api/location/2487956/' from origin 
+'null' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' 
+header is present on the requested resource. If an opaque response serves 
+your needs, set the request's mode to 'no-cors' to fetch the resource with 
+CORS disabled.
+```
+
+
 
