@@ -4,6 +4,20 @@
 3. Hoisting
 4. Method Borrowing
 5. Module Pattern
+# Closure
+```
+// interviewer: what will the following code output?
+const arr = [10, 12, 15, 21];
+for (var i = 0; i < arr.length; i++) {
+  setTimeout(function() {
+    console.log('Index: ' + i + ', element: ' + arr[i]);
+  }, 3000);
+}
+```
+* Index: 4, element undefined
+* Index: 4, element undefined
+* Index: 4, element undefined
+* Index: 4, element undefined
 
 # Hoisting
 * Hoisting Interview Questions
