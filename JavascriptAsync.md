@@ -121,3 +121,4 @@ CORS disabled.
         getWeatherAW(44418);
 
 ```
+### An Async Function always returns a Promise
