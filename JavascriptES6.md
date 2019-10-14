@@ -27,4 +27,24 @@ isFullAge(21, 1990,1999,1965);
     var c = 10;
 }
 ```
+### Strings
+* Template literals
+```
+console.log(`The name of this book is ${title} published by ${publisher} in the year ${year}`);
+```
+* startsWith - returns True or False
+```
+console.log(n.startsWith('J'));
+console.log(n.endsWith('ith'));
+console.log(n.includes('ohn'));
+console.log(n.repeat(5));
+```
+### Arrays
+* For-of
+* [When to use forEach vs for-Of](https://stackoverflow.com/questions/50844095/should-one-use-for-of-or-foreach-when-iterating-through-an-array)
+*
+*
+*
+*
+
 
