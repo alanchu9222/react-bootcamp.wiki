@@ -5,6 +5,7 @@
 4. Method Borrowing
 5. Module Pattern
 
+# Hoisting
 * Hoisting Interview Questions
 * [Hoisting Ref](https://www.freecodecamp.org/news/function-hoisting-hoisting-interview-questions-b6f91dbc2be8/)
 * Function declarations are hoisted. Function expressions are not. 
