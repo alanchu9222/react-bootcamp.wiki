@@ -80,5 +80,6 @@ your needs, set the request's mode to 'no-cors' to fetch the resource with
 CORS disabled.
 ```
 
-
+* If our app is hosted under a certain domain (e.g. domain1.com), and it tries to make a request to an API that lives under a different domain (e.g. domain2.com), then the browser's same-origin policy kicks in and blocks the request.
+* CORS is a feature that allows domain2.com to tell the browser that it's cool for domain1.com to make requests to it, by sending certain HTTP headers.
 
