@@ -111,6 +111,7 @@ CORS disabled.
                 const today = data.consolidated_weather[0];
                 console.log(`Temperatures in ${data.title} stay 
                 between ${today.min_temp.toFixed(2)} and ${today.max_temp.toFixed(2)}`);
+                return data;
             }
             catch (error) {
                 console.log(error);
@@ -118,7 +119,11 @@ CORS disabled.
         }
 
         getWeatherAW(2487956);
-        getWeatherAW(44418);
+        getWeatherAW(44418).then((data)=>{
+             console.log(data);
+        });
 
 ```
 ### An Async Function always returns a Promise
+* Note: that the call to the async function can retrieve the data with a then() statement.
+* Note: The async function has a return statement to return a result.  
