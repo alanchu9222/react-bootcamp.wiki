@@ -127,3 +127,4 @@ CORS disabled.
 ### An Async Function always returns a Promise
 * Note: that the call to the async function can retrieve the data with a then() statement.
 * Note: The async function has a return statement to return a result.  
+### Remember this terminology: the async function returns a promise.
