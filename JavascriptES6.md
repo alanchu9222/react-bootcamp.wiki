@@ -13,3 +13,18 @@ function isFullAge(limit,...years) {
 }
 isFullAge(21, 1990,1999,1965);
 ```
+### Data Privacy 
+* Function scope vs Block Scope
+* In ES5 an Immediately Invoked Function Expression (IIFE) is used to achieve data privacy
+```
+      (function() {
+        var c = 10;
+      })();
+```
+* In ES6 - use a block marked by curly braces
+```
+{
+    var c = 10;
+}
+```
+
