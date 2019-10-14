@@ -70,12 +70,18 @@ a = (c)=>{ // the callback function }
 * A-synchronous J-avascript [A]nd [X]ml
 * XMLhttprequest vs Fetch interface vs Axios -> Web APIs
 ### Fetch
-```
-        fetch('https://cors-anywhere.herokuapp.com/https://www.metaweather.com/api/location/2487956/')
-            .then((retval) => { return retval.json() })
-            .then((retval) => { console.log(retval) })
-            .catch((err) => { console.log(err) });
-```
+        function getWeather(woeid) {
+            console.log(woeid);
+            fetch(`https://cors-anywhere.herokuapp.com/https://www.metaweather.com/api/location/${woeid}/`)
+                .then((retval) => { return retval.json() })
+                .then((retval) => {
+                    const today = retval.consolidated_weather[0];
+                    console.log(`Temperatures in ${retval.title} stay between ${today.min_temp.toFixed(2)} and ${today.max_temp.toFixed(2)}`)
+                })
+                .catch((err) => { console.log(err) });
+        }
+        getWeather(2487956);
+        getWeather(44418);     
 
 ### Cross Origin Resource Sharing (CORS)
 ```
