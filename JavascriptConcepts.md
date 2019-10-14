@@ -14,7 +14,12 @@ for (var i = 0; i < arr.length; i++) {
   }, 3000);
 }
 ```
-
+* The function has access to the outer scope: hence the result
+* Index: 4, element undefined
+* Index: 4, element undefined
+* Index: 4, element undefined
+* Index: 4, element undefined
+* Solution 1
 ```
 const arr = [10, 12, 15, 21];
 for (let i = 0; i < arr.length; i++) {
@@ -26,11 +31,19 @@ for (let i = 0; i < arr.length; i++) {
   }, 3000);
 }
 ```
-* Index: 4, element undefined
-* Index: 4, element undefined
-* Index: 4, element undefined
-* Index: 4, element undefined
-
+* Solution 2
+```
+const arr = [10, 12, 15, 21];
+for (var i = 0; i < arr.length; i++) {
+  // pass in the variable i so that each function 
+  // has access to the correct index
+  setTimeout(function(i_local) {
+    return function() {
+      console.log('The index of this number is: ' + i_local);
+    }
+  }(i), 3000);
+}
+```
 # Hoisting
 * Hoisting Interview Questions
 * [Hoisting Ref](https://www.freecodecamp.org/news/function-hoisting-hoisting-interview-questions-b6f91dbc2be8/)
