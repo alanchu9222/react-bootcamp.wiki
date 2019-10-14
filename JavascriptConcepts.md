@@ -1,3 +1,10 @@
+* Top 5 topics - Javascript
+1. Event Loop
+2. Closure
+3. Hoisting
+4. Method Borrowing
+5. Module Pattern
+
 * Hoisting Interview Questions
 * [Hoisting Ref](https://www.freecodecamp.org/news/function-hoisting-hoisting-interview-questions-b6f91dbc2be8/)
 * Function declarations are hoisted. Function expressions are not. 
