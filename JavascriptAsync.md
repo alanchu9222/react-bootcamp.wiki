@@ -102,3 +102,22 @@ CORS disabled.
 * [CORS](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9)
 
 # AJAX with Async-Await
+```
+        async function getWeatherAW(woeid) {
+            try {
+                const retval = await fetch(`https://cors-anywhere.herokuapp.com/
+                https://www.metaweather.com/api/location/${woeid}/`)
+                const data = await retval.json();
+                const today = data.consolidated_weather[0];
+                console.log(`Temperatures in ${data.title} stay 
+                between ${today.min_temp.toFixed(2)} and ${today.max_temp.toFixed(2)}`);
+            }
+            catch (error) {
+                console.log(error);
+            }
+        }
+
+        getWeatherAW(2487956);
+        getWeatherAW(44418);
+
+```
