@@ -1,10 +1,15 @@
 * Top 5 topics - Javascript
-1. Event Loop
+1. Event Delegation
 2. Closure 
 3. Hoisting
 4. Method Borrowing
 5. Module Pattern
-# Closure
+6. Event Loop
+
+# 1. Event Delegation
+* What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
+
+# 2. Closure
 * Refer to: file:///C:/work/MiniProjects/es6-data-privacy/index.html
 Q1: What is the output of the following code. How to fix it?
 ```
@@ -63,7 +68,7 @@ addSix(21); // returns 27
 Q4: Create a private counter using closures
 
 *[Closure](https://medium.com/coderbyte/a-tricky-javascript-interview-question-asked-by-google-and-amazon-48d212890703)
-# Hoisting
+# 3. Hoisting
 * Hoisting Interview Questions
 * [Hoisting Ref](https://www.freecodecamp.org/news/function-hoisting-hoisting-interview-questions-b6f91dbc2be8/)
 * Function declarations are hoisted. Function expressions are not. 
