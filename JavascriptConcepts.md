@@ -5,6 +5,7 @@
 4. Method Borrowing
 5. Module Pattern
 # Closure
+* Refer to: file:///C:/work/MiniProjects/es6-data-privacy/index.html
 Q1: What is the output of the following code. How to fix it?
 ```
 // interviewer: what will the following code output?
