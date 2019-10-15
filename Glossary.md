@@ -1,4 +1,8 @@
-# Glossary for THIS keyword
+# Glossary for Closure and Functional Programming
+* Partial application is a function which has been applied to some, but not yet all of its arguments. In other words, it’s a function which has some arguments fixed inside its closure scope. A function with some of its parameters fixed is said to be partially applied.
+* Currying is the process of taking a function with multiple arguments and turning it into a sequence of functions, each taking one argument.
+[Currying](https://medium.com/javascript-scene/curry-and-function-composition-2c208d774983)
+# Glossary for THIS keyword and Scope
 ### Implicit and Explicit Binding 
 * [THIS: CALL: APPLY: BIND](https://tylermcginnis.com/this-keyword-call-apply-bind-javascript/)
 * Methods: bind(), call(), apply
