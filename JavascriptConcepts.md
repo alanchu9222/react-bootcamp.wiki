@@ -5,6 +5,7 @@
 4. Method Borrowing
 5. Module Pattern
 # Closure
+Q1: What is the output of the following code. How to fix it?
 ```
 // interviewer: what will the following code output?
 const arr = [10, 12, 15, 21];
@@ -46,7 +47,20 @@ for (var i = 0; i < arr.length; i++) {
 }
 ```
 * Note: Practise the IIFE pattern
- 
+Q2: What is the output of the following code. How to fix it?
+```
+for (var i = 0; i < 3; i++) {
+  setTimeout(function() { alert(i); }, 1000 + i);
+}
+```
+Q3: Write a function that will allow you to do this
+```
+var addSix = createBase(6);
+addSix(10); // returns 16
+addSix(21); // returns 27
+```
+Q4: Create a private counter using closures
+
 *[Closure](https://medium.com/coderbyte/a-tricky-javascript-interview-question-asked-by-google-and-amazon-48d212890703)
 # Hoisting
 * Hoisting Interview Questions
