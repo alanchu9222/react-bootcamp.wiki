@@ -3,7 +3,8 @@
 2. Closure 
 3. Hoisting
 4. Method Borrowing: This: Bind, Apply, Call
-5. Module Pattern: Singleton Pattern
+5. Currying: First Class Functions
+6. ES6 Modules
 
 # 1. Event Delegation
 * What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
