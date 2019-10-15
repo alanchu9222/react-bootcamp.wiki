@@ -9,10 +9,11 @@
 * What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
 
 # 2. Closure
-* What is a closure
-
+* What is a closure: Is a case of a inner function that is returned from an outer function. The inner function depends on values from the outer function. The data persists even after the outer function is closed. 
 * What are common use cases for Closures
 * Closures are frequently used in JavaScript for object data privacy, in event handlers and callback functions, and in partial applications, currying, and other functional programming patterns.
+* Example Event Handler: A set of event handlers may be setup using a loop, such that the timer expires at different times depending on the loop variable
+* Example Currying: A function will return a different set of configuration settings depending on some input variables, such as location, language and size of the system. A function is created from another function with the a parameter predetermined. This is one use case of closure 
 
 * Refer to: file:///C:/work/MiniProjects/es6-data-privacy/index.html
 Q1: What is the output of the following code. How to fix it?
