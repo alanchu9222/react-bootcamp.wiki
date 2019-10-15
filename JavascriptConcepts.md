@@ -3,7 +3,7 @@
 2. Closure 
 3. Hoisting
 4. Method Borrowing: This: Bind, Apply, Call
-5. Module Pattern
+5. Module Pattern: Singleton Pattern
 
 # 1. Event Delegation
 * What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
@@ -179,3 +179,22 @@ recordHandler.calculateAge.call(johnObject);
 * Currying is creating a function from another function with some preset parameters
 * Jonas 169
  
+# 5. Singleton Pattern
+* In software engineering, the singleton pattern is a software design pattern that restricts the instantiation of a class to one "single" instance. This is useful when exactly one object is needed to coordinate actions across the system. 
+* Object Creation - 4 ways
+```
+myObject=new Object();
+var myObject={};
+function MyObject() {}
+var myObject = new MyObject();
+var myObject = new function MyObject() {};
+
+//you can test it as follows
+alert(typeof(myObject)); 
+```
+* Prototypal inheritance means: ObjectB can inherit properties from ObjectA using the new keyword
+```
+objectA = {};
+objectA.doSomething = function(){console.log("Hello there")} 
+objectB = new objectA;
+``` 
