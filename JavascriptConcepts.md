@@ -9,6 +9,11 @@
 * What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
 
 # 2. Closure
+* What is a closure
+
+* What are common use cases for Closures
+* Closures are frequently used in JavaScript for object data privacy, in event handlers and callback functions, and in partial applications, currying, and other functional programming patterns.
+
 * Refer to: file:///C:/work/MiniProjects/es6-data-privacy/index.html
 Q1: What is the output of the following code. How to fix it?
 ```
