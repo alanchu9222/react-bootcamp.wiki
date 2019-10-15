@@ -130,4 +130,53 @@ console.log('New value is: ' + myVar);
 
 # This
 * Explain how This works and how "this" is changed in ES6
+### Implicit and Explicit Binding 
+* [THIS: CALL: APPLY: BIND](https://tylermcginnis.com/this-keyword-call-apply-bind-javascript/)
+* Methods: bind(), call(), apply
+* Example method
+```
+    greet() {
+      alert(`Hello, my name is ${this.name}`)
+    }
+```
+1. Implicit Binding - The method is in an object that contains the variables this is referring to. "THIS" is the parent object.
+```
+user.greet();
+```
+2. Explicit Binding - The method is in a scope where the variable "THIS" is referring to does not exist. CALL() method is used to BIND an object to the method to supply it with the required variable.  Example: user is the object.
+```
+greet.call(user)
+greet.call(user, arg0,arg1,arg2)
+greet.apply(user, argArray)
+```
+* The APPLY() method allows the argument list to be passed in as an array
+3. new Binding : the object created with a new method is "THIS" for the variables/functions it contains
+```
+const me = new user('Tyler',27)
+```
+### Lexical Binding
+4. Lexical Binding
+* Arrow functions allow the variables and functions within a given function to be lexically bound (i.e. the interpreter determines the scope based on where the function is declared)
+* E.g. The functions in a react class component declared with arrow function does not need to be explicitly bound
+
+5. window Binding
+* When "THIS" is not defined within a scope or bound to another object. "THIS" refers to the global scope or WINDOW.
+* In order for the the method to work. Declare the "THIS" variable as "WINDOW.<varname>"
+```
+window.age = 27
+
+function sayAge () {
+  console.log(`My age is ${this.age}`)
+}
+```
+### Method Borrowing
+* By using explicit binding, we can supply an object containing data E.g. "Name, DOB, Job" into another object containing the methods to process the data E.g. "CalculateAge, CreateGreeting"
+```
+const johnObject = new Person("John", 27, "dancer");
+const recordHandler = new Processes(2019);
+recordHandler.calculateAge.call(johnObject);
+```
+## Currying
+* Currying is creating a function from another function with some preset parameters
+* Jonas 169
  
