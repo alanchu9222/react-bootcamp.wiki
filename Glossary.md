@@ -1,4 +1,5 @@
 # Glossary for THIS keyword
+### Implicit and Explicit Binding 
 * [THIS: CALL: APPLY: BIND](https://tylermcginnis.com/this-keyword-call-apply-bind-javascript/)
 * Methods: bind(), call(), apply
 * Example method
@@ -22,6 +23,7 @@ greet.apply(user, argArray)
 ```
 const me = new user('Tyler',27)
 ```
+### Lexical Binding
 4. Lexical Binding
 * Arrow functions allow the variables and functions within a given function to be lexically bound (i.e. the interpreter determines the scope based on where the function is declared)
 * E.g. The functions in a react class component declared with arrow function does not need to be explicitly bound
@@ -36,6 +38,17 @@ function sayAge () {
   console.log(`My age is ${this.age}`)
 }
 ```
+### Method Borrowing
+* By using explicit binding, we can supply an object containing data E.g. "Name, DOB, Job" into another object containing the methods to process the data E.g. "CalculateAge, CreateGreeting"
+```
+const johnObject = new Person("John", 27, "dancer");
+const recordHandler = new Processes(2019);
+recordHandler.calculateAge.call(johnObject);
+```
+## Currying
+* Currying is creating a function from another function with some preset parameters
+* Jonas 169
+
 # General Glossary
 * Lexical Scoping - means that the scope of the variable of function is within the block it is defined in.
 * [Object Literal](https://www.dyn-web.com/tutorials/object-literal/)
