@@ -128,7 +128,7 @@ console.log('New value is: ' + myVar);
 * This is an IIFE
 * The declaration of myVar is hoisted to the top and given the value of undefined. Hence the output.
 
-# This
+# 6. This
 * Explain how This works and how "this" is changed in ES6
 ### Implicit and Explicit Binding 
 * [THIS: CALL: APPLY: BIND](https://tylermcginnis.com/this-keyword-call-apply-bind-javascript/)
