@@ -1,3 +1,4 @@
+* Lexical Scoping - means that the scope of the variable of function is within the block it is defined in.
 * [Object Literal](https://www.dyn-web.com/tutorials/object-literal/)
 * A JavaScript object literal is a comma-separated list of name-value pairs wrapped in curly braces. Object literals encapsulate data, enclosing it in a tidy package. This minimizes the use of global variables which can cause problems when combining code.
 
