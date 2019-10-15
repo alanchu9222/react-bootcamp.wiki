@@ -2,9 +2,8 @@
 1. Event Delegation
 2. Closure 
 3. Hoisting
-4. Method Borrowing
+4. Method Borrowing: This: Bind, Apply, Call
 5. Module Pattern
-6. This: Bind, Apply, Call
 
 # 1. Event Delegation
 * What is?: Event delegation is adding an event listener to a parent element on the DOM rather than attaching it to each child element.
@@ -128,7 +127,7 @@ console.log('New value is: ' + myVar);
 * This is an IIFE
 * The declaration of myVar is hoisted to the top and given the value of undefined. Hence the output.
 
-# 6. This
+# 4. This and method borrowing
 * Explain how This works and how "this" is changed in ES6
 ### Implicit and Explicit Binding 
 * [THIS: CALL: APPLY: BIND](https://tylermcginnis.com/this-keyword-call-apply-bind-javascript/)
