@@ -1,6 +1,8 @@
 ### Whats the difference VAR and LET
 1. Scoping: VAR is globally of function scoped. LET is blocked scoped {}
 2. Hoisting: When hoisted to the top VAR has value= undefined. LET has value = Uninitialized. Use of LET before being defined result sin ERROR
+* [LET vs VAR](https://dev.to/sarah_chima/var-let-and-const--whats-the-difference-69e)
+* Since using LET is blocked scoped, there is better separation of namespaces. Better coding practice.
 * Note: Hoisting is where variables and function declarations are moved to the top of the scope before execution
 ### Rest Parameters
 ```
