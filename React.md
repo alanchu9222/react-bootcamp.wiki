@@ -3,9 +3,10 @@
 
 ```
 class example {
-constructor(props) {
-   super(props);
-   this.method = this.method.bind(this);
+   constructor(props) {
+      super(props);
+      this.method = this.method.bind(this);
+   }
 }
 ```
 
