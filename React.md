@@ -1,5 +1,5 @@
 ## What is React
-* It is an open source **library** that is used to create UI components
+* It is an open source **library** that is used to create UI components using **declarative code**
 * It is not a framework
 ## this.props.children
 * Refers to the content encapsulated by the component tag when it is being used
