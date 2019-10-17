@@ -1,10 +1,14 @@
 ## What is React
 * It is an open source **library** that is used to create UI components using **declarative code**
 * It is not a framework
-* Declarative programming is often defined as any style of programming that is not imperative. A number of other common definitions attempt to define it by simply contrasting it with imperative programming. For example:
-* A high-level program that describes what a computation should perform.
-* Any programming language that lacks side effects (or more specifically, is referentially transparent)
-* A language with a clear correspondence to mathematical logic.[4]
+* Declarative programming is often defined as any style of programming that is not imperative. A number of other common definitions attempt to define it by simply contrasting it with imperative programming. 
+```
+For example:
+A high-level program that describes what a computation should perform.
+Any programming language that lacks side effects 
+(or more specifically, is referentially transparent)
+A language with a clear correspondence to mathematical logic.[4]
+```
 ## this.props.children
 * Refers to the content encapsulated by the component tag when it is being used
 * <MyComponent>This is the content</MyComponent>
