@@ -20,7 +20,7 @@ class example extends React.component {
 4. Super is not required for using this.props if there is no constructor.
 ## Why do we need a constructor for React Class
 * We do not need one if we are not (1) Initializing State (2) Binding Methods
-[Why do we need constructor](https://stackoverflow.com/questions/53022332/when-is-it-appropriate-to-use-a-constructor-in-react)
+* [Why do we need constructor](https://stackoverflow.com/questions/53022332/when-is-it-appropriate-to-use-a-constructor-in-react)
 
 ## Use Html5 Dataset property - to pass custom data to onCLick event handler
 * Html5 - dataset property - is the capability of passing custom data into an event handler
