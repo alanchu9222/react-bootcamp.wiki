@@ -10,7 +10,10 @@
 class example extends React.component {
    constructor(props) {
       super(props);
-      this.method = this.method.bind(this);
+      this.myMethod = this.myMethod.bind(this);
+   }
+   method = function(arg1) {
+      // Do stuff
    }
 }
 ```
