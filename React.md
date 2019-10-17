@@ -1,3 +1,8 @@
+## this.props.children
+* Refers to the content encapsulated by the component tag when it is being used
+* <MyComponent>This is the content</MyComponent>
+* The content is accessed in the component definition as this.props
+
 ## User defined methods in a ES6 class are not automatically bound.
 * The method in the class must be bound to the class scope explicitly in the class constructor.
 
