@@ -1,3 +1,15 @@
+## User defined methods in a ES6 class are not automatically bound.
+* The method in the class must be bound to the class scope explicitly in the class constructor.
+
+```
+class example {
+constructor(props) {
+   super(props);
+   this.method = this.method.bind(this);
+}
+```
+
+ 
 ## The Meaning of Super
 * [What is the meaning of Super](https://stackoverflow.com/questions/40433463/what-does-calling-super-in-a-react-constructor-do)
 1. Super can only be called in the constructor
