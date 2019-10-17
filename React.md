@@ -16,6 +16,8 @@ class example extends React.component {
 1. Super can only be called in the constructor
 2. Super is used to initialise THIS in the component
 3. Super(Props) must be called in order for PROPS to become available
+* [Extra super](https://stackoverflow.com/questions/40433463/what-does-calling-super-in-a-react-constructor-do/404403224.)
+4. Super is not required for using this.props if there is no constructor.
 ## Use Html5 Dataset property - to pass custom data to onCLick event handler
 * Html5 - dataset property - is the capability of passing custom data into an event handler
 * [html DOMstringmap](https://tfrommen.de/using-html5-data-attributes/) 
