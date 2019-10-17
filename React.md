@@ -12,7 +12,7 @@ class example extends React.component {
       super(props);
       this.myMethod = this.myMethod.bind(this);
    }
-   method = function(arg1) {
+   myMethod = function(arg1) {
       // Do stuff
    }
 }
