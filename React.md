@@ -2,7 +2,7 @@
 * The method in the class must be bound to the class scope explicitly in the class constructor.
 
 ```
-class example {
+class example extends React.component {
    constructor(props) {
       super(props);
       this.method = this.method.bind(this);
