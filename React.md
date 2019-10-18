@@ -10,6 +10,12 @@ Any programming language that lacks side effects
 (or more specifically, is referentially transparent)
 A language with a clear correspondence to mathematical logic.[4]
 ```
+## What is Unidirectional data flow
+* [One direction data bindinf](https://medium.com/@lizdenhup/understanding-unidirectional-data-flow-in-react-3e3524c09d8e)
+* Unidirectional flow makes it easier to debug
+* In React: a parent passes data to the child using props.
+* A child passes information back top parent via a callback contained in the prop.
+
 ## this.props.children
 * Refers to the content encapsulated by the component tag when it is being used
 * <MyComponent>This is the content</MyComponent>
