@@ -234,7 +234,7 @@ export const deleteItem = id => {
 * [MERN- Setup concurrent load and Install React Strap - VideoPt2](https://youtu.be/R54neaLznFA)
 * [MERN- Shopping list with no Redux - VideoPt3](https://youtu.be/R54neaLznFA)
 * [MERN- Shopping List - Source Code](https://github.com/bradtraversy/mern_shopping_list)
-* [MERN - Redux -Shopping List - VideoPt4](https://www.youtube.com/watch?v=iI5h4-pChho&t=179s)
-* [MERN - Redux-Thunk-Async Access to API - VideoPt5](https://youtu.be/431EvDGKwks) - Skip to 4:00 mins
+* [MERN - Redux -Shopping List - VideoPt5](https://www.youtube.com/watch?v=iI5h4-pChho&t=179s)
+* [MERN - Redux-Thunk-Async Access to API - VideoPt7](https://youtu.be/431EvDGKwks) - Skip to 4:00 mins
 
-* [React Express Starter](https://github.com/bradtraversy/react_express_starter)
+* [React Express Starter - Source Code](https://github.com/bradtraversy/react_express_starter)
