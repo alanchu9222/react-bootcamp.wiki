@@ -15,7 +15,7 @@
 * [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
 * [Redux Dev Tools](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxDevTools)
 * [Redux Router Dom](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouterDom)
-* [MongoDB](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
+* [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/AWS)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/Kubernetes)
