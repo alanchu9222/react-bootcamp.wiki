@@ -9,13 +9,18 @@
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
 
+**Hello World Projects**
+* [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
+* [MERN Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
+* [API Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/API-Quick-Reference)
+* [Express Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/Express-Quick-Reference)
+
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
 * [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
 * [Redux Dev Tools](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxDevTools)
 * [Redux Router Dom](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouterDom)
-* [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/AWS)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/Kubernetes)
@@ -43,9 +48,6 @@
 * [Glossary](https://github.com/alanchu9222/react-bootcamp/wiki/Glossary)
 * [npm packages](https://github.com/alanchu9222/react-bootcamp/wiki/Npm-Packages)
 * [@media Rules](https://github.com/alanchu9222/react-bootcamp/wiki/@Media-Rules)
-* [MERN Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
-* [API Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/API-Quick-Reference)
-* [Express Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/Express-Quick-Reference)
 * [Express Quick Reference](https://github.com/alanchu9222/react-bootcamp/wiki/Express)
 * [Testing with Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
 * [Testing with Jest](https://github.com/alanchu9222/react-bootcamp/wiki/Jest)
