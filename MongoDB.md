@@ -1,7 +1,8 @@
 # Changing from localhost Mongo server to cloud Mongo server
-
-
-MongoDB
+* Note: If you get this error: got to windows task manager. Under Processes: Kill the node task
+```
+getting an error- listen EADDRINUSE :::3000 on windows machine
+```
 # Mongoose [API](https://mongoosejs.com/docs/guide.html)
 * save
 * find
@@ -23,9 +24,11 @@ mongoose
 
 # References
 [GoormIDE and Mongo Atlas](https://youtu.be/iJtOoeM_fS8)
+* Note: whitelist is set to 0.0.0.0/0
+* Any port any IP Address
 
 ## Express - Hello World
-
+* Confirm Node/Express is running properly on localhost.
 1. Create App.js
 ```
 const express = require("express");
@@ -45,4 +48,62 @@ app.listen(3000, () => {
 5. Browser URL: localhost:3000
 ```
 Is this thing running?
+```
+## Mongo - Hello World
+* Confirm Node/Express can connect to MongoDB Atlas server.
+* Setup mongoDB (refer top of document) - get the connection string
+* Install mongoose
+* Update App JS as below.
+```
+const express = require("express");
+const mongoose = require("mongoose");
+mongoose
+  .connect(
+    "mongodb+srv://alanchu:<password>@cluster0-vgrym.mongodb.net/test?retryWrites=true&w=majority",
+    {
+      useNewUrlParser: true,
+      useCreateIndex: true
+    }
+  )
+  .then(() => {
+    console.log("connected to db");
+  })
+  .catch(err => {
+    console.log("Error:" + err.message);
+  });
+const app = express();
+app.get("/", (req, res) => {
+  res.send("Is this thing running?");
+});
+
+app.listen(3000, () => {
+  console.log("App listening on port 3000");
+});
+```
+* Write to the database
+```
+const PostSchema = new mongoose.Schema({
+  title: String,
+  description: String
+});
+
+const Post = mongoose.model("Post", PostSchema);
+
+app.get("/", async (req, res) => {
+  let post = await Post.create({
+    title: "Test",
+    description: "This is also a test"
+  });
+  res.send(post);
+});
+```
+
+* Result
+```
+{
+"_id": "5da93ccf1dd2ad1cd806f081",
+"title": "Test",
+"description": "This is also a test",
+"__v": 0
+}
 ```
