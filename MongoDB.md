@@ -23,3 +23,26 @@ mongoose
 
 # References
 [GoormIDE and Mongo Atlas](https://youtu.be/iJtOoeM_fS8)
+
+## Express - Hello World
+
+1. Create App.js
+```
+const express = require("express");
+const app = express();
+app.get("/", (req, res) => {
+  res.send("Is this thing running?");
+});
+
+app.listen(3000, () => {
+  console.log("App listening on port 3000");
+});
+
+```
+2. npm init -Y (yes to all defaults)
+3. npm i express
+4. node App.js
+5. Browser URL: localhost:3000
+```
+Is this thing running?
+```
