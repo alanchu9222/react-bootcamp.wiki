@@ -1,3 +1,7 @@
+## Important reminder
+* To setup a fresh repo checkout: run npm install
+* To copy the connection string: make sure the name of the collection is correct
+* Example - The default string selects the collection "test" when the correct collection is "shopping_list"  
 ## Launching the app
 * server: npm run server
 * client: npm start
