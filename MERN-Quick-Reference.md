@@ -44,8 +44,8 @@
 *	Database: mern_shopping
 *	Collection: mern_shopping
 8.	Find the Connection string: MongoDB Atlas
-*	Clusters: Connect: Connect Your Application
-*	Connection string is provided in the pop-up screen
+*	**Clusters: Connect: Connect Your Application**
+*	**Connection string is provided in the pop-up screen**
 * FILL IN THE <**username**> <**password**> <**database_name**>
 * Example: database_name = mern_shopping
 * mongodb+srv://<**username**>:<**password**>@cluster0-vgrym.mongodb.net/**<database_name>**?retryWrites=true&w=majority
