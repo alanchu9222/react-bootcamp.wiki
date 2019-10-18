@@ -19,7 +19,8 @@
 *	license: MIT license
 *	author: Alan Chu
 2.	npm i express mongoose body-parser concurrently
-3.	npm I -D nodemon 
+3.	npm i -D nodemon
+* [npm install -D](https://devdocs.io/npm/cli/install) 
 *  This means that nodemon is not included in the production build (i.e. during deployment)
 
 4.	Edit package.json
