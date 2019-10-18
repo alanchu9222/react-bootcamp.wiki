@@ -2,7 +2,7 @@
 **TOOLS**
 * [Mobile Usability Checker](https://search.google.com/test/mobile-friendly)
 * [Instant Click - Pre-load a page](http://instantclick.io/)
-
+* [Integration FAQ](https://github.com/alanchu9222/react-bootcamp/wiki/IntegrationFAQ)
 **Projects**
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
