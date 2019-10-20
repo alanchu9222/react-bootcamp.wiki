@@ -7,6 +7,7 @@
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
+* [MiniProjects](https://github.com/alanchu9222/react-bootcamp/wiki/MiniProjects)
 
 **Hello World Projects**
 * [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
