@@ -42,7 +42,11 @@ Test: div.ui.container[tab]
 ```
 # Extensions Installed
 * Prettier - On VSCode remember to set to true: Format on save Setting
+```
+CTRL-[,] editor.format-on-save = true
+```
+* [Format on save](https://stackoverflow.com/questions/39494277/how-do-you-format-code-on-save-in-vs-code)
 * ES7/React/Redux/GraphQL Snippets
-* Live Server
+* Live Server: open with live server to use
 * Ayu One Dark Pro
 * Bracket Pair Colorizer
