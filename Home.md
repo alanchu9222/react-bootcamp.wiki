@@ -1,5 +1,6 @@
 ## Full Stack Quick Reference Wiki
 **TOOLS**
+* [Resources on the web](https://github.com/alanchu9222/react-bootcamp/wiki/ResourcesOnWeb)
 * [Mobile Usability Checker](https://search.google.com/test/mobile-friendly)
 * [Instant Click - Pre-load a page](http://instantclick.io/)
 * [Integration FAQ](https://github.com/alanchu9222/react-bootcamp/wiki/IntegrationFAQ)
