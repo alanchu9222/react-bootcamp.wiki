@@ -5,6 +5,9 @@ var h1 = document.querySelector("h1")
 var boxes = document.querySelectorAll(".box");
 var oneBox = document.querySelector(".box");
 ```
+* Case 1: variable
+* Case 2: array
+* Case 3: variable
 * To manipulate the DOM object
 ```
 h1.style.color="pink"
