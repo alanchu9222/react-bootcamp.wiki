@@ -16,6 +16,7 @@
   }
 ```
 
+
 ## Commonly used Patterns
 ### box-sizing: Set the box size to include the borders.
 ```
@@ -496,4 +497,9 @@ By default the background-image will start from the top left corner of the "BODY
 By default the border image is overlapping 
 on the background: to enclose the background 
 with the border image, use background-clip.
+```
+### Text Shadow
+*   text-shadow: 2px 2px 5px green;
+```
+5px green is the blur radius - nice fuzzy coloured effect instead of solid black shadow
 ```
