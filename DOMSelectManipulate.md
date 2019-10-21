@@ -25,7 +25,6 @@ console.log(state);
 
 * Using fat arrow function: data can be passed into the event handler via "event" where event.target === this
 * Data is set up using the setAttribute function
-* When 
 ```
 clickHandler = event => {
   console.log(event.target.dataset.index);
