@@ -503,3 +503,7 @@ with the border image, use background-clip.
 ```
 5px green is the blur radius - nice fuzzy coloured effect instead of solid black shadow
 ```
+*   box-shadow: 10px 10px 5px grey;
+```
+5px grey is the blur radius - nice fuzzy coloured effect instead of solid black shadow
+```
