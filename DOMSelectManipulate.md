@@ -20,3 +20,6 @@ var state = [...boxes].map(box => {
 });
 console.log(state);
 ```
+* Reference: UDEMY Colt Steele Bootcamp #186 - Handling DOM Events
+* Reference: UDEMY Jonas S Javascript #48 - Handling DOM Events
+
