@@ -491,3 +491,9 @@ By default the background image will repeat
 ```
 By default the background-image will start from the top left corner of the "BODY"
 ```
+*   background-clip: padding-box;
+```
+By default the border image is overlapping 
+on the background: to enclose the background 
+with the border image, use background-clip.
+```
