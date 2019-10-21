@@ -507,3 +507,70 @@ with the border image, use background-clip.
 ```
 5px grey is the blur radius - nice fuzzy coloured effect instead of solid black shadow
 ```
+### 2D Transform
+* transform: translate(100px,100px)
+* transform: rotate(45deg)
+* transform: scale(0.5,2)
+
+### Transitions
+* transition width 2s
+```
+specify explicitly what attribute the transition will apply to.
+```
+* transition-timing-function: ease-in-out;
+```
+ease-in: slow at the beginning, fast/abrupt at the end
+ease-out: fast/abrupt at the beginning, slow at the end
+```
+*   transition-delay: 0.5s;
+```
+Transition begins after 0,5 seconds
+```
+* transition: background 2s, transform 2s;
+```
+div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: background 2s, transform 2s;
+}
+
+div:hover {
+  background: blue;
+  transform: rotate(180deg);
+}
+
+```
+* transition: width 2s ease-in-out 0.5s;
+```
+timing-function: ease-in-out
+delay: 0.5s
+```
+### Animation
+* @keyframes
+```
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name:example;
+  animation-duration:2s;
+}
+@keyframes example{
+from {background-color:red;}
+to {background-color:blue;}
+}
+```
+* Setting keyframes 0%, 25%, 50%, 75%, 100%
+```
+@keyframes example {
+0% {background-color:red; left:0px;top:0px}
+25% {background-color:blue; left:0px;top:200px}
+50% {background-color:green; left:200px;top:200px}
+75% {background-color:yellow; left:200px;top:0px}
+100% {background-color:red; left:0px;top:0px}
+}
+```
+*  animation-iteration-count:infinite;
+*  animation-direction: alternate;  
+*  animation-timing-function: ease-in-out;
