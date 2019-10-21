@@ -39,3 +39,43 @@ for (let i = 0; i < 9; i++) {
 // console.log(element) shows the following.
 <div class="box" data-index="7" style="border-left: solid; border-right: solid;"></div>
 ```
+### Alternative way: use anonymous function to pass data
+```
+myHandler = (event, i) => {
+  console.log(i);
+};
+
+/* Attach event handlers */
+for (let i = 0; i < 9; i++) {
+   cells[i].addEventListener("click", event => {
+    myHandler(event, i);
+  });
+}
+```
+### Binding a fat arrow function manually will never work
+```
+thisHandler = event => {
+  console.log(this.dataset.index);
+};
+
+/* Attach event handlers */
+for (let i = 0; i < 9; i++) {
+  cells[i].setAttribute("data-index", i);
+  cells[i].addEventListener("click", thisHandler.bind(cells[i]));
+}
+```
+* REASON: The fat arrow function THIS keyword is LEXICALLY BOUND TO THE SCOPE where it was first declared (in this case it is bound to "Window")
+* It is not possible to reassign thisHandler to cells[i] - due to rules setup in ES6
+* [Fat arrow cannot be manually rebound](https://stackoverflow.com/questions/33308121/can-you-bind-arrow-functions)
+### Binding a normal function will work just fine (not even required as binding is automatically setup based on context)
+```
+oldHandler = function() {
+  console.log(this.dataset.index);
+};
+
+/* Attach event handlers */
+for (let i = 0; i < 9; i++) {
+  cells[i].setAttribute("data-index", i);
+  cells[i].addEventListener("click", oldHandler);
+}
+```
