@@ -474,3 +474,20 @@ grid-template-columns: 1fr 1fr 1fr;
   border-radius: 100px;
 }
 ```
+### CSS Background
+*   background-image: url(image1.gif), url(image2.gif);
+```
+image one is placed on top of image2
+```
+* background-size: cover
+```
+To cover the entire scope
+```
+* background-repeat: no-repeat;
+```
+By default the background image will repeat
+```
+* background-origin: content-box;  
+```
+By default the background-image will start from the top left corner of the "BODY"
+```
