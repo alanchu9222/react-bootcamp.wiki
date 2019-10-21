@@ -25,7 +25,7 @@ console.log(state);
 ```
 * Reference: UDEMY Colt Steele Bootcamp #186 - Handling DOM Events
 * Reference: UDEMY Jonas S Javascript #48 - Handling DOM Events
-
+### Very Useful Pattern for Event Handlers - fat arrow not the best way - read below.
 * Using fat arrow function: data can be passed into the event handler via "event" where event.target === this
 * Data is set up using the setAttribute function
 ```
