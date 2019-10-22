@@ -8,7 +8,7 @@ It can be Asynchronous. It can be Functional. It can be Object-oriented. It can 
 ```
 var arrau = new Array(9)(0);
 ```
-* Array functions in general: do not mutate the values
+* Array functions in general: does not mutate the values
 * following does not work
 ```
 arrayTest = new Array(9)(0);
