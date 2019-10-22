@@ -2,7 +2,20 @@
 ## Javascript
 * JavaScript is a bit like The Faceless Men of the programming world.
 It can be Asynchronous. It can be Functional. It can be Object-oriented. It can be Client-side. It can be Server-side. The list goes on.
+## Javascript Arrays
 
+* Create a new one with size nine and initial value = 0
+```
+var arrau = new Array(9)(0);
+```
+* Array functions in general: do not mutate the values
+* following does not work
+```
+arrayTest = new Array(9)(0);
+for (a in arrayTest) {
+  a = 10;
+}
+```
 ## Explanation of the Event Loop
 * Best reference - Jonas 121
 * [Event Loop](https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5)
