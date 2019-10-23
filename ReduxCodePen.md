@@ -102,3 +102,10 @@ console.log(store.getState())
 2. Connect - MapStateToProps and Action Creators - is the angel (messenger of the gods)
 
 ### Complete Explanation in 5 minutes in Grider #142
+* Code structure
+```
+src/components
+src/actions
+src/reducers
+src/index.js
+```
