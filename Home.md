@@ -22,7 +22,8 @@
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
-* [Redux CodePen](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxCodePen)
+* [Redux Quick Refresh](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxCodePen)
+* [Redux Forms](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxForms)
 * [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
 * [Redux Dev Tools](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxDevTools)
 * [Redux Router Dom](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouterDom)
