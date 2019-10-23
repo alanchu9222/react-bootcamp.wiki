@@ -89,3 +89,16 @@ const action = createPolicy('Alex',20)
 store.dispatch(action);
 console.log(store.getState())
 ```
+### DESIGN OF SONGS - Project
+1. React Design: (1) Song List (2) SOng List Component
+2. Redux: (1) combineReducers (2) createStore
+3. Design Requirements 
+* Reducers(what state information do I need???): (1) List of Songs (2) Selected Song
+* Action Creators (what events can result in change of state???): (1) Select a Song
+### For every App
+* The design should have a design for the Redux Store and a design for the component heirarchy
+* ReduxReact components - Wrap around the react APP (1) Provider (2) Connect
+1. Provider - wrap around the react app - is the godfather
+2. Connect - MapStateToProps and Action Creators - is the angel (messenger of the gods)
+
+### Complete Explanation in 5 minutes in Grider #142
