@@ -1,8 +1,28 @@
 **Simple API Server**
-* Reference Grider #230
+* Reference Grider #239
 * Json Server - setup process
-* Json Server - test process
+```
+json-server -p 3001 -w db.json
+```
+* Or define npm start as "node server.js"
+* where server.js is below
+```
+const jsonServer = require("json-server");
+const server = jsonServer.create();
+const router = jsonServer.router("./db.json");
+const middlewares = jsonServer.defaults();
+const port = process.env.PORT || 3001;
 
+server.use(middlewares);
+server.use(router);
+server.listen(port);
+
+```
+* Json Server - test process
+```
+https://localhost:3001/streams
+https://salsa-json-server.herokuapp.com/streams
+```
 **Hello World Projects**
 * [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
 * [MERN Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MERN-Quick-Reference)
