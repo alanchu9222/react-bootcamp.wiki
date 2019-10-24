@@ -1,11 +1,19 @@
 **Node JS Express API Server**
+
 *
+
 *
+
 *
+
 **Mongo Stitch API Server**
+
 *
+
 *
+
 *
+
 **Simple API Server**
 * Reference Grider #239
 * Warning: hosting this on Heroko will not work: The server is switched off when not in use. The jason.db file in the memory will be wiped out when that happens.
