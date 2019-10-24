@@ -1,3 +1,19 @@
+### Lifecycle methods
+* We can trigger componentDidUpdate with a prop by assigning the prop to a Key attribute in a render component
+```
+  render() {
+    /* Only do this when showing the video */
+    if (this.props.isVideoMode) {
+      document.querySelector(".login").setAttribute("class", "hideLogin");
+    } else {
+      document.querySelector(".login").removeAttribute("class", "hideLogin");
+    }
+
+    return <div key={this.props.isVideoMode}>{this.renderAuthButton()}</div>;
+  }
+```
+* Some rules on how React Router affects the lifecycle hooks
+* [React Router - Lifecycle Methods](https://github.com/ReactTraining/react-router/blob/1.0.x/docs/guides/advanced/ComponentLifecycle.md)
 ## What is React
 * It is an open source **library** that is used to create UI components using **declarative code**
 * It is not a framework
