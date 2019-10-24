@@ -1,10 +1,8 @@
 **Node JS Express API Server**
-
-*
-
-*
-
-*
+* [Whitelist IP address for Heroku](https://stackoverflow.com/questions/42229390/connecting-to-mongodb-using-mongoose-and-fixie-heroku-add-on)
+* [REST API with MongoDB](https://www.thepolyglotdeveloper.com/2018/09/developing-restful-api-nodejs-mongodb-atlas/)
+* 
+* 
 
 **Mongo Stitch API Server**
 
