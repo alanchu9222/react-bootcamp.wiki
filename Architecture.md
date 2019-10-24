@@ -1,4 +1,9 @@
 # Trends: JAM Stack, Microservices, High Performance Front End, SSR - for SEO
+### What is Serverless
+* [Serverless Article - Nice diagrams](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9)
+* Serverless applications are event-driven cloud-based systems where application development rely solely on a combination of third-party services, client-side logic and cloud-hosted remote procedure calls (Functions as a Service).
+* Serverless is a cloud computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. A serverless application runs in stateless compute containers that are event-triggered, ephemeral (may last for one invocation), and fully managed by the cloud provider. Pricing is based on the number of executions rather than pre-purchased compute capacity, isn’t it the ideal framework for that project you have been planning since a long time? Well, go ahead do it.
+
 ### Architecture Diagram
 * [Architecture diagram 1:00](https://www.youtube.com/watch?v=aBUfQtuydTM)
 ### Gatsby, GraphQL, Strapi.
