@@ -18,6 +18,13 @@
 
 
 ## Commonly used Patterns
+### Media selector
+```
+@media only screen and (max-width: 700px) {
+
+}
+
+```
 ### Disable select
 ```
 .disable-select {
