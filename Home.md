@@ -25,6 +25,7 @@
 * [Productivity Notes](https://github.com/alanchu9222/react-bootcamp/wiki/ProductivityNotes)
 
 **Additional Reference**
+* [REST API](https://github.com/alanchu9222/react-bootcamp/wiki/RestApi)
 * [Javascript](https://github.com/alanchu9222/react-bootcamp/wiki/Javascript)
 * [JavascriptES6](https://github.com/alanchu9222/react-bootcamp/wiki/JavascriptES6)
 * [JavascriptAsync](https://github.com/alanchu9222/react-bootcamp/wiki/JavascriptAsync)
