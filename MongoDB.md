@@ -1,3 +1,5 @@
+# MongoDB vs SQL
+* [Why use MongoDB instead of SQL](https://www.youtube.com/watch?v=EE8ZTQxa0AM)
 # Changing from localhost Mongo server to cloud Mongo server
 * Note: If you get this error: got to windows task manager. Under Processes: Kill the node task
 ```
