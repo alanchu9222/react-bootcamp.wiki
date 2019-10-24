@@ -1,5 +1,6 @@
 **Simple API Server**
-
+* Json Server - setup process
+* Json Server - test process
 
 **Hello World Projects**
 * [MongoDB Hello World](https://github.com/alanchu9222/react-bootcamp/wiki/MongoDB)
