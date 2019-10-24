@@ -1,5 +1,21 @@
 # MongoDB vs SQL
 * [Why use MongoDB instead of SQL](https://www.youtube.com/watch?v=EE8ZTQxa0AM)
+* The problem with SQL
+1. Complex: hard to design (Database design and management of multiple tables)
+2. Hard to Understand (Relationship between tables)
+3. Not efficient (One record - many tables)
+* The solution: MongoDB
+1. A record is a document
+2. Three architectural features removed from application domain 
+```
+- Fault Tolerance (Distributed multiple servers - redundancy)
+- Scalability (More data - more servers
+- Proximity to user (Data can be served anywhere in the world - close to the user)
+```
+* MongoDB on the cloud
+1. Atlas
+2. Available on AWS, Azure, Google Cloud
+
 # Changing from localhost Mongo server to cloud Mongo server
 * Note: If you get this error: got to windows task manager. Under Processes: Kill the node task
 ```
