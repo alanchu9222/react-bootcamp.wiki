@@ -8,7 +8,7 @@
 
 **Mongo Stitch API Server**
 
-*
+* [Setup for anonymous authentication](https://www.youtube.com/watch?v=aBUfQtuydTM)
 
 *
 
