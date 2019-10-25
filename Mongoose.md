@@ -136,6 +136,7 @@ app.listen(process.env.PORT, process.env.IP, function(){
 
 ## Summary
 ### Object Example
+```
 One Video = {
       "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-01.mp4",
       "title": "Outside Turn Pattern 1",
@@ -152,7 +153,10 @@ One Video = {
       "time3": "15",
       "time4": "21"
     }
+```
 ### Object Schema
+```
+   {
       "url": <string>,
       "title": <string>,
       "description": <string>,
@@ -168,15 +172,68 @@ One Video = {
       "time3": <string>,
       "time4": <string>
     }
-
+```
 ### GET /salsa /salsa/:id
 * mongodb
 1. db.collection(SALSA).find({id=123})
 2. db.collection(SALSA).find({}).toArray()
 
 * mongoose
-* SALSA.find({}
+1. SALSA.find({id:123}, function)
+2. SALSA.find({})
+
+* Mongo DB stitch
+```
+// This function is the webhook's request handler.
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const mycollection = mongodb.db("salsa-studio").collection("videos");
+  return mycollection.find({}).toArray();
+};
+```
 ### POST /salsa
+* Stitch Hook
+```
+exports = function(payload) {
+  var queryArg = payload.query.arg || '';
+  var body = {};
+  if (payload.body) {
+  body = EJSON.parse(payload.body.text());
+  }
+  
+  var video = {
+      url: body.url,
+      title: body.title,
+      description: body.description,
+      category: body.category,
+      userId: body.userId,
+      id: body.id,
+      bookmark1: body.bookmark1,
+      bookmark2: body.bookmark2,
+      bookmark3: body.bookmark3,
+      bookmark4: body.bookmark4,
+      time1: body.time1,
+      time2: body.time2,
+      time3: body.time3,
+      time4: body.time4
+  };
+  
+  return context.functions.execute("create-video", video);
+};
+```
+* Stitch Function: create
+```
+exports = function(video){
+    var atlas = context.services.get("mongodb-atlas");
+    var postVideo= atlas.db("salsa").collection("videos");
+    try {
+      postVideo.insertOne(video);
+    } catch (e) {
+      console.log("Error inserting video doc: " + e);
+      return e.message();
+    }
+};
+```
 ### PUT /salsa/:id
 ### DELETE /salsa/:id
 
