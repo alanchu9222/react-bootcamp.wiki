@@ -1,6 +1,77 @@
 **Node JS Express API Server**
 * [Whitelist IP address for Heroku](https://stackoverflow.com/questions/42229390/connecting-to-mongodb-using-mongoose-and-fixie-heroku-add-on)
 * [REST API with MongoDB](https://www.thepolyglotdeveloper.com/2018/09/developing-restful-api-nodejs-mongodb-atlas/)
+* Setup a node express app (use mongodb without mongoose)
+```
+npm init -y
+npm install express
+npm install body-parser
+npm install mongodb
+```
+* express (framework) body-parser (parse http responses) mongodb (database driver)
+* app.js
+```
+const Express = require("express");
+const BodyParser = require("body-parser");
+const MongoClient = require("mongodb").MongoClient;
+const ObjectId = require("mongodb").ObjectID;
+
+var app = Express();
+
+app.use(BodyParser.json());
+app.use(BodyParser.urlencoded({ extended: true }));
+
+app.listen(3000, () => {});
+```
+* MongoClient (to establish connection) ObjectId (to access document Ids) BodyParser (configure to parse url-json)
+* Run the program
+```
+node app.js
+```
+* What is the Connection String?
+* ALWAYS REMEMBER: The Name of the Database must be specified in the connection string
+* Login - Cluster (left panel) - Cluster0 (right panel) - Connect - Connect your application (Popup)
+```
+mongodb+srv://alanchu:<password>@cluster0-vgrym.mongodb.net/salsa-studio?retryWrites=true&w=majority
+``` 
+* Add code to establish connection
+```
+const Express = require("express");
+const BodyParser = require("body-parser");
+const MongoClient = require("mongodb").MongoClient;
+const ObjectId = require("mongodb").ObjectID;
+
+const CONNECTION_URL = "mongodb+srv://<USERNAME>:<PASSWORD>@nraboy-sample-a22jr.mongodb.net/test?retryWrites=true";
+const DATABASE_NAME = "example";
+
+var app = Express();
+
+app.use(BodyParser.json());
+app.use(BodyParser.urlencoded({ extended: true }));
+
+var database, collection;
+
+app.listen(3000, () => {
+    MongoClient.connect(CONNECTION_URL, { useNewUrlParser: true }, (error, client) => {
+        if(error) {
+            throw error;
+        }
+        database = client.db(DATABASE_NAME);
+        collection = database.collection("people");
+        console.log("Connected to `" + DATABASE_NAME + "`!");
+    });
+});
+```
+* Test with curl
+```
+curl -X POST -H 'content-type:application/json' -d '{ "video":"100" }' http://localhost:3000/streams/new
+curl -d '{"key1":"value1", "key2":"value2"}' -H "Content-Type: application/json" -X POST http://localhost:3001/streams/new
+curl -H 'content-type:application/json' -d '{ "video":"100" }' -X POST http://localhost:3000/streams/new
+
+``` 
+
+* [Whitelist IP address for Heroku](https://stackoverflow.com/questions/42229390/connecting-to-mongodb-using-mongoose-and-fixie-heroku-add-on)
+* [REST API with MongoDB](https://www.thepolyglotdeveloper.com/2018/09/developing-restful-api-nodejs-mongodb-atlas/)
 * 
 * 
 
@@ -63,3 +134,4 @@ https://salsa-json-server.herokuapp.com/streams
 * Database tester - MongoDB
 * Database tester - Firebase
 * GraphQL
+
