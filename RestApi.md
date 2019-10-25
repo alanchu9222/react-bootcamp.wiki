@@ -8,3 +8,5 @@
 | Update record    | PUT    | /streams/:id |
 | Delete record    | DELETE | /streams/:id |
 
+* [Testing with PostMan](https://www.c-sharpcorner.com/article/getting-started-with-api-testing-utilities-json-server-and-postman/)
+* 
