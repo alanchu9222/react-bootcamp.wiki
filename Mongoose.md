@@ -233,10 +233,10 @@ exports = function(payload) {
       time4: body.time4
   };
   
-  return context.functions.execute("create-video", video);
+  return context.functions.execute("add-video", video);
 };
 ```
-* Stitch Function: create
+* Stitch Function: add-video
 ```
 exports = function(video){
     var atlas = context.services.get("mongodb-atlas");
