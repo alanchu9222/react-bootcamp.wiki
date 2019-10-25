@@ -48,7 +48,8 @@ https://salsa-json-server.herokuapp.com/streams
 * [To do list Basic](https://github.com/alanchu9222/react-bootcamp/wiki/TodoListBasic)
 * [To do list React](https://github.com/alanchu9222/react-bootcamp/wiki/TodoListReact)
 * [To do list Mongo](https://github.com/alanchu9222/react-bootcamp/wiki/TodoListMongo)
-* [31 Restful Routing Colt Steele](https://github.com/alanchu9222/react-bootcamp/wiki/RestfulRouting)
+* [Rest Server - Colt Steele - 31](https://github.com/alanchu9222/react-bootcamp/wiki/RestfulRouting)
+* [Rest Client - Steven Grider - 14](https://github.com/alanchu9222/react-bootcamp/wiki/RestClient)
 
 # UI - zero to 100 in 4hrs
 * Tic Tac Toe
