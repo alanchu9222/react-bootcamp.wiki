@@ -5,6 +5,7 @@
 * Serverless is a cloud computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. A serverless application runs in stateless compute containers that are event-triggered, ephemeral (may last for one invocation), and fully managed by the cloud provider. Pricing is based on the number of executions rather than pre-purchased compute capacity, isn’t it the ideal framework for that project you have been planning since a long time? Well, go ahead do it.
 
 ### Architecture Diagram
+![](https://docs.mongodb.com/stitch/_images/todo_overview.png)
 * [Architecture diagram 1:00](https://www.youtube.com/watch?v=aBUfQtuydTM)
 ### Gatsby, GraphQL, Strapi.
 * [Headless CMS](https://www.youtube.com/watch?v=NviW5Dr7EaY)
