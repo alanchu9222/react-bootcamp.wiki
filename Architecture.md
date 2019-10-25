@@ -7,6 +7,7 @@
 
 ### Architecture Diagram
 ![](https://docs.mongodb.com/stitch/_images/todo_overview.png)
+![](https://docs.mongodb.com/stitch/_images/blog-overview.png)
 * [Architecture diagram 1:00](https://www.youtube.com/watch?v=aBUfQtuydTM)
 ### Gatsby, GraphQL, Strapi.
 * [Headless CMS](https://www.youtube.com/watch?v=NviW5Dr7EaY)
