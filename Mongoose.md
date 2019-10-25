@@ -187,16 +187,15 @@ var SALSA = mongoose.model("videos", videoSchema);
 ```
 ### GET /salsa /salsa/:id
 * mongodb
-1. db.collection(SALSA).find({id=123})
-2. db.collection(SALSA).find({}).toArray()
-
+```
+db.collection(videos).findOne({ _id: new ObjectID(req.params.id) }, function(err, doc) {})
+db.collection(videos).find({}).toArray(function(err, doc) {})
+```
 * mongoose
 1. SALSA.find({id:123}, function(err, result) {})
 2. SALSA.find({})
-
 * Mongo DB stitch
 ```
-// This function is the webhook's request handler.
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const mycollection = mongodb.db("salsa-studio").collection("videos");
@@ -205,7 +204,7 @@ exports = function(payload, response) {
 ```
 ### POST /salsa
 * Mongoose
-* SALSA.create(req.body, function(err, result) {})
+* SALSA.create(req.body.video, function(err, result) {})
 
 * Stitch Hook
 ```
@@ -240,11 +239,11 @@ exports = function(payload) {
 ```
 exports = function(video){
     var atlas = context.services.get("mongodb-atlas");
-    var addVideo= atlas.db("salsa").collection("videos");
+    var videos= atlas.db("salsa").collection("videos");
     try {
-      addVideo.insertOne(video);
+      videos.insertOne(video);
     } catch (e) {
-      console.log("Error inserting video doc: " + e);
+      console.log("Error adding video doc: " + e);
       return e.message();
     }
 };
@@ -252,13 +251,47 @@ exports = function(video){
 ### PUT /salsa/:id
 
 * Mongoose
+```
+SALSA.findByIdAndUpdate(req.params.id, req.body.video, function(err, result){})
+```
 * MongoDB
-* Stitch
+```
+ db.collection(videos).updateOne({_id: new ObjectID(req.params.id)}, req.body, function(err, doc) {});
+```
+* Stitch - Update
+```
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const videos= mongodb.db("salsa-studio").collection("videos");
+    try {
+      videos.videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
+    } catch (e) {
+      console.log("Error updating video doc: " + e);
+      return e.message();
+    }
+};
 
+```
 ### DELETE /salsa/:id
 * Mongoose
+```
+SALSA.findByIdAndRemove(req.params.id, function(err){});
+```
 * MongoDB
+```
+db.collection(videos).deleteOne({_id: new ObjectID(req.params.id)}, function(err, result) {});
+```
 * Stitch
+```
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const videos= mongodb.db("salsa-studio").collection("videos");
+    try {
+      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
+    } catch (e) {
+      console.log("Error deleting video doc: " + e);
+      return e.message();
+    }
+};
 
-
- 
+```
