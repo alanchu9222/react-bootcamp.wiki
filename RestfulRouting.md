@@ -5,6 +5,10 @@
 * Implement a BLOG 
 1. Its convention: everybody uses the same standard
 ![7 restful routes](https://miro.medium.com/max/3455/1*slrwqTXKO6evtPn5YVWR2Q.png)
+###[new][create]
+[index][show]
+[edit][update]
+[destroy]###
 ### Initial Setup - set up the structure of the application and key components
 ```
 var bodyParser = require("body-parser");
@@ -73,7 +77,7 @@ app.get("/blogs", function(req, res) {
 });
 
 ```
-3. Update the code for [INDEX] Notice that the callback function has error as first argument, second argument contains the return information form database query
+3. Update the code for [**INDEX**] Notice that the callback function has error as first argument, second argument contains the return information form database query
 ```
 app.get("/blogs", function(req, res) {
   Blog.find({}, function(err, blogs) {
