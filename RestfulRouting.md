@@ -101,13 +101,9 @@ app.get("/blogs", function(req, res) {
                          <div class="meta">
                              <span><%= blog.created.toDateString() %></span>
                          </div>
-                         <div class="description">
-                             <p><%- blog.body.substring(0, 100) %>...</p>
-                         </div>
                          <div class="extra">
                              <a class="ui floated basic violet button" href="/blogs/<%= blog._id %>">
                                  Read More
-                                 <i class="right chevron icon"></i>
                              </a>
                          </div>
                     </div>
