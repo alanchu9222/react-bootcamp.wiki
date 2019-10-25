@@ -5,7 +5,7 @@
 * Implement a BLOG 
 1. Its convention: everybody uses the same standard
 ![7 restful routes](https://miro.medium.com/max/3455/1*slrwqTXKO6evtPn5YVWR2Q.png)
-### Initial Setup 
+### Initial Setup - set up the structure of the application and key components
 ```
 var bodyParser = require("body-parser");
 var mongoose = require("mongoose");
