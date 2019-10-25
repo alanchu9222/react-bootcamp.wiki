@@ -250,7 +250,15 @@ exports = function(video){
 };
 ```
 ### PUT /salsa/:id
+
+* Mongoose
+* MongoDB
+* Stitch
+
 ### DELETE /salsa/:id
+* Mongoose
+* MongoDB
+* Stitch
 
 
  
