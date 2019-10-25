@@ -191,7 +191,7 @@ var SALSA = mongoose.model("videos", videoSchema);
 2. db.collection(SALSA).find({}).toArray()
 
 * mongoose
-1. SALSA.find({id:123}, function)
+1. SALSA.find({id:123}, function(err, result) {})
 2. SALSA.find({})
 
 * Mongo DB stitch
