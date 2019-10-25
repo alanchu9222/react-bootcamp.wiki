@@ -73,4 +73,15 @@ app.get("/blogs", function(req, res) {
 });
 
 ```
-3.
+3. Update the code for [INDEX] Notice that the callback function has error as first argument, second argument contains the return information form database query
+```
+app.get("/blogs", function(req, res) {
+  Blog.find({}, function(err, blogs) {
+    if (err) {
+      console.log("ERROR!");
+    } else {
+      res.render("index", { blogs: blogs });
+    }
+  });
+});
+```
