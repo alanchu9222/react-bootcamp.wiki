@@ -128,3 +128,57 @@ app.listen(process.env.PORT, process.env.IP, function(){
     console.log("SERVER IS RUNNING!");
 })
 ```
+## API Endppoints
+* GET /salsa /salsa/:id
+* POST /salsa
+* PUT /salsa/:id
+* DELETE /salsa/:id
+
+## Summary
+### Object Example
+One Video = {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-01.mp4",
+      "title": "Outside Turn Pattern 1",
+      "description": "Outside Turns, Body Roll, Cross Body Lead",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 28,
+      "bookmark1": "Outside Turn",
+      "bookmark2": "Cross Body Lead",
+      "bookmark3": "Outside Turn, Haircomb",
+      "bookmark4": "Haircomb, Cross Body,  Block Clock",
+      "time1": "4",
+      "time2": "10",
+      "time3": "15",
+      "time4": "21"
+    }
+### Object Schema
+      "url": <string>,
+      "title": <string>,
+      "description": <string>,
+      "category": <string>,
+      "userId": <string>,
+      "id": <ObjectId>,
+      "bookmark1": <string>,
+      "bookmark2": <string>,
+      "bookmark3": <string>,
+      "bookmark4": <string>,
+      "time1": <string>,
+      "time2": <string>,
+      "time3": <string>,
+      "time4": <string>
+    }
+
+### GET /salsa /salsa/:id
+* mongodb
+1. db.collection(SALSA).find({id=123})
+2. db.collection(SALSA).find({}).toArray()
+
+* mongoose
+* SALSA.find({}
+### POST /salsa
+### PUT /salsa/:id
+### DELETE /salsa/:id
+
+
+ 
