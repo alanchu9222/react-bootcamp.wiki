@@ -64,6 +64,10 @@ db.blogs.find()
 2. Add to app.js
 ```
 //RESTFUL routes
+app.get("/", function(req, res) {
+  res.redirect("/blogs");
+});
+
 app.get("/blogs", function(req, res) {
   res.render("index");
 });
