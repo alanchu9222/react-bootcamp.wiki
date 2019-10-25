@@ -5,7 +5,7 @@
 * Implement a BLOG 
 1. Its convention: everybody uses the same standard
 ![7 restful routes](https://miro.medium.com/max/3455/1*slrwqTXKO6evtPn5YVWR2Q.png)
-2. Initial Setup 
+### Initial Setup 
 ```
 var bodyParser = require("body-parser");
 var mongoose = require("mongoose");
@@ -52,5 +52,21 @@ mongo
 use restful-blog-app
 show collections
 db.blogs.find()
+```
+* Note: npm install ejs (else get error, cannot find ejs module)
+* Note: set port number to 3000 on local machine
+
+### Render responses with Express - Fully test all the moving parts
+1. Create folder "views" to contain EJS files: add file index.ejs
+```
+<h1>Hello blog!</h1>
+```
+2. Add to app.js
+```
+//RESTFUL routes
+app.get("/blogs", function(req, res) {
+  res.render("index");
+});
 
 ```
+3.
