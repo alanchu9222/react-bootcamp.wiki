@@ -173,6 +173,18 @@ One Video = {
       "time4": <string>
     }
 ```
+
+* Setup for mongoose
+```
+// MONGOOSE/MODEL CONFIG
+var videoSchema = new mongoose.Schema({
+    title: String,
+    image: String,
+    body: String,
+    created: {type: Date, default: Date.now}
+});
+var SALSA = mongoose.model("videos", videoSchema);
+```
 ### GET /salsa /salsa/:id
 * mongodb
 1. db.collection(SALSA).find({id=123})
@@ -192,6 +204,9 @@ exports = function(payload, response) {
 };
 ```
 ### POST /salsa
+* Mongoose
+* SALSA.create(req.body, function(err, result) {})
+
 * Stitch Hook
 ```
 exports = function(payload) {
@@ -225,9 +240,9 @@ exports = function(payload) {
 ```
 exports = function(video){
     var atlas = context.services.get("mongodb-atlas");
-    var postVideo= atlas.db("salsa").collection("videos");
+    var addVideo= atlas.db("salsa").collection("videos");
     try {
-      postVideo.insertOne(video);
+      addVideo.insertOne(video);
     } catch (e) {
       console.log("Error inserting video doc: " + e);
       return e.message();
