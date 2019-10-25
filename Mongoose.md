@@ -12,7 +12,7 @@ those objects in MongoDB
 
 ### REST API - mongoose vs mongodb
 * [MongoDB Example](https://www.sitepoint.com/deploy-rest-api-in-30-mins-mlab-heroku/)
-* Mongoose Example
+* Mongoose Example: Colt - Blog-Restful-Routing - #310
 ```
 var bodyParser = require("body-parser"),
 methodOverride = require("method-override"),
