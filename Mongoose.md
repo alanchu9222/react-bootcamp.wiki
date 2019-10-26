@@ -264,7 +264,7 @@ exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
     try {
-      videos.videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
+      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
     } catch (e) {
       console.log("Error updating video doc: " + e);
       return e.message();
