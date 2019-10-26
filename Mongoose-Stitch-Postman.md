@@ -199,7 +199,8 @@ db.collection(videos).find({}).toArray(function(err, doc) {})
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const mycollection = mongodb.db("salsa-studio").collection("videos");
-  return mycollection.findOne({ _id: new ObjectID(req.params.id) });
+  const id = parseInt(payload.query.id,10);
+  return mycollection.findOne({id:id});
 };
 ```
 * Mongo DB stitch - get All
@@ -272,8 +273,10 @@ SALSA.findByIdAndUpdate(req.params.id, req.body.video, function(err, result){})
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
+  const id = parseInt(payload.query.id,10);
+
     try {
-      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body);
+      videos.updateOne({id:id}, payload.body);
     } catch (e) {
       console.log("Error updating video doc: " + e);
       return e.message();
@@ -295,8 +298,10 @@ db.collection(videos).deleteOne({_id: new ObjectID(req.params.id)}, function(err
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
+  const id = parseInt(payload.query.id,10);
+
     try {
-      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body);
+      videos.updateOne({id: id}, payload.body);
     } catch (e) {
       console.log("Error deleting video doc: " + e);
       return e.message();
