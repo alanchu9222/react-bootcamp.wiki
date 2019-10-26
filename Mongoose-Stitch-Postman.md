@@ -273,16 +273,19 @@ SALSA.findByIdAndUpdate(req.params.id, req.body.video, function(err, result){})
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
-  const id = parseInt(payload.query.id,10);
-
+    const id = parseInt(payload.query.id,10);
+  var body = {};
+  if (payload.body) {
+  body = EJSON.parse(payload.body.text());
+  }    
+    
     try {
-      videos.updateOne({id:id}, payload.body);
+      videos.updateOne({id:id}, body);
     } catch (e) {
       console.log("Error updating video doc: " + e);
       return e.message();
     }
 };
-
 ```
 ### DELETE /salsa/:id
 * Mongoose
