@@ -49,3 +49,7 @@
 1. Check that the API server/router is working: GET: http://localhost:5000/api/items - Expect: Status: 200 OK
 2. Check that mongoose is connected: mongodb connected on the terminal
 3. Using chrome browser: GET: http://localhost:5000/api/items gets Empty Array (or a JSON if the API is serving up data) 
+
+## Testing - PUT Request
+* User is s[Refer Postman Tutorial](http://makeseleniumeasy.com/2019/01/20/api-testing-tutorial-part-20-sending-put-request-in-postman/)upposed to pass a full payload to a PUT request irrespective of how many data your are updating. But it is not hardcore rule as it all depends upon implementation of API. 
+* 
