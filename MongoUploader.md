@@ -1,3 +1,11 @@
+# Mongo DB - how to upload a JSON file to seed a database
+* Get connection string 
+* Install mongo db on local system
+* Use following template from command line: database=salsa, collection:videos, Enter the correct password
+```
+mongoimport --uri "mongodb+srv://alanchu:<password>@cluster0-vgrym.mongodb.net/salsa?retryWrites=true&w=majority" --collection videos --drop --file C:\work\deployment\salsa_heroku\api\db.json
+```
+
 # Uploading a file to Mongo with Multer
 [Uploading with Multer](https://code.tutsplus.com/tutorials/file-upload-with-multer-in-node--cms-32088)
 
