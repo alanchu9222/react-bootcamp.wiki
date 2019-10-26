@@ -264,7 +264,7 @@ exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
     try {
-      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
+      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body);
     } catch (e) {
       console.log("Error updating video doc: " + e);
       return e.message();
@@ -287,7 +287,7 @@ exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const videos= mongodb.db("salsa-studio").collection("videos");
     try {
-      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body, function(err, doc) {});
+      videos.updateOne({_id: new ObjectID(payload.params.id)}, payload.body);
     } catch (e) {
       console.log("Error deleting video doc: " + e);
       return e.message();
