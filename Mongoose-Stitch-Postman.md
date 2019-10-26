@@ -304,3 +304,6 @@ exports = function(payload, response) {
 };
 
 ```
+
+# Testing with Post Man
+* [Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
