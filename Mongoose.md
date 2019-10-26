@@ -194,13 +194,22 @@ db.collection(videos).find({}).toArray(function(err, doc) {})
 * mongoose
 1. SALSA.find({id:123}, function(err, result) {})
 2. SALSA.find({})
-* Mongo DB stitch
+* Mongo DB stitch - get One
+```
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const mycollection = mongodb.db("salsa-studio").collection("videos");
+  return mycollection.findOne({ _id: new ObjectID(req.params.id) });
+};
+```
+* Mongo DB stitch - get All
 ```
 exports = function(payload, response) {
   const mongodb = context.services.get("mongodb-atlas");
   const mycollection = mongodb.db("salsa-studio").collection("videos");
   return mycollection.find({}).toArray();
 };
+
 ```
 ### POST /salsa
 * Mongoose
