@@ -396,6 +396,19 @@ exports = function(payload,response) {
   }
 };
 ```
-
+### Detecting HTTP method on incoming requests - Stitch
+```
+exports = function(payload, response) {
+  switch(context.request.httpMethod) {
+    case "GET": { /* Handle GET requests */ }
+    case "POST": { /* Handle POST requests */ }
+    case "PUT": { /* Handle PUT requests */ }
+    case "DELETE": { /* Handle DELETE requests */ }
+    case "PATCH": { /* Handle PATCH requests */ }
+    default: {}
+  }
+}
+```
+* [Http Methods - Webhook](https://docs.mongodb.com/stitch/services/create-a-service-webhook/)
 # Testing with Post Man
 * [Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
