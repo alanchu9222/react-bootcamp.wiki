@@ -219,44 +219,45 @@ exports = function(payload, response) {
 
 * Stitch Hook
 ```
-exports = function(payload) {
+// This function is the webhook's request handler.
+exports = function(payload, response) {
   var queryArg = payload.query.arg || '';
   var body = {};
+  
   if (payload.body) {
   body = EJSON.parse(payload.body.text());
+    console.log(payload.body.text());
+  
+    const getNextValue = context.functions.execute("getNextSequenceValue");
+    getNextValue
+    .then(id => {
+      body.id = id.value;
+      var atlas = context.services.get("mongodb-atlas");
+      var videos= atlas.db("salsa-studio").collection("videos");
+      videos.insertOne(body)
+      .then(result=>{response.setStatusCode(201);})
+      .then(result=>{console.log("SUCCESS!!!");})
+      .catch(e=>{
+        console.log("Error adding video doc: " + e);
+        response.setStatusCode(500);
+      });
+    });
   }
-  
-  var video = {
-      url: body.url,
-      title: body.title,
-      description: body.description,
-      category: body.category,
-      userId: body.userId,
-      id: body.id,
-      bookmark1: body.bookmark1,
-      bookmark2: body.bookmark2,
-      bookmark3: body.bookmark3,
-      bookmark4: body.bookmark4,
-      time1: body.time1,
-      time2: body.time2,
-      time3: body.time3,
-      time4: body.time4
-  };
-  
-  return context.functions.execute("add-video", video);
 };
 ```
-* Stitch Function: add-video
+* Stitch Function: getNextVideoId
 ```
-exports = function(video){
-    var atlas = context.services.get("mongodb-atlas");
-    var videos= atlas.db("salsa").collection("videos");
-    try {
-      videos.insertOne(video);
-    } catch (e) {
-      console.log("Error adding video doc: " + e);
-      return e.message();
-    }
+exports = function getNextVideoId(){
+   const mongodb = context.services.get("mongodb-atlas");
+   const mycollection = mongodb.db("salsa-studio").collection("counters");
+   return mycollection.findOneAndUpdate({"name":"video-counter"}, {'$inc' : { 'value' : 1 } })
+   .then( console.log("Successfully updated counter"))
+   .then( mycollection.findOne({"name":"video-counter"})
+   .then( result=>{console.log("New id = "+result.value);
+        return result.value;  
+    })) .catch(err => console.error(`Failed to find counter`)
+    );
+
 };
 ```
 * Proper handling of the Promise: wait for the result, and send back the response
