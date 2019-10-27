@@ -1,3 +1,7 @@
+* Lodash Mapkeys : Grider 248 - Merging lists of records
+
+
+
 * Lodash Pick
 ```
 var object = { 'a': 1, 'b': '2', 'c': 3 };
