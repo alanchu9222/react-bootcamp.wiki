@@ -244,6 +244,17 @@ exports = function(payload, response) {
   }
 };
 ```
+* Test Pattern for POSTMAN
+```
+{
+    "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-03.mp4",
+    "title": "Outside Turn Pattern 3",
+    "description": "Outside Turn Pattern 3",
+    "category": "ELPASO TURNS",
+    "userId": "108679154753113632797",
+    "id":"77"
+}
+```
 * Stitch Function: getNextVideoId
 ```
 exports = function getNextVideoId(){
