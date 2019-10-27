@@ -1,3 +1,4 @@
+### Setup Info
 * Install Mongo on Windows Box
 * Set environment path to the binary folder of Mongo DB
 * The connection string is found at : Mongo Atlas
@@ -8,8 +9,8 @@
 5. Copy connection string
 6. Paste and run from windows box
 7. Enter password: "short and spicy one"
-* Frequently used commands:
-[Top 10 mongodb commands](https://dzone.com/articles/top-10-most-common-commands-for-beginners)
+### Frequently used commands:
+* [Top 10 mongodb commands](https://dzone.com/articles/top-10-most-common-commands-for-beginners)
 1. Login string: mongo "mongodb+srv://cluster0-vgrym.mongodb.net/test"  --username alanchu
 2. show dbs
 3. use databaseName
