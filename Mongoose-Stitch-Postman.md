@@ -251,8 +251,7 @@ exports = function(payload, response) {
     "title": "Outside Turn Pattern 3",
     "description": "Outside Turn Pattern 3",
     "category": "ELPASO TURNS",
-    "userId": "108679154753113632797",
-    "id":"77"
+    "userId": "108679154753113632797"
 }
 ```
 * Stitch Function: getNextVideoId
