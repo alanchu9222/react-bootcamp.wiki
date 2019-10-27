@@ -236,7 +236,6 @@ exports = function(payload, response) {
       var videos= atlas.db("salsa-studio").collection("videos");
       videos.insertOne(body)
       .then(result=>{response.setStatusCode(201);})
-      .then(result=>{console.log("SUCCESS!!!");})
       .catch(e=>{
         console.log("Error adding video doc: " + e);
         response.setStatusCode(500);
