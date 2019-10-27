@@ -3,7 +3,71 @@
 * Install mongo db on local system
 * Use following template from command line: database=salsa, collection:videos, Enter the correct password
 ```
-mongoimport --uri "mongodb+srv://alanchu:<password>@cluster0-vgrym.mongodb.net/salsa?retryWrites=true&w=majority" --collection videos --drop --file C:\work\deployment\salsa_heroku\api\db.json
+mongoimport --uri "mongodb+srv://alanchu:<password>@cluster0-vgrym.mongodb.net/salsa-studio?retryWrites=true&w=majority" --collection videos --drop --file C:\work\deployment\salsa_heroku\api\db.json
+```
+
+* Sample file
+```
+
+  
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-01.mp4",
+      "title": "Outside Turn Pattern 1",
+      "description": "Outside Turns, Body Roll, Cross Body Lead",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 28,
+      "bookmark1": "Outside Turn",
+      "bookmark2": "Cross Body Lead",
+      "bookmark3": "Outside Turn, Haircomb",
+      "bookmark4": "Haircomb, Cross Body,  Block Clock",
+      "time1": "4",
+      "time2": "10",
+      "time3": "15",
+      "time4": "21"
+    }
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-02.mp4",
+      "title": "Outside Turns Pattern 2",
+      "description": "Outside Turns Pattern 2",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 29
+    }
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-03.mp4",
+      "title": "Outside Turn Pattern 3",
+      "description": "Outside Turn Pattern 3",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 30
+    }
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-04.mp4",
+      "title": "Outside Turn Pattern 4",
+      "description": "Outside Turn Pattern 4",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 31
+    }
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-04.mp4",
+      "title": "Outside Turn Pattern 4",
+      "description": "Outside Turn Pattern 4",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 32
+    }
+    {
+      "url": "https://github.com/alanchu9222/salsa_collection/raw/master/outside-turn/2019-09-05.mp4",
+      "title": "Outside Turn Pattern 5",
+      "description": "Outside Turn Pattern 5",
+      "category": "OUTSIDE TURNS",
+      "userId": "108679154753113632797",
+      "id": 33
+    }
+  
+
 ```
 
 # Uploading a file to Mongo with Multer
