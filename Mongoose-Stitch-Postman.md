@@ -132,6 +132,7 @@ app.listen(process.env.PORT, process.env.IP, function(){
 * GET /salsa /salsa/:id
 * POST /salsa
 * PUT /salsa/:id
+* PATCH /salsa/:id
 * DELETE /salsa/:id
 
 ## Summary
@@ -336,6 +337,27 @@ exports = function(payload, response) {
     }
 };
 
+```
+* PATCH instead of PUT 
+```
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const videos= mongodb.db("salsa-studio").collection("videos");
+    const id = parseInt(payload.query.id,10);
+  var body = {};
+  if (payload.body) {
+  body = EJSON.parse(payload.body.text());
+  }    
+  body.id = id;
+  console.log("this is the body "+body.category);
+  videos.updateOne({id:id}, {$set:body})
+      .then(result=>{response.setStatusCode(204);})
+      .catch(e=>{
+        console.log("Error patching video doc: " + e);
+        response.setStatusCode(500);
+      });
+
+};
 ```
 ## Setting response codes for stitch
 * [Response codes with mongodb stitch](https://gist.github.com/RWaltersMA/163d90adc84419c4bf7b72bd058bece5)
