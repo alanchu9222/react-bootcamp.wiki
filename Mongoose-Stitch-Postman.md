@@ -303,15 +303,15 @@ exports = function(payload, response) {
   if (payload.body) {
   body = EJSON.parse(payload.body.text());
   }    
-    
-    try {
-      videos.updateOne({id:id}, body);
-    } catch (e) {
+  body.id = id;
+  videos.updateOne({id:id}, body)
+    .then(result=>{response.setStatusCode(204);})
+    .catch(e=>{
       console.log("Error updating video doc: " + e);
-      return e.message();
+      response.setStatusCode(500);
     }
-};
-```
+  );
+};```
 ### DELETE /salsa/:id
 * Mongoose
 ```
