@@ -312,7 +312,9 @@ exports = function(payload, response) {
       response.setStatusCode(500);
     }
   );
-};```
+};
+
+```
 ### DELETE /salsa/:id
 * Mongoose
 ```
@@ -410,6 +412,88 @@ exports = function(payload, response) {
 }
 ```
 * [Http Methods - Webhook](https://docs.mongodb.com/stitch/services/create-a-service-webhook/)
+```
+// This function is the webhook's request handler.
+exports = function(payload, response) {
+  const mongodb = context.services.get("mongodb-atlas");
+  const videos = mongodb.db("salsa-studio").collection("videos");  
+  var body = {};
+  if (payload.body) {
+    body = EJSON.parse(payload.body.text());
+  }  
+  switch(context.request.httpMethod) {
+    case "GET": { /* Handle GET requests */ }
+      {  
+        const id = parseInt(payload.query.id,10);
+        return videos.findOne({id:id});
+      }
+      break;
+    case "POST": { /* Handle POST requests */ }
+      {
+        if (body) {
+          console.log(payload.body.text());
+          const getNextValue = context.functions.execute("getNextSequenceValue");
+          getNextValue
+          .then(id => {
+            body.id = id.value;
+            videos.insertOne(body)
+            .then(result=>{response.setStatusCode(201);})
+            .catch(e=>{
+              console.log("Error adding video doc: " + e);
+              response.setStatusCode(500);
+            });
+          });
+        }
+      }
+      break;
+    case "PUT": { /* Handle PUT requests */ }
+      {
+        const id = parseInt(payload.query.id,10);
+        if (body) {
+          body.id = id;
+          videos.updateOne({id:id}, body)
+          .then(result=>{response.setStatusCode(204);})
+          .catch(e=>{
+            console.log("Error updating video doc: " + e);
+            response.setStatusCode(500);
+          });
+        }    
+      } 
+      break;
+    case "DELETE": { /* Handle DELETE requests */ }
+      {
+        const id = parseInt(payload.query.id,10);
+        try {
+          videos.deleteOne({id:id});
+        } catch (e) {
+          console.log("Error deleting video doc: " + e);
+          return e.message();
+        }
+      } 
+      break;
+    
+    case "PATCH": { /* Handle PATCH requests */ }
+      {
+          const id = parseInt(payload.query.id,10);
+          if (body) {
+              body = EJSON.parse(payload.body.text());
+              body.id = id;
+              console.log("this is the body "+body.category);
+              videos.updateOne({id:id}, {$set:body})
+              .then(result=>{response.setStatusCode(204);
+                
+              })
+              .catch(e=>{
+                  console.log("Error patching video doc: " + e);
+                  response.setStatusCode(500);
+              });        
+          }  
+      } 
+      break;
+    default: {}
+  }
+} ; 
+```
 
 # Testing with Post Man
 * [Post Man](https://github.com/alanchu9222/react-bootcamp/wiki/Testing-with-POST-Man)
