@@ -1,6 +1,6 @@
 # GENERIC DIAGRAM
 ![](https://webassets.mongodb.com/_com_assets/cms/MEAN_stack-0pdlo3qwbn.png)
-
+* [Generic](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack)
 # Trends: JAM Stack, Microservices, High Performance Front End, SSR - for SEO
 ### What is Serverless
 * [Serverless Article - Nice diagrams](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9)
