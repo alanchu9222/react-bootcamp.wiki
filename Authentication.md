@@ -91,23 +91,23 @@ bcrypt.compareSync(req.body.password, user.password)
 * Note: passport-local => username and password (strategy selected)
 * Note: passport-local-mongoose (interface with mongoose)
 * Express-session: package used to manage the session
-1. Setup express app
+
+1. The user data is serialized/deserialized from mongodb in order to embed in the session cookie 
+2. node packages used:
+* express-session to manage the cookies/session
+* passport-local-mongoose to manage the connection between passport and mongo database
+* passport-local is to manage authentication using the username and password stored in the mongo database (local strategy)
 ```
-npm install passport passport-loacl passport-local-mongoose
+    "body-parser": "^1.19.0",
+    "ejs": "^2.7.1",
+    "express": "^4.17.1",
+    "express-session": "^1.17.0",
+    "passport": "^0.4.0",
+    "passport-local": "^1.0.0",
+    "passport-local-mongoose": "^5.0.1"
 ```
 
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-
-## GoogleAuth2 Authentication - Grider #???
+## GoogleAuth2 Authentication - Grider #207
 
 
 ## Setting Up GoogleAuth for Heroku
