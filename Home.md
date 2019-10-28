@@ -6,6 +6,7 @@
 **Projects**
 * [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
+* [Salsa Studio](https://github.com/alanchu9222/react-bootcamp/wiki/Salsa-Studio)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
 * [MiniProjects](https://github.com/alanchu9222/react-bootcamp/wiki/MiniProjects)
 
