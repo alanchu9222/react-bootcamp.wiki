@@ -1,3 +1,25 @@
+## Firebase Authentication (Ref: Net Ninja #2)
+1. FrontEnd connects to back via Firebase SDK
+2. User sign-up or login form captures user credentials
+3. Form submit -> Login/Signup Method of the Firebase SDK
+4. Firebase returns an authentication token
+5. The front end uses token to access further information
+6. Firebase maintains the session until a logout is performed.
+7. Refreshing the page does not lose the session.
+8. Options available
+```
+Email/password
+Google
+Facebook
+Giyhub
+Etc
+```
+## Passport Authentication with Express JS (Ref: Net Ninja Oauth Authentication)
+* What is OAuth: Using third party sources
+
+## GoogleAuth2 Authentication
+
+
 ## Setting Up GoogleAuth for Heroku
 * [Setting up Google Auth for Heroku](https://medium.com/@naz_islam/how-to-authenticate-google-cloud-services-on-heroku-for-node-js-app-dda9f4eda798)
 * Note: Common error
