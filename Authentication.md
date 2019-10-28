@@ -86,8 +86,28 @@ bcrypt.compareSync(req.body.password, user.password)
 1. Passport local - requires a lot of work - risky
 2.
 3.
+## Passport/passport-local Authentication - Colt #336
+* Note: 300 strategies to authenticate
+* Note: passport-local => username and password (strategy selected)
+* Note: passport-local-mongoose (interface with mongoose)
+* Express-session: package used to manage the session
+1. Setup express app
+```
+npm install passport passport-loacl passport-local-mongoose
+```
 
-## GoogleAuth2 Authentication
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+
+## GoogleAuth2 Authentication - Grider #???
 
 
 ## Setting Up GoogleAuth for Heroku
