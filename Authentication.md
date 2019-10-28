@@ -70,6 +70,18 @@ let hash = bcrypt.hashSync(req.body.password, 14)
 ```
 bcrypt.compareSync(req.body.password, user.password)
 ```
+### Using Middleware
+* Refer to @36:00
+### Cross site request forgery
+* Refer to @39:00
+### Security best practices
+* Refer to @42:52
+* Always use https
+* Important flags for cookies
+1. httpOnly: true     // dont let JS access cookies
+2. secure: true       // only set cookies for https
+3. ephemereal: true   // destroy cookie when browser closes
+
 ## GoogleAuth2 Authentication
 
 
