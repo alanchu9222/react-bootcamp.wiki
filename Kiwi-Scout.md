@@ -1,4 +1,6 @@
 ![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide.jpg?raw=true)
+![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide-auth.jpg?raw=true)
+
 # SEO for React Applications
 * You should at least use prerendering or server-side rendering to make SPA content easier to discover, understand, and index for search engines.
 # Ranking Factors for SEO  
