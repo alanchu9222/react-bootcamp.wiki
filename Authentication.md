@@ -77,10 +77,15 @@ bcrypt.compareSync(req.body.password, user.password)
 ### Security best practices
 * Refer to @42:52
 * Always use https
-* Important flags for cookies
+* Use cookie flsgs
 1. httpOnly: true     // dont let JS access cookies
 2. secure: true       // only set cookies for https
 3. ephemereal: true   // destroy cookie when browser closes
+* Wear helmet @45:00
+### Security: use open source library
+1. Passport local - requires a lot of work - risky
+2.
+3.
 
 ## GoogleAuth2 Authentication
 
