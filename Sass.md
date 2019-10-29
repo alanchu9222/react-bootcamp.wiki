@@ -1,3 +1,9 @@
+## Sass Workflow
+* Refer to modern portfolio project
+* npm run sass
+* This will run node-sass to watch the scss folder
+* Any file changes in the scss folder will trigger the sass to rebuild all the css files
+
 ## Sass Features
 ### 1. Partial files
 ```
