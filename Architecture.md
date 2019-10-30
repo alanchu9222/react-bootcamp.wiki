@@ -1,6 +1,10 @@
 # GENERIC DIAGRAM
 ![](https://webassets.mongodb.com/_com_assets/cms/MEAN_stack-0pdlo3qwbn.png)
 * [Generic](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack)
+
+# Twitter Authentication Example
+* [Example of designing twitter auth](https://www.freecodecamp.org/news/how-to-set-up-twitter-oauth-using-passport-js-and-reactjs-9ffa6f49ef0/)
+![](https://github.com/alanchu9222/react-bootcamp/raw/master/image_repo/twitter_design.jpeg)
 # Trends: JAM Stack, Microservices, High Performance Front End, SSR - for SEO
 ### What is Serverless
 * [Serverless Article - Nice diagrams](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9)
