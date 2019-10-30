@@ -2,3 +2,4 @@
 ```
 Restart the windows PC 
 ```
+* [When to use a link and when to use a button](https://getlevelten.com/blog/randall-knutson/design-decisions-buttons-vs-links-fight)
