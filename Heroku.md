@@ -1,3 +1,20 @@
+# Deploy for production on Heroku
+* [Deploy with serve package](https://medium.com/quick-code/deploying-production-build-of-react-app-to-heroku-2548d8bf6936)
+* [Jeremy Gottfried](https://medium.com/jeremy-gottfrieds-tech-blog/tutorial-how-to-deploy-a-production-react-app-to-heroku-c4831dfcfa08)
+1. npm install serve
+2. update package.json with following
+```
+  "scripts": {
+    "dev": "react-scripts start",
+    "start": "serve -s build",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject",
+    "heroku-postbuild": "npm run build"
+  }
+```
+3. git commit and push to heroku
+4. heroku restart
 # Deleting an application on Heroku
 * Select Settings tab.
 * Scroll down to find the Delete button
