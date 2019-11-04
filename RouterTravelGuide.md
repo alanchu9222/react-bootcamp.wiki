@@ -29,7 +29,39 @@ import { Router, Route, Switch } from "react-router-dom";
       </BrowserRouter>
 ```
 ### Step 3: Setup the code for Programmatic Navigation
+* Create a custom history object
+* Use the plain router instead of the BrowserRouter (BR-Uses Link to navigate to a URL, and has inbuilt history object)
+* Create file: history.js in the src folder
+```
+import { createBrowserHistory } from "history";
+export default createBrowserHistory();
+```
+* "history" is included with the npm installation of react-router-dom
+* App.js
+```
+import history from "../history";
+```
+* Rewrite App.js with Router instead of Browser Router
+```
+```
+  <Router history={history}>
+      <div className="app-main">
+        <NavBar/>
+        <Flash message={this.state.flashMessage} />
 
+        <div className={this.props.firebase.isLoggedIn ? "show" : "hide"}>
+          <Delete/>
+          <Update/>  
+          <TravelCards/>
+          <Switch>
+            <Route exact path="/travel-guide/show/:id" component = {TravelPlan} />
+          </Switch>        
+        </div>
+      </div>
+  </Router>
+```
+
+```
 ### Step 4: npm install react-router-dom
 ### Step 5: npm install react-router-dom
 ### Step 6: npm install react-router-dom
