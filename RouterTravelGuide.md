@@ -8,7 +8,7 @@
 * Wrap the App component in the BrowserRouter 
 ```
 import { BrowserRouter } from "react-router-dom";
-import { Router, Route, Switch } from "react-router-dom";
+import { Redirect, Router, Route, Switch } from "react-router-dom";
 ```
 
 ```
