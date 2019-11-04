@@ -13,6 +13,7 @@
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [React Router](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouter)
+* [ReduxTravelGuide](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
 * [Redux Quick Refresh](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxCodePen)
 * [Redux Forms](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxForms)
