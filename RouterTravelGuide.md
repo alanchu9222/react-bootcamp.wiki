@@ -61,7 +61,18 @@ import history from "../history";
   </Router>
 ```
 
-### Step 4: npm install react-router-dom
+### Step 4: Import Redirect to better describe the home route
+```
+            <Switch>
+              <Redirect exact from="/" to="/trips" />
+              <Route exact path="/trips" component={TravelCards} />
+              <Route
+                exact
+                path="/travel-guide/show/:id"
+                component={TravelPlan}
+              />
+            </Switch>
+```
 ### Step 5: npm install react-router-dom
 ### Step 6: npm install react-router-dom
 ### Step 7: npm install react-router-dom
