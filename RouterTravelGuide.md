@@ -66,16 +66,12 @@ import history from "../history";
             <Switch>
               <Redirect exact from="/" to="/trips" />
               <Route exact path="/trips" component={TravelCards} />
-              <Route
-                exact
-                path="/travel-guide/show/:id"
-                component={TravelPlan}
-              />
+              <Route exact path="/travel-guide/show/:id" component={TravelPlan}/>
             </Switch>
 ```
 ### Step 5: URL Based selection
 
-* The calling component
+* The calling component (url based selection) 
 ```
     history.push("/travel-guide/show/" + searchKey);
 ```
@@ -110,5 +106,21 @@ import history from "../history";
   }
 
 ```
-### Step 6: npm install react-router-dom
-### Step 7: npm install react-router-dom
+### Step 6: Link based selection Example
+```
+  renderAdmin(video) {
+    if (video.userId === this.props.currentUserId) {
+      return (
+        <div className="right floated content">
+          <Link to={`/videos/edit/${video.id}`} className="ui button primary">
+            Edit
+          </Link>
+          <Link to={`/videos/delete/${video.id}`} className="ui button negative">
+            Delete
+          </Link>
+        </div>
+      );
+    }
+  }
+```
+### Step 7: Thats all.
