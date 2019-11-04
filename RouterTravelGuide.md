@@ -61,7 +61,7 @@ import history from "../history";
   </Router>
 ```
 
-### Step 4: Import Redirect to better describe the home route
+### Step 4: Use Redirect to rename "/" to "/trips"
 ```
             <Switch>
               <Redirect exact from="/" to="/trips" />
@@ -73,6 +73,42 @@ import history from "../history";
               />
             </Switch>
 ```
-### Step 5: npm install react-router-dom
+### Step 5: URL Based selection
+
+* The calling component
+```
+    history.push("/travel-guide/show/" + searchKey);
+```
+* The router has wildcard ":id"
+```
+            <Switch>
+              <Redirect exact from="/" to="/trips" />
+              <Route exact path="/trips" component={TravelCards} />
+              <Route exact path="/travel-guide/show/:id" component={TravelPlan}/>
+            </Switch>
+
+```
+* The triggered component detects a change in the props : "this.props.match.params.id"
+```
+  componentDidUpdate(prevProps) {
+    if (prevProps.match.params.id !== this.props.match.params.id) {
+      console.log("Reloading view for " + this.props.match.params.id);
+      const place = this.props.match.params.id.split("-")[0];
+      const country = this.props.match.params.id.split("-")[1];
+
+      this.props.setPlaceSelected(place, country);
+      this.props.loadDataLocal(place, country);
+
+      if (
+        !this.props.places.placesInLocalStore.includes(
+          this.props.match.params.id
+        )
+      ) {
+        this.props.loadDataExternal(place, country);
+      }
+    }
+  }
+
+```
 ### Step 6: npm install react-router-dom
 ### Step 7: npm install react-router-dom
