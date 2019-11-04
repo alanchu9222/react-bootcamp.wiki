@@ -4,7 +4,9 @@
 * [Integration FAQ](https://github.com/alanchu9222/react-bootcamp/wiki/IntegrationFAQ)
 
 **Projects**
-* [Kiwi Scout](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
+* [TravelGuide](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
+* [TravelGuidePortToRedux](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
+* [TravelGuidePortToRouter](https://github.com/alanchu9222/react-bootcamp/wiki/RouterTravelGuide)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Salsa Studio](https://github.com/alanchu9222/react-bootcamp/wiki/Salsa-Studio)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
@@ -13,7 +15,6 @@
 **Primary Reference**
 * [React](https://github.com/alanchu9222/react-bootcamp/wiki/React)
 * [React Router](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouter)
-* [ReduxTravelGuide](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
 * [Redux](https://github.com/alanchu9222/react-bootcamp/wiki/Redux)
 * [Redux Quick Refresh](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxCodePen)
 * [Redux Forms](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxForms)
