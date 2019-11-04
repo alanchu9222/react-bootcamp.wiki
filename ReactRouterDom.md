@@ -43,6 +43,8 @@
 * Note. Step 5 is Programmatic Navigation
 ### The History component in the react-router-dom is used for Programmatic Navigation
 ![Browser Router](https://raw.githubusercontent.com/alanchu9222/react-bootcamp/master/browser-router.png)
+![Browser Router](https://github.com/alanchu9222/react-bootcamp/raw/master/image_repo/browser-router.png)
+
 * Grider 257: Replace the BrowserRouter with the Router Component - and maintain Browser History separately
 * App.js
 ```
