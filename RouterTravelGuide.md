@@ -42,7 +42,7 @@ export default createBrowserHistory();
 import history from "../history";
 ```
 * Rewrite App.js with Router instead of Browser Router
-```
+
 ```
   <Router history={history}>
       <div className="app-main">
@@ -61,7 +61,6 @@ import history from "../history";
   </Router>
 ```
 
-```
 ### Step 4: npm install react-router-dom
 ### Step 5: npm install react-router-dom
 ### Step 6: npm install react-router-dom
