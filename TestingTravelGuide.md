@@ -14,6 +14,7 @@
 * [Installing jenkins on the cloud](https://salesforce.stackexchange.com/questions/189255/installing-jenkins-on-heroku)
 * [Jenkins Elastic Beanstalk](https://medium.com/@rafiek/deploying-a-simple-jenkins-installation-to-aws-elastic-beanstalk-6336a4baa451)
 * [Connecting Jenkins to Github](https://www.blazemeter.com/blog/how-to-integrate-your-github-repository-to-your-jenkins-project/)
+* [Jenkins Docker - Elastic Beanstalk](https://www.youtube.com/watch?v=lBu7Ov3Rt-M)
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
