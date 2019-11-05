@@ -30,7 +30,7 @@
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-2. Create wdio config file: specify the base URL and location of test scripts = ./test/
+2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
@@ -96,7 +96,7 @@ module.exports = {
     ]
 }
 ```
-4. Edit wdio.conf.js: insert before function hook
+4. **Edit wdio.conf.js**: insert before function hook for Babel
 * [Babel Ref](https://webdriver.io/docs/babel.html)
 * Look for the string "Runs before a WebdriverIO command gets executed."
 ```
