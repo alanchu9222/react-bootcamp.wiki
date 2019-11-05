@@ -5,8 +5,9 @@
 
 **Projects**
 * [TravelGuide](https://github.com/alanchu9222/react-bootcamp/wiki/Kiwi-Scout)
-* [TravelGuidePortToRedux](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
-* [TravelGuidePortToRouter](https://github.com/alanchu9222/react-bootcamp/wiki/RouterTravelGuide)
+* [TravelGuide - Redux](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
+* [TravelGuide - Router](https://github.com/alanchu9222/react-bootcamp/wiki/RouterTravelGuide)
+* [TravelGuide - Testing](https://github.com/alanchu9222/react-bootcamp/wiki/TestingTravelGuide)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Salsa Studio](https://github.com/alanchu9222/react-bootcamp/wiki/Salsa-Studio)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
