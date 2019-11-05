@@ -7,3 +7,7 @@
 ```
 java -jar jenkins.war --httpPort=5555
 ```
+6. Default setup: username=admin, password is found at 
+```
+C:\Users\alan\.jenkins\secrets\initialAdminPassword
+```
