@@ -130,3 +130,18 @@ Directory: C:/Users/alan/Desktop/webDriverV5/node_modules/.bin
 Name: Webdriver IO Framework
 ```
 * Specify path of the test scripts - use forward slash
+5. Configure the JOB
+* Select Configure (Gear Icon on left panel)
+* Checkbox - This project is parameterized
+* Add Parameter
+* Select STRING parameter
+* Name: baseUrl
+* Value: 
+* Checkbox - GIT Repository - To setup the github project association
+6. Configure the JOB - Build Section
+* Execute Shell
+```
+npm install
+npm test -- --baseUrl="$baseUrl"
+```
+7. 
