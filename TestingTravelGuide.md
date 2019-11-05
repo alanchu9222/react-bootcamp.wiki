@@ -5,6 +5,8 @@
 * [Javascript Testing with Jest](https://www.youtube.com/watch?v=A4-2LeGVgpw&list=PL0y7qCn3hjLYDugaAueot3gbRjH5kOOnS&t=53)
 * [E2E Testing with Web Driver](https://www.youtube.com/watch?v=A4-2LeGVgpw&list=PL0y7qCn3hjLYDugaAueot3gbRjH5kOOnS&t=53)
 
+* [Webdriver IO](https://www.youtube.com/watch?v=MO8xeC-w2Og&list=PL8HowI-L-3_9Ep7lxVrRDF-az5ku4sur_)
+
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
