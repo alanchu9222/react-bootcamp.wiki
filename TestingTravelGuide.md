@@ -80,6 +80,15 @@ When I enter valid credentials
 Then I should see my account
 ```
 * Cucumber not suitable for describing all possible behaviours required in a proper integration/end to end test (too cumbersome)
+* WebdriverIO Code (Without test framework)
+```
+  browser.url("http://www.webdriveruniversity.com")
+  .click("#login-portal")
+  .getTitle()
+  .then(function(title) {
+    console.log("Title is:" + title);
+  })
+```
 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
