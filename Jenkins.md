@@ -11,3 +11,7 @@ java -jar jenkins.war --httpPort=5555
 ```
 C:\Users\alan\.jenkins\secrets\initialAdminPassword
 ```
+7. To restore security: Manage Jenkins: Setup Security
+* Checkbox select - enable security
+* Select Jenkins own user database
+* When Security is Enabled, Select Manage Users - to setup user passwords etc
