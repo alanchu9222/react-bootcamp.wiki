@@ -123,3 +123,10 @@ Global npm refresh hours: 72
 * Apply and save
 * Note - Forward slash
 4. Trigger test using jenkins
+* CREATE NEW JOB - FREESTYLE PROJECT - Name: Webdriver University
+* Click on ADVANCED button: Use custom workspace (Checkbox)
+```
+Directory: C:/Users/alan/Desktop/webDriverV5/node_modules/.bin
+Name: Webdriver IO Framework
+```
+* Specify path of the test scripts - use forward slash
