@@ -18,7 +18,7 @@
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-2. Create wdio config file: specify the base URL 
+2. Create wdio config file: specify the base URL and location of test scripts = ./test/
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
@@ -72,15 +72,18 @@ before: function() {
         compilers: ['js:@babel/register']
     },
 ```
-5. Install selenium
+5. Install/execute selenium
+* Install
 ```
 ./node_modules/.bin/selenium-standalone install
 ```
-6. Execute selenium
+* Execute
 ```
 ./node_modules/.bin/selenium-standalone start
 ```
-7. Create test script: homepage-test.js
+6. Create test script: homepage-test.js
+* Place this file in the test folder
+* ./test/homepage-test.js
 ```
 const assert = require("assert");
 describe("Test webdriveruni home page", () => {
@@ -90,6 +93,13 @@ describe("Test webdriveruni home page", () => {
     assert.strictEqual(title, "WebDriverUniversity.com");
   });
 });
+```
+7. Update npm scripts in package.json
+```
+  "scripts": {
+    "selenium-server":"./node_modules/.bin/selenium-standalone start",
+    "test": "./node_modules/.bin/wdio wdio.conf.js"
+  },
 ```
 # Seven Steps to Automate Javascript Testing
 1. React, Jest, Jenkins
