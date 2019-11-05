@@ -11,6 +11,8 @@
 * [Katalon Jenkins Publishing Results](https://www.youtube.com/watch?v=C2MhxKn0rno&t=58)
 * [Docker on Heroku](https://medium.com/travis-on-docker/how-to-run-dockerized-apps-on-heroku-and-its-pretty-great-76e07e610e22)
 * [Jenkins on Heroku](https://dzone.com/articles/setting-up-jenkins-to-deploy-to-heroku)
+* [Installing jenkins on the cloud](https://salesforce.stackexchange.com/questions/189255/installing-jenkins-on-heroku)
+
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
