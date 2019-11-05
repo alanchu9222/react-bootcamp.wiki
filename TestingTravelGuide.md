@@ -141,6 +141,11 @@ describe("Test webdriveruni home page", () => {
     "test": "./node_modules/.bin/wdio wdio.conf.js"
   },
 ```
+* TO RUN ALL THE TESTS in TEST folder with WEBDRIVER-IO
+* npm run selenium-server
+* npm run test
+
+
 # Seven Steps to Automate with Jenkins
 1. Download and install war file from jenkins.io to desktop
 ```
