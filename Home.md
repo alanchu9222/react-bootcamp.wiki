@@ -101,3 +101,4 @@
 @ [JSON](https://github.com/alanchu9222/react-bootcamp/wiki/JSON)
 @ [MongoCLI](https://github.com/alanchu9222/react-bootcamp/wiki/MongoCLI)
 @ [Facebook Videos](https://github.com/alanchu9222/react-bootcamp/wiki/FacebookVideos)
+@ [Jenkins](https://github.com/alanchu9222/react-bootcamp/wiki/Jenkins)
