@@ -15,10 +15,26 @@
 * Install runner plugin in vscode
 * Create work folder on desktop - webdriverV5
 ```
-npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone @wdio/selenium-standalone-service
+npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
+@wdio/selenium-standalone-service
 ```
+2. Create wdio config file
+```
+C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
-2.
+=========================
+WDIO Configuration Helper
+=========================
+
+? Where should your tests be launched? local
+? Where is your automation backend located? On my local machine
+? Which framework do you want to use? mocha
+? Do you want to run WebdriverIO commands synchronous or asynchronous? sync
+? Where are your test specs located? ./test/**/*.js
+? Which reporter do you want to use? spec
+? Do you want to add a service to your test setup? chromedriver
+? What is the base url? http://www.webdriveruniversity.com
+```
 3.
 
 # Seven Steps to Automate Javascript Testing
