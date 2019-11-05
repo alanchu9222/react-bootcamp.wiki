@@ -52,6 +52,34 @@ WDIO Configuration Helper
   // Override default path ('/wd/hub') for chromedriver service.
   //path: "/",
 ```
+* NOTE: Target options for the test automation
+* Sauce: this is a cloud service that allows tests to be run on mobile devices and all types of browsers
+* selenium-standalone: A browser is launched from a local machine: assumes that the browser has been separately preinstalled
+* NOTE: Test framework options: Mocha, Jasmine, Cucumber
+* Mocha/Jasmine/Chai are Behavior driven test frameworks
+```
+describe ("My First Test Suite", function() {
+  it("introduces a test suite", function() {
+    expect(true).toBe(true);
+  });
+})
+```
+* Mocha/Chai does not have assertion library
+```
+expect(true).to.equal(true);
+```
+* Jasmine has an assertion library
+```
+expect(car.go).toHaveBeenCalled();
+expect(car.go).toHaveBeenCalledTimes(3);
+```
+* Cucumber: test cases can be written in plain English (gherkin language)
+```
+Given I am on the login page
+When I enter valid credentials
+Then I should see my account
+```
+* Cucumber not suitable for describing all possible behaviours required in a proper integration/end to end test (too cumbersome)
 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
@@ -134,6 +162,8 @@ Global npm refresh hours: 72
 * Value: $PATH:C:/Program Files/nodejs/node_modules/npm/bin
 * Apply and save
 * Note - Forward slash
+* Note- Bower is a package manager
+* Note- Grunt is a task runner
 4. Trigger test using jenkins
 * CREATE NEW JOB - FREESTYLE PROJECT - Name: Webdriver University
 * Click on ADVANCED button: Use custom workspace (Checkbox)
