@@ -9,3 +9,13 @@
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
 3. Static Analysis: ES-Lint
+
+# Seven Steps to Automate End to End Testing (Gianni Bruno)
+1. WebdriverIO, Mocha, Jenkins
+2.
+3.
+
+# Seven Steps to Automate Javascript Testing
+1. React, Jest, Jenkins
+2.
+3.
