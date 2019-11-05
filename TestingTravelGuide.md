@@ -35,7 +35,23 @@ WDIO Configuration Helper
 ? Do you want to add a service to your test setup? chromedriver
 ? What is the base url? http://www.webdriveruniversity.com
 ```
-3.
+3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
+```
+npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
+```
+* babel.config.js
+```
+module.exports = {
+    presets: [
+        ['@babel/preset-env', {
+            targets: {
+                node: 12
+            }
+        }]
+    ]
+}
+```
+
 
 # Seven Steps to Automate Javascript Testing
 1. React, Jest, Jenkins
