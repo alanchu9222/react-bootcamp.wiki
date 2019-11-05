@@ -9,6 +9,8 @@
 * [Katalon](https://www.youtube.com/watch?v=0COATg2BsCY&t=77)
 * [Headless Chrome](https://www.sitepoint.com/headless-chrome-node-js/)
 * [Katalon Jenkins Publishing Results](https://www.youtube.com/watch?v=C2MhxKn0rno&t=58)
+* [Docker on Heroku](https://medium.com/travis-on-docker/how-to-run-dockerized-apps-on-heroku-and-its-pretty-great-76e07e610e22)
+* [Jenkins on Heroku](https://dzone.com/articles/setting-up-jenkins-to-deploy-to-heroku)
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
