@@ -101,7 +101,25 @@ describe("Test webdriveruni home page", () => {
     "test": "./node_modules/.bin/wdio wdio.conf.js"
   },
 ```
-# Seven Steps to Automate Javascript Testing
-1. React, Jest, Jenkins
-2.
-3.
+# Seven Steps to Automate with Jenkins
+1. Download and install war file from jenkins.io to desktop
+```
+java -jar jenkins.war --httpPort=5555
+```
+* Install standard plugins. Setup admin user and password
+2. Install the following plugins: nodeJS, html Publisher, post build Task
+3. Align Jenkins with nodeJS: Global tool configuration
+```
+Name: Node
+Install automatically
+Packages to install: bower@~1.8.0 grunt-cli@~1.2.0
+Global npm refresh hours: 72
+```
+* Apply and save
+* Configure System
+* checkbox: envronment variables
+* Name: PATH
+* Value: $PATH:C:/Program Files/nodejs/node_modules/npm/bin
+* Apply and save
+* Note - Forward slash
+4. Trigger test using jenkins
