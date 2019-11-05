@@ -18,7 +18,7 @@
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-2. Create wdio config file
+2. Create wdio config file: specify the base URL 
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
@@ -34,6 +34,11 @@ WDIO Configuration Helper
 ? Which reporter do you want to use? spec
 ? Do you want to add a service to your test setup? chromedriver
 ? What is the base url? http://www.webdriveruniversity.com
+```
+* Comment out one line to avoid a possible error
+```
+  // Override default path ('/wd/hub') for chromedriver service.
+  //path: "/",
 ```
 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
@@ -51,8 +56,41 @@ module.exports = {
     ]
 }
 ```
-
-
+4. Edit wdio.conf.js: insert before function hook
+* [Babel Ref](https://webdriver.io/docs/babel.html)
+* Look for the string "Runs before a WebdriverIO command gets executed."
+```
+before: function() {
+    require('@babel/register')
+},
+```
+* Look for mochaOpts
+```
+    mochaOpts: {
+        ui: 'bdd',
+        timeout: 60000,
+        compilers: ['js:@babel/register']
+    },
+```
+5. Install selenium
+```
+./node_modules/.bin/selenium-standalone install
+```
+6. Execute selenium
+```
+./node_modules/.bin/selenium-standalone start
+```
+7. Create test script: homepage-test.js
+```
+const assert = require("assert");
+describe("Test webdriveruni home page", () => {
+  it("Validate whether the webdriver uni title is correct", () => {
+    browser.url("./");
+    const title = browser.getTitle();
+    assert.strictEqual(title, "WebDriverUniversity.com");
+  });
+});
+```
 # Seven Steps to Automate Javascript Testing
 1. React, Jest, Jenkins
 2.
