@@ -4,8 +4,9 @@
 * [Static Analysis with ESLint](https://www.youtube.com/watch?v=A4-2LeGVgpw&list=PL0y7qCn3hjLYDugaAueot3gbRjH5kOOnS&t=53)
 * [Javascript Testing with Jest](https://www.youtube.com/watch?v=A4-2LeGVgpw&list=PL0y7qCn3hjLYDugaAueot3gbRjH5kOOnS&t=53)
 * [E2E Testing with Web Driver](https://www.youtube.com/watch?v=A4-2LeGVgpw&list=PL0y7qCn3hjLYDugaAueot3gbRjH5kOOnS&t=53)
-
 * [Webdriver IO](https://www.youtube.com/watch?v=MO8xeC-w2Og&list=PL8HowI-L-3_9Ep7lxVrRDF-az5ku4sur_)
+* [TestProject](https://www.youtube.com/watch?v=qcoZ8cBLgL0)
+* [Katalon](https://www.youtube.com/watch?v=0COATg2BsCY&t=77)
 
 # Test overview
 1. End to End: Web Driver
