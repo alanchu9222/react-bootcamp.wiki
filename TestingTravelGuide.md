@@ -4,5 +4,5 @@
 
 # Test overview
 1. End to End: Web Driver
-2. Javascript: Jest/Mocha
+2. Javascript: Enzyme - Jest/Mocha
 3. Static Analysis: ES-Lint
