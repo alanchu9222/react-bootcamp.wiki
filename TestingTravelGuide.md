@@ -23,14 +23,14 @@
 3. Static Analysis: ES-Lint
 
 # Seven Steps to Automate End to End Testing (Gianni Bruno)
-1. Webdriver-v5
+## 1. Webdriver-v5
 * Install runner plugin in vscode
 * Create work folder on desktop - webdriverV5
 ```
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/
+## 2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
@@ -55,7 +55,7 @@ WDIO Configuration Helper
 * NOTE: Target options for the test automation
 * Sauce: this is a cloud service that allows tests to be run on mobile devices and all types of browsers
 * selenium-standalone: A browser is launched from a local machine: assumes that the browser has been separately preinstalled
-* NOTE: Test framework options: Mocha, Jasmine, Cucumber
+### NOTE: Test framework options: Mocha, Jasmine, Cucumber
 * Mocha/Jasmine/Chai are Behavior driven test frameworks
 ```
 describe ("My First Test Suite", function() {
@@ -80,7 +80,7 @@ When I enter valid credentials
 Then I should see my account
 ```
 * Cucumber not suitable for describing all possible behaviours required in a proper integration/end to end test (too cumbersome)
-* WebdriverIO Code (Without test framework)
+### WebdriverIO Code (Without test framework)
 ```
   browser.url("http://www.webdriveruniversity.com")
   .click("#login-portal")
@@ -89,7 +89,7 @@ Then I should see my account
     console.log("Title is:" + title);
   })
 ```
-3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
+## 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
 ```
@@ -105,7 +105,7 @@ module.exports = {
     ]
 }
 ```
-4. **Edit wdio.conf.js**: insert before function hook for Babel
+## 4. **Edit wdio.conf.js**: insert before function hook for Babel
 * [Babel Ref](https://webdriver.io/docs/babel.html)
 * Look for the string "Runs before a WebdriverIO command gets executed."
 ```
@@ -121,7 +121,7 @@ before: function() {
         compilers: ['js:@babel/register']
     },
 ```
-5. Install/execute selenium
+## 5. Install/execute selenium
 * Install
 ```
 ./node_modules/.bin/selenium-standalone install
@@ -130,7 +130,7 @@ before: function() {
 ```
 ./node_modules/.bin/selenium-standalone start
 ```
-6. Create test script: homepage-test.js
+## 6. Create test script: homepage-test.js
 * Place this file in the test folder
 * ./test/homepage-test.js
 ```
@@ -143,7 +143,7 @@ describe("Test webdriveruni home page", () => {
   });
 });
 ```
-7. Update npm scripts in package.json
+## 7. Update npm scripts in package.json
 ```
   "scripts": {
     "selenium-server":"./node_modules/.bin/selenium-standalone start",
