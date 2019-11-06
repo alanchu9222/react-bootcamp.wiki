@@ -247,7 +247,11 @@ npm test -- --baseUrl="$baseUrl"
     }
   },
 ```
-2.
+2. Install packages
+```
+npm install @wdio/dot-reporter --save-dev
+npm install @wdio/junit-reporter --save-dev
+```
 3.
 4.
 5.
