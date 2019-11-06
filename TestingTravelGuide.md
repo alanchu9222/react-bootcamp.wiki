@@ -30,7 +30,7 @@
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-## 2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/
+## 2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/**/*.js
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
