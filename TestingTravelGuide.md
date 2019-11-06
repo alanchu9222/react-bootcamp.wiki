@@ -240,10 +240,13 @@ npm test -- --baseUrl="$baseUrl"
 # Seven steps to Test Automation Reporting - Junit/Json/Allure
 1. wdio.config.js
 ```
- reporters: ["dot", "junit"],
+  reporters: ["dot", "junit", "json"],
   reporterOptions: {
     junit: {
       outputDir: "./reports/junit-results/"
+    },
+    json: {
+      outputDir: "./reports/json-results/"
     }
   },
 ```
@@ -251,6 +254,7 @@ npm test -- --baseUrl="$baseUrl"
 ```
 npm install @wdio/dot-reporter --save-dev
 npm install @wdio/junit-reporter --save-dev
+npm install wdio-json-reporter --save-dev
 ```
 3.
 4.
