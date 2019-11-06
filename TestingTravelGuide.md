@@ -259,7 +259,15 @@ npm install wdio-json-reporter --save-dev
 npm install --save-dev @wdio/allure-reporter
 npm install -g allure-commandline --save-dev
 ```
-3.
+3. Generate allure reports (note path should use forward slash)
+* Go to project folder
+```
+allure generate C:/Users/alan/Desktop/webDriverV5/reports/allure-results
+```
+* Launch the allure report
+```
+allure open
+```
 4.
 5.
 6.
