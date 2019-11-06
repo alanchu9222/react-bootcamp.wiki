@@ -109,6 +109,18 @@ Then I should see my account
 ```
 services:['selenium-standalone'],
 ```
+* Installing the package - to use @wdio npm scope
+```
+npm install @wdio/selenium-standalone-service --save-dev
+```
+* Inside package.json
+```
+{
+  "devDependencies": {
+    "@wdio/selenium-standalone-service": "^5.0.0"
+  }
+}
+```
 ## 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
