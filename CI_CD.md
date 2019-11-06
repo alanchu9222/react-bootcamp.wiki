@@ -68,7 +68,7 @@ pipeline {
 
 2. At the Jenkins UI: CLick on Open Blue Ocean (Left Hand Side)
 3. Click on RUN
-### Step 5 Add a test stage to the Pieline
+### Step 5 Add a test stage to the Pipeline
 ```
 pipeline {
     agent {
@@ -96,3 +96,15 @@ pipeline {
 ```
 * CI - means non interactive. The code will not be blocked by the script asking for user interaction
 * A test stage is added to the script
+
+### Step 6 Add Deliver stage to the Pipeline
+```
+        stage('Deliver') { 
+            steps {
+                sh './jenkins/scripts/deliver.sh' 
+                input message: 'Finished using the web site? (Click "Proceed" to continue)' 
+                sh './jenkins/scripts/kill.sh' 
+            }
+        }
+```
+
