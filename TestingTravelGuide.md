@@ -256,7 +256,7 @@ npm test -- --baseUrl="$baseUrl"
 npm install @wdio/dot-reporter --save-dev
 npm install @wdio/junit-reporter --save-dev
 npm install wdio-json-reporter --save-dev
-npm install --save-dev wdio-allure-reporter
+npm install --save-dev @wdio/allure-reporter
 npm install -g allure-commandline --save-dev
 ```
 3.
