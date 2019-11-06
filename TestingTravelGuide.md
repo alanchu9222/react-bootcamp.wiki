@@ -16,7 +16,7 @@
 * [Connecting Jenkins to Github](https://www.blazemeter.com/blog/how-to-integrate-your-github-repository-to-your-jenkins-project/)
 * [Jenkins Docker - Elastic Beanstalk](https://www.youtube.com/watch?v=lBu7Ov3Rt-M)
 * [Run tests locally when github commit detected, deploy on heroku](https://dzone.com/articles/setting-up-jenkins-to-deploy-to-heroku)
-
+* [Webdriver - pytest- circleCI](https://medium.com/faun/in-order-to-create-automated-testing-in-a-continuous-integration-environment-you-will-need-to-35d9952ccca4)
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
