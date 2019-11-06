@@ -133,7 +133,7 @@ before: function() {
 ```
 ./node_modules/.bin/selenium-standalone start
 ```
-## 6. Create test script: homepage-test.js
+## 6. Create Mocha test script: homepage-test.js
 * Place this file in the test folder
 * ./test/homepage-test.js
 ```
