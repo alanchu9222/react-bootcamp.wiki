@@ -25,8 +25,10 @@
 
 
 # Execute and maintain Jenkins on localhost
-
-
+1. Run Jenkins 
+```
+```
+2.
 
 
 # Seven Steps to Automate End to End Testing (Gianni Bruno)
