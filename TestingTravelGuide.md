@@ -238,3 +238,18 @@ npm test -- --baseUrl="$baseUrl"
 7. 
 
 # Seven steps to Test Automation Reporting - Junit/Json/Allure
+1. wdio.config.js
+```
+ reporters: ["dot", "junit"],
+  reporterOptions: {
+    junit: {
+      outputDir: "./reports/junit-results/"
+    }
+  },
+```
+2.
+3.
+4.
+5.
+6.
+7.
