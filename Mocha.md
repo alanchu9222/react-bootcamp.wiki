@@ -16,9 +16,11 @@ describe("Test webdriveruni home page", () => {
     browser.url("http://www.webdriveruniversity.com");
     const elem = $("#login-portal");
     elem.click(); // clicks successfully on the element
-    const title = browser.getTitle();
-    console.log("---------------------------------- LOGIN Title is:" + title);
-    assert.strictEqual(title, "WebDriverUniversity.com");
+    var windowIds = browser.getWindowHandles();
+    browser.switchToWindow(windowIds[1]);
+    const title2 = browser.getTitle();
+    console.log("---------------------------------- LOGIN Title is:" + title2);
+    assert.strictEqual(title2, "WebDriver | Login Portal");
   });
 });
 ```
