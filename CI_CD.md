@@ -107,4 +107,6 @@ pipeline {
             }
         }
 ```
+### Step 7 Running the test 
+1. Load Jenkins
 
