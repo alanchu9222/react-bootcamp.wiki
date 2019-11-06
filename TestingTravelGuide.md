@@ -110,7 +110,9 @@ module.exports = {
 }
 ```
 ## 4. **Edit wdio.conf.js**: insert before function hook for Babel
+
 * [Babel Ref](https://webdriver.io/docs/babel.html)
+* Before a function is called, the following code is inserted to include BABEL into the code execution
 * Look for the string "Runs before a WebdriverIO command gets executed."
 ```
 before: function() {
