@@ -236,3 +236,5 @@ npm install
 npm test -- --baseUrl="$baseUrl"
 ```
 7. 
+
+# Seven steps to Test Automation Reporting - Junit/Json/Allure
