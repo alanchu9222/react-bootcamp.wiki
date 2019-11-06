@@ -23,7 +23,7 @@
 3. Static Analysis: ES-Lint
 
 # Seven Steps to Automate End to End Testing (Gianni Bruno)
-## 1. Webdriver-v5
+## 1. Webdriver-v5 - Mocha - Selenium standalone
 * Install runner plugin in vscode
 * Create work folder on desktop - webdriverV5
 ```
