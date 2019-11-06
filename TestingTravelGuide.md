@@ -23,6 +23,12 @@
 2. Javascript: Enzyme - Jest/Mocha
 3. Static Analysis: ES-Lint
 
+
+# Execute and maintain Jenkins on localhost
+
+
+
+
 # Seven Steps to Automate End to End Testing (Gianni Bruno)
 ## 1. Webdriver-v5 - Mocha - Selenium standalone
 * Install runner plugin in vscode
