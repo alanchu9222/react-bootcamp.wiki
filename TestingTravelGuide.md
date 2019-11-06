@@ -90,6 +90,8 @@ Then I should see my account
     console.log("Title is:" + title);
   })
 ```
+### Setup WebDriver IO to run Selenium Standalone Automatically
+
 ## 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
