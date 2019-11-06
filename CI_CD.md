@@ -68,3 +68,31 @@ pipeline {
 
 2. At the Jenkins UI: CLick on Open Blue Ocean (Left Hand Side)
 3. Click on RUN
+### Step 5 Add a test stage to the Pieline
+```
+pipeline {
+    agent {
+        docker {
+            image 'node:6-alpine' 
+            args '-p 3000:3000' 
+        }
+    }
+    environment {
+        CI = 'true'
+    }    
+    stages {
+        stage('Build') { 
+            steps {
+                sh 'npm install' 
+            }
+        }
+        stage('Test') {
+            steps {
+                sh './jenkins/scripts/test.sh'
+            }
+        }        
+    }
+}
+```
+* CI - means non interactive. The code will not be blocked by the script asking for user interaction
+* A test stage is added to the script
