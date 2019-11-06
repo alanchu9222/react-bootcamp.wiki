@@ -57,9 +57,13 @@ WDIO Configuration Helper
 * Sauce: this is a cloud service that allows tests to be run on mobile devices and all types of browsers
 * selenium-standalone: A browser is launched from a local machine: assumes that the browser has been separately preinstalled
 * Note running in SYNC mode means that async operations will block the flow until complete and no need to use ASYNC AWAIT syntax (or then().catch() syntax)
-* According to [this](https://webdriver.io/docs/sync-vs-async.html) 
+* According to [webdriverV5-docs](https://webdriver.io/docs/sync-vs-async.html) 
 ```
-To enable sync mode it's only required to install @wdio/sync package, to disable sync mode uninstall @wdio/sync.
+To enable sync mode in it's only required to install @wdio/sync package, to disable sync mode uninstall @wdio/sync.
+```
+* In webdriverIOv4: wdio.config.js 
+```
+sync:true
 ```
 ### NOTE: Test framework options: Mocha, Jasmine, Cucumber
 * Mocha/Jasmine/Chai are Behavior driven test frameworks
