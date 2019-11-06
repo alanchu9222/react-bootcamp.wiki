@@ -90,6 +90,7 @@ Then I should see my account
     console.log("Title is:" + title);
   })
 ```
+* Note: All tests in the TEST FOLDER are run concurrently when webdriver is executed
 ### Setup WebDriver IO to run Selenium Standalone Automatically
 
 ## 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
