@@ -8,6 +8,7 @@
 * [TravelGuide - Redux](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxTravelGuide)
 * [TravelGuide - Router](https://github.com/alanchu9222/react-bootcamp/wiki/RouterTravelGuide)
 * [TravelGuide - Testing](https://github.com/alanchu9222/react-bootcamp/wiki/TestingTravelGuide)
+* [TravelGuide - CI/CD](https://github.com/alanchu9222/react-bootcamp/wiki/CI_CD)
 * [Food Trucks](https://github.com/alanchu9222/react-bootcamp/wiki/Food-Trucks)
 * [Salsa Studio](https://github.com/alanchu9222/react-bootcamp/wiki/Salsa-Studio)
 * [Architecture](https://github.com/alanchu9222/react-bootcamp/wiki/Architecture)
