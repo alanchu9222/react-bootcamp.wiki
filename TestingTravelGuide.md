@@ -296,3 +296,12 @@ netstat -a -n -o
 taskkill /f /im notepad.exe
 taskkill /pid 9764
 ```
+3. Find a string in a report
+```
+windows:
+netstat -na | find "8080"
+bash:
+netstat -na | grep "8080"
+powershell:
+netstat -na | Select-String "8080"
+```
