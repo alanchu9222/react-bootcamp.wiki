@@ -101,7 +101,12 @@ Then I should see my account
 ```
 * Note: All tests in the TEST FOLDER are run concurrently when webdriver is executed
 ### Setup WebDriver IO to run Selenium Standalone Automatically
-
+* Test Runner Services
+* This service helps you to run Selenium seamlessly when running tests with the WDIO testrunner. It uses the well known selenium-standalone NPM package that automatically sets up the standalone server and all required driver for you.
+* By default, google chrome, firefox and phantomjs are available when installed on the host system.
+```
+services:['selenium-standalone'],
+```
 ## 3. Setup Babel - to support ES6 Testscripts : https://webdriver.io/docs/babel.html
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/register
