@@ -30,7 +30,8 @@
 npm i --save-dev webdriverio @wdio/cli mocha selenium-standalone 
 @wdio/selenium-standalone-service
 ```
-## 2. **Create wdio config file:** specify the base URL and location of test scripts = ./test/**/*.js
+## 2. **Create wdio config file:** 
+### Specify the base URL and location of test scripts = ./test/**/*.js
 ```
 C:\Users\alan\Desktop\webDriverV5> ./node_modules/.bin/wdio config
 
@@ -80,7 +81,7 @@ When I enter valid credentials
 Then I should see my account
 ```
 * Cucumber not suitable for describing all possible behaviours required in a proper integration/end to end test (too cumbersome)
-### WebdriverIO Code (Without test framework)
+### WebdriverIO Code Example (Without test framework)
 ```
   browser.url("http://www.webdriveruniversity.com")
   .click("#login-portal")
