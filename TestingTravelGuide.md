@@ -120,6 +120,7 @@ before: function() {
 },
 ```
 * Look for mochaOpts
+* To compile the code with BABEL - before running the MOCHA test scripts
 ```
     mochaOpts: {
         ui: 'bdd',
