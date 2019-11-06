@@ -1,0 +1,2 @@
+* [What is DevOps](https://youtu.be/_I94-tJlovg)
+* Devops Integrates Dev and Ops teams - to improve collaboration and productivity by automating infrastructure, workflows and continuously measuring application performance.
