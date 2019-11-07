@@ -106,3 +106,6 @@
 @ [Windows10](https://github.com/alanchu9222/react-bootcamp/wiki/Windows10)
 @ [DevOps](https://github.com/alanchu9222/react-bootcamp/wiki/DevOps)
 @ [Mocha](https://github.com/alanchu9222/react-bootcamp/wiki/Mocha)
+@ [Nightly Build](https://github.com/alanchu9222/react-bootcamp/wiki/NightlyBuild)
+@ [Nightly Test](https://github.com/alanchu9222/react-bootcamp/wiki/NightlyTest)
+@ [Nightly Deploy](https://github.com/alanchu9222/react-bootcamp/wiki/NightlyDeploy)
