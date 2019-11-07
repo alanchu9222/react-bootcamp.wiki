@@ -50,6 +50,7 @@ describe("Test webdriveruni home page", () => {
   });
 });
 ```
+# How to Write Tests
 ### Before Each, After Each
 ```
 describe('WebSocket test', function() {
