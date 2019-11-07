@@ -91,7 +91,10 @@ describe('WebSocket test', function() {
 4. Test the reducer
 * Example: for a given TYPE, PAYLOAD, check that the state has changed accordingly 
 
-### How to Decide What to test
+## How to Decide What to test
+### Make a list of the components 
+* Each component has a responsibility - this responsibility is what we are going to test
+* Example of what to test...
 1. Test all actions-creators/Reducer
 2. When user logs in - show cards
 3. When user logs out - clear cards
