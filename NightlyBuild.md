@@ -10,10 +10,22 @@
 c:\work\jenkins
 java -jar jenkins.war --httpPort=5555
 ```
+* Install additional plugins: Install the following plugins: nodeJS, html Publisher, post build Task
+* Setup Environmemt variables(note forward slash used for paths): 
+```
+Name: PATH
+Value: $PATH:C:/Program Files/nodejs/node_modules/npm/bin
+```
 2. Create Freestyle Project - Nightly Build
 3. TAB: Build Triggers 
 * Poll SCM
-* Schedule = *5/****
+* Schedule = */5 * * * *
 4. TAB: Build Management
 * Select GIT
-* Repository URL: 
+* Repository URL: https://github.com/alanchu9222/kiwiscout.git
+* Add credentials
+* Credentials Provider: Jenkins
+* Specify username/password for GIT
+5. TAB: Build
+* Execute Shell
+* npm install
