@@ -202,13 +202,13 @@ describe("Test webdriveruni home page", () => {
 
 
 # Seven Steps to Automate with Jenkins
-1. Download and install war file from jenkins.io to desktop
+### 1. Download and install war file from jenkins.io to desktop
 ```
 java -jar jenkins.war --httpPort=5555
 ```
 * Install standard plugins. Setup admin user and password
-2. Install the following plugins: nodeJS, html Publisher, post build Task
-3. Align Jenkins with nodeJS: Global tool configuration
+### 2. Install the following plugins: nodeJS, html Publisher, post build Task
+### 3. Align Jenkins with nodeJS: Global tool configuration
 ```
 Name: Node
 Install automatically
@@ -230,7 +230,7 @@ Global npm refresh hours: 72
 ```
 C:\Windows\system32\cmd.exe
 ```
-4. Trigger test using jenkins
+### 4. Trigger test using jenkins
 * CREATE NEW JOB - FREESTYLE PROJECT - Name: Webdriver University
 * Click on ADVANCED button: Use custom workspace (Checkbox)
 ```
@@ -238,7 +238,7 @@ Directory: C:/Users/alan/Desktop/webDriverV5/node_modules/.bin
 Name: Webdriver IO Framework
 ```
 * Specify path of the test scripts - use forward slash
-5. Configure the JOB
+### 5. Configure the JOB
 * Select Configure (Gear Icon on left panel)
 * Checkbox - This project is parameterized
 * Add Parameter
@@ -246,13 +246,13 @@ Name: Webdriver IO Framework
 * Name: baseUrl
 * Value: http://www.webdriveruniversity.com
 * Checkbox - GIT Repository - To setup the github project association
-6. Configure the JOB - Build Section
+### 6. Configure the JOB - Build Section
 * Execute Shell
 ```
 npm install
 npm test -- --baseUrl="$baseUrl"
 ```
-7. 
+### 7. 
 
 # Seven steps to Test Automation Reporting - Junit/Json/Allure
 1. wdio.config.js
