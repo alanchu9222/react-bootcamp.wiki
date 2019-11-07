@@ -3,6 +3,7 @@
 * [Create Image v1](https://www.youtube.com/watch?v=JxYAFVAKVrc)
 * [Create Image v2](https://www.youtube.com/watch?v=Kc2xiAWw3Xg)
 * [Create Image Article](https://mherman.org/blog/dockerizing-a-react-app/)
+* Dockerfile
 ```
 # base image
 FROM node:12.2.0-alpine
@@ -21,8 +22,44 @@ RUN npm install react-scripts@3.0.1 -g --silent
 # start app
 CMD ["npm", "start"]
 ```
+* Build and Run command:
+```
+docker build -t travel-guide:dev .
+docker run -v ${PWD}:/app -v /app/node_modules -p 3001:3000 --rm travel-guide:dev
+docker run -it -v ${PWD}:/app -v /app/node_modules -p 3001:3000 --rm travel-guide:dev
+```
+* The -it runs Docker interactively (so you get a pseudo-TTY with STDIN). The --rm causes Docker to automatically remove the container when it exits.
 
-### Step 2 Publish image
+### Step 2 Production image
+
+* Dockerfile-prod
+```
+# build environment
+FROM node:12.2.0-alpine as build
+WORKDIR /app
+ENV PATH /app/node_modules/.bin:$PATH
+COPY package.json /app/package.json
+RUN npm install --silent
+RUN npm install react-scripts@3.0.1 -g --silent
+COPY . /app
+RUN npm run build
+
+# production environment
+FROM nginx:1.16.0-alpine
+COPY --from=build /app/build /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+```
+* Build the production image
+```
+$ docker build -f Dockerfile-prod -t sample:prod .
+```
+* Run he production image
+```
+docker run -it -p 80:80 --rm sample:prod
+```
+
+### Step 3 Publish image
 * [Publish Image](https://youtu.be/o9G0PJg72UE)
 ### Step 3 Deploy to Heroku
 * [Deploy Heroku](https://youtu.be/tTwGdUTR5h8)
