@@ -224,7 +224,7 @@ Global npm refresh hours: 72
 * Note - Forward slash
 * Note- Bower is a package manager
 * Note- Grunt is a task runner
-* This error was encountered and to remedy this follow the instructions below
+### This error was encountered and to remedy this follow the instructions below
 * Error: java.io.IOException: Cannot run program “sh”
 * In Manage Jenkins -> Configure System -> Shell, set the shell path as
 ```
