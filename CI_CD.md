@@ -38,7 +38,7 @@ http://localhost:8080
 ### Step 3: Create pipeline project in github
 
 1. Give project a name, and select "CREATE PIPELINE". Provide description: simple 3 stage pipeline for react application.
-2. Definition = Pipeline script from SCM
+2. TAB Pipeline: Definition = Pipeline script from SCM
 3. SCM = GIT
 4. Repo URL: This is the path inside the docker Image that is mapped to my localdrive /Documents/GitHub/simple-node-js-react-npm-app
 ```
