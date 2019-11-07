@@ -224,6 +224,12 @@ Global npm refresh hours: 72
 * Note - Forward slash
 * Note- Bower is a package manager
 * Note- Grunt is a task runner
+* This error was encountered and to remedy this follow the instructions below
+* Error: java.io.IOException: Cannot run program “sh”
+* In Manage Jenkins -> Configure System -> Shell, set the shell path as
+```
+C:\Windows\system32\cmd.exe
+```
 4. Trigger test using jenkins
 * CREATE NEW JOB - FREESTYLE PROJECT - Name: Webdriver University
 * Click on ADVANCED button: Use custom workspace (Checkbox)
