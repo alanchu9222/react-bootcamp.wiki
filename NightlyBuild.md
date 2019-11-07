@@ -10,4 +10,10 @@
 c:\work\jenkins
 java -jar jenkins.war --httpPort=5555
 ```
-2.
+2. Create Freestyle Project - Nightly Build
+3. TAB: Build Triggers 
+* Poll SCM
+* Schedule = *5/****
+4. TAB: Build Management
+* Select GIT
+* Repository URL: 
