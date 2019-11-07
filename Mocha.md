@@ -3,17 +3,18 @@
 * [Test Driven Development @4:40](https://www.youtube.com/watch?v=1JLG2tl3r9M&t=280)
 * Create file: index_test.js
 
-### 2 Create test: 
-* Each with three parts (1) Describe - group of tests (2) it - one test (3) Expect - a single assertion about a test
-```
-describe('Local travel guide', ()=>{})
-it('Login test', ()=>{})
-expect(component.find('.comment-box')).to.exist;
-```
+### 2 Setup Test Env to run like a browser in Command Line: 
+* Install jsdom, jQuery
 
-### 3
-### 4
-### 5
+### 3 Build helper function to render to the fake DOM
+* react-add-ons-test-utils
+* react-dom
+
+### 4 Build a helper function that simulates events and attach to jQuery Object
+* React testutils has a simulate function
+### 5 Setup Chai Jquery
+* Install chai, chai-jquery
+
 ### 6
 ### 7
 
@@ -26,6 +27,12 @@ expect(component.find('.comment-box')).to.exist;
 * Gives us 'Expect'
 * Is a library for writing Tests
 * Is a library for writing Assertions
+```
+describe('Local travel guide', ()=>{})
+it('Login test', ()=>{})
+expect(component.find('.comment-box')).to.exist;
+```
+
 ### Installing mocha
 * npm install -save-dev mocha
 * Mocha file
@@ -83,4 +90,11 @@ describe('WebSocket test', function() {
 * Example: when the action creator is called, check that the TYPE and PAYLOAD is as expected
 4. Test the reducer
 * Example: for a given TYPE, PAYLOAD, check that the state has changed accordingly 
+
+### How to Decide What to test
+1. Test all actions-creators/Reducer
+2. When user logs in - show cards
+3. When user logs out - clear cards
+4. When user selects place - show places
+5. When user selects main - show cards
 
