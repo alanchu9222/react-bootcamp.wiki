@@ -52,13 +52,52 @@ CMD ["nginx", "-g", "daemon off;"]
 ```
 * Build the production image
 ```
-$ docker build -f Dockerfile-prod -t sample:prod .
+docker build -f Dockerfile-prod -t travel-guide:prod . 
 ```
 * Run he production image
 ```
 docker run -it -p 80:80 --rm sample:prod
 ```
+* With react router use the following instead
+```
+# build environment
+FROM node:12.2.0-alpine as build
+WORKDIR /app
+ENV PATH /app/node_modules/.bin:$PATH
+COPY package.json /app/package.json
+RUN npm install --silent
+RUN npm install react-scripts@3.0.1 -g --silent
+COPY . /app
+RUN npm run build
 
+# production environment
+FROM nginx:1.16.0-alpine
+COPY --from=build /app/build /usr/share/nginx/html
+RUN rm /etc/nginx/conf.d/default.conf
+COPY nginx/nginx.conf /etc/nginx/conf.d
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+```
+* Create file in nginx folder called nginx.conf
+```
+server {
+
+  listen 80;
+
+  location / {
+    root   /usr/share/nginx/html;
+    index  index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+
+  error_page   500 502 503 504  /50x.html;
+
+  location = /50x.html {
+    root   /usr/share/nginx/html;
+  }
+
+}
+```
 ### Step 3 Publish image
 * [Publish Image](https://youtu.be/o9G0PJg72UE)
 ### Step 3 Deploy to Heroku
