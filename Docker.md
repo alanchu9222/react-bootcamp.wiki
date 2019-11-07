@@ -1,7 +1,27 @@
 # Docker - Deployment in 7 steps
 ### Step 1 Create image
-* [Create Image](https://www.youtube.com/watch?v=JxYAFVAKVrc)
-* [Create Image](https://www.youtube.com/watch?v=Kc2xiAWw3Xg)
+* [Create Image v1](https://www.youtube.com/watch?v=JxYAFVAKVrc)
+* [Create Image v2](https://www.youtube.com/watch?v=Kc2xiAWw3Xg)
+* [Create Image Article](https://mherman.org/blog/dockerizing-a-react-app/)
+```
+# base image
+FROM node:12.2.0-alpine
+
+# set working directory
+WORKDIR /app
+
+# add `/app/node_modules/.bin` to $PATH
+ENV PATH /app/node_modules/.bin:$PATH
+
+# install and cache app dependencies
+COPY package.json /app/package.json
+RUN npm install --silent
+RUN npm install react-scripts@3.0.1 -g --silent
+
+# start app
+CMD ["npm", "start"]
+```
+
 ### Step 2 Publish image
 * [Publish Image](https://youtu.be/o9G0PJg72UE)
 ### Step 3 Deploy to Heroku
