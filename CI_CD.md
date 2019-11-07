@@ -110,6 +110,6 @@ pipeline {
             }
         }
 ```
-### Step 7 Running the test 
+### Step 7 Scheduling the test
 1. Load Jenkins
 
