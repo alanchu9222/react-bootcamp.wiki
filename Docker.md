@@ -10,6 +10,9 @@
 ### Step 4 Automate with Jenkins
 * [Automatic Deploy with Heroku](https://www.youtube.com/watch?v=kKytd5laE8Q&t=736)
 
+### Step 5 CI/CD with Jenkins Pipeline
+* [CI/CD with Jenkins Pipeline](https://youtu.be/gdbA3vR2eDs)
+
 # Docker - enable disk sharing
 * Docker settings/Shared Drives/ Select C: drive for sharing
 * Test that it works
