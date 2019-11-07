@@ -229,6 +229,8 @@ Global npm refresh hours: 72
 * In Manage Jenkins -> Configure System -> Shell, set the shell path as
 ```
 C:\Windows\system32\cmd.exe
+or
+C:\Program Files\Git\bin
 ```
 ### 4. Trigger test using jenkins
 * CREATE NEW JOB - FREESTYLE PROJECT - Name: Webdriver University
