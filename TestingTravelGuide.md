@@ -18,6 +18,7 @@
 * [Run tests locally when github commit detected, deploy on heroku](https://dzone.com/articles/setting-up-jenkins-to-deploy-to-heroku)
 * [Webdriver - pytest- circleCI](https://medium.com/faun/in-order-to-create-automated-testing-in-a-continuous-integration-environment-you-will-need-to-35d9952ccca4)
 * [E2E - gitlab ci/cd with WDIO](https://docs.gitlab.com/ee/ci/examples/end_to_end_testing_webdriverio/)
+* [UNIT and INTEGRATION TEST - to add to jenkins](https://www.youtube.com/watch?v=EgJZv9Iyj-E)
 # Test overview
 1. End to End: Web Driver
 2. Javascript: Enzyme - Jest/Mocha
