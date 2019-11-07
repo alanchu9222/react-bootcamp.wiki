@@ -1,3 +1,15 @@
+# Docker - Deployment in 7 steps
+### Step 1 Create image
+* [Create Image](https://www.youtube.com/watch?v=JxYAFVAKVrc)
+* [Create Image](https://www.youtube.com/watch?v=Kc2xiAWw3Xg)
+### Step 2 Publish image
+* [Publish Image](https://youtu.be/o9G0PJg72UE)
+### Step 3 Deploy to Heroku
+* [Deploy Heroku](https://youtu.be/tTwGdUTR5h8)
+
+### Step 4 Automate with Jenkins
+* [Automatic Deploy with Heroku](https://www.youtube.com/watch?v=kKytd5laE8Q&t=736)
+
 # Docker - enable disk sharing
 * Docker settings/Shared Drives/ Select C: drive for sharing
 * Test that it works
