@@ -1,3 +1,6 @@
+* CI_CD_Deploy to Docker Hub -> Heroku
+* [Deploy Via Docker Hub](https://www.youtube.com/watch?v=gdbA3vR2eDs&yt=61)
+
 * 40 minute tutorial
 * [JENKINS TUTORIAL](https://jenkins.io/doc/tutorials/build-a-node-js-and-react-app-with-npm/)
 * Resources
