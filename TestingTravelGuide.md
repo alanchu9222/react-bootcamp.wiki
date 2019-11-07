@@ -238,7 +238,7 @@ Name: Webdriver IO Framework
 * Add Parameter
 * Select STRING parameter
 * Name: baseUrl
-* Value: 
+* Value: http://www.webdriveruniversity.com
 * Checkbox - GIT Repository - To setup the github project association
 6. Configure the JOB - Build Section
 * Execute Shell
