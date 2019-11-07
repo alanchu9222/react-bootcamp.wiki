@@ -27,8 +27,10 @@
 # Execute and maintain Jenkins on localhost
 1. Run Jenkins 
 ```
+java -jar jenkins.war --httpPort=5555
 ```
-2.
+2. Setup a project
+
 
 
 # Seven Steps to Automate End to End Testing (Gianni Bruno)
