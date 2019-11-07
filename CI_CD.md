@@ -31,6 +31,9 @@ http://localhost:8080
 1. Go to: https://github.com/jenkins-docs/simple-node-js-react-npm-app
 2. Press the fork button: to create an instance in my github account
 3. Git clone to local work directory
+```
+\Users\alan\Documents\GitHub
+```
 
 ### Step 3: Create pipeline project in github
 
