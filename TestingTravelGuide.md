@@ -22,32 +22,30 @@ import Flash from "../components/Flash";
 import Update from "../components/U_update";
 import Delete from "../components/U_delete";
 
+beforeEach(() => {
+  wrapped = shallow(<App />);
+});
+
 it("shows a navbar ", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(NavBar).length).toEqual(1);
 });
 
 it("contains flash box", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(Flash).length).toEqual(1);
 });
 
 it("contains delete component", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(Delete).length).toEqual(1);
 });
 
 it("contains update component", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(Update).length).toEqual(1);
 });
 
 it("contains travel cards component", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(TravelCards).length).toEqual(1);
 });
 it("contains travel plan component", () => {
-  const wrapped = shallow(<App />);
   expect(wrapped.find(TravelPlan).length).toEqual(1);
 });
 
@@ -58,7 +56,20 @@ npm run test
 ```
 4. Dealing with Redux. Test generate this error message:
 *  Invariant Violation: Could not find "store" in the context of "Connect(NavBar)". Either wrap the root component in a <Provider>, or pass a custom React context provider to <Provider> and the corresponding React context consumer to Connect(NavBar) in connect options.
+* Create Root.js
+```
+import React from "react";
+import { Provider } from "react-redux";
+import { createStore, applyMiddleware } from "redux";
+import thunk from "redux-thunk";
+import reducers from "./reducers";
 
+export default ({ children, initialState = {} }) => {
+  const store = createStore(reducers, initialState, applyMiddleware(thunk));
+  return <Provider store={store}>{children}</Provider>;
+};
+
+```
 5. Add test for asynchronous event
 6. Add test for menu selection event handling
 7. Trigger from Jenkins
