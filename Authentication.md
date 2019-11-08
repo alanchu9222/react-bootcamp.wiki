@@ -1,3 +1,6 @@
+## Whats the diff between Cookie based and Token based Authentication
+* Get answer from Grider - advanced redux course
+
 ## Firebase Authentication (Ref: Net Ninja #2)
 1. FrontEnd connects to back via Firebase SDK
 2. User sign-up or login form captures user credentials
