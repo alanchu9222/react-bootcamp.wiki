@@ -95,6 +95,7 @@ describe('WebSocket test', function() {
 ### Black box testing
 1. The tests shall not have any knowledge of the internal workings of the component under test
 2. The test only checks the inputs and outputs
+3. This makes the test suite scale-able - we are working at a higher level of abstraction
 
 ### Make a list of the components 
 * Each component has a responsibility - this responsibility is what we are going to test
