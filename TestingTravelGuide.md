@@ -56,10 +56,12 @@ it("contains travel plan component", () => {
 ```
 npm run test
 ```
-4. Add test for asynchronous event
-5. Add test for menu selection event handling
-6. Trigger from Jenkins
-7. Deploy after Test
+4. Dealing with Redux. Test generate this error message:
+*  Invariant Violation: Could not find "store" in the context of "Connect(NavBar)". Either wrap the root component in a <Provider>, or pass a custom React context provider to <Provider> and the corresponding React context consumer to Connect(NavBar) in connect options.
+
+5. Add test for asynchronous event
+6. Add test for menu selection event handling
+7. Trigger from Jenkins
 
 ### References
 * [Forbes Lindsay](https://youtu.be/veb-xTGZulY)
