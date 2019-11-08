@@ -107,3 +107,7 @@ describe('WebSocket test', function() {
 4. When user selects place - show places
 5. When user selects main - show cards
 
+## Enzyme - types of rendering
+1. Static - return html only
+2. Shallow - not including childeren
+3. Full DOM - entire dom - is modifyable
