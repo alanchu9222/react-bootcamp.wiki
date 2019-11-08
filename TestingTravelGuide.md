@@ -1,4 +1,4 @@
-# Seven Steps to Unit and Integration Testing
+# Seven Steps to Automated Integration Test
 1. Create the directory __tests__
 2. Setup enzyme library
 ```
