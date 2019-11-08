@@ -1,3 +1,65 @@
+# Seven Steps to Unit and Integration Testing
+1. Create the directory __tests__
+2. Setup enzyme library
+```
+npm install enzyme enzyme-adapter-react-16
+```
+* Inside src directory create file setupTests.js
+```
+import Enzyme from "enzyme";
+import Adapter from "enzyme-adapter-react-16";
+Enzyme.configure({ adapter: new Adapter() });
+```
+3. Create App.test.js inside the __tests__ directory
+```
+import React from "react";
+import App from "../App";
+import { shallow } from "enzyme";
+import NavBar from "../components/NavBar";
+import TravelPlan from "../components/TravelPlan";
+import TravelCards from "../components/TravelCards";
+import Flash from "../components/Flash";
+import Update from "../components/U_update";
+import Delete from "../components/U_delete";
+
+it("shows a navbar ", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(NavBar).length).toEqual(1);
+});
+
+it("contains flash box", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(Flash).length).toEqual(1);
+});
+
+it("contains delete component", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(Delete).length).toEqual(1);
+});
+
+it("contains update component", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(Update).length).toEqual(1);
+});
+
+it("contains travel cards component", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(TravelCards).length).toEqual(1);
+});
+it("contains travel plan component", () => {
+  const wrapped = shallow(<App />);
+  expect(wrapped.find(TravelPlan).length).toEqual(1);
+});
+
+```
+3. Run tests
+```
+npm run test
+```
+4. Add test for asynchronous event
+5. Add test for menu selection event handling
+
+### References
 * [Forbes Lindsay](https://youtu.be/veb-xTGZulY)
 * [Jeremy Fairbanks](https://youtu.be/Eakp29J38YA)
 * [Coder Journey](https://www.youtube.com/watch?v=f6Uk0qS_Lho&yt=436s)
