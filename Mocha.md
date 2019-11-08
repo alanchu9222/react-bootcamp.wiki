@@ -92,6 +92,10 @@ describe('WebSocket test', function() {
 * Example: for a given TYPE, PAYLOAD, check that the state has changed accordingly 
 
 ## How to Decide What to test
+### Black box testing
+1. The tests shall not have any knowledge of the internal workings of the component under test
+2. The test only checks the inputs and outputs
+
 ### Make a list of the components 
 * Each component has a responsibility - this responsibility is what we are going to test
 * Example of what to test...
