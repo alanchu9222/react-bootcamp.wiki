@@ -108,6 +108,6 @@ describe('WebSocket test', function() {
 5. When user selects main - show cards
 
 ## Enzyme - types of rendering
-1. Static - return html only
+1. Static - return html only - does not respond to events
 2. Shallow - not including childeren
-3. Full DOM - entire dom - is modifyable
+3. Full DOM - entire dom - is modifyable - responds to events
