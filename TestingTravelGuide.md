@@ -58,6 +58,8 @@ npm run test
 ```
 4. Add test for asynchronous event
 5. Add test for menu selection event handling
+6. Trigger from Jenkins
+7. Deploy after Test
 
 ### References
 * [Forbes Lindsay](https://youtu.be/veb-xTGZulY)
