@@ -43,7 +43,7 @@
 * [Node JS](https://github.com/alanchu9222/react-bootcamp/wiki/Node-JS)
 * [RESTful Convention](https://github.com/alanchu9222/react-bootcamp/wiki/RESTfulConvention)
 * [CI](https://github.com/alanchu9222/react-bootcamp/wiki/CI)
-* [Mocha/Jasmine](https://github.com/alanchu9222/react-bootcamp/wiki/Mocha)
+* [Jest/Enzyme/Mocha/Jasmine](https://github.com/alanchu9222/react-bootcamp/wiki/Mocha)
 * [Git](https://github.com/alanchu9222/react-bootcamp/wiki/Git)
 * [Heroku](https://github.com/alanchu9222/react-bootcamp/wiki/Heroku)
 * [GitHubPages](https://github.com/alanchu9222/react-bootcamp/wiki/GitHubPages)
