@@ -70,6 +70,22 @@ export default ({ children, initialState = {} }) => {
 };
 
 ```
+* Updated index.js
+```
+import React from "react";
+import ReactDOM from "react-dom";
+import Root from "./Root";
+import "./index.css";
+
+import App from "./App";
+ReactDOM.render(
+  <Root>
+    <App />
+  </Root>,
+  document.querySelector("#root")
+);
+
+```
 5. Add test for asynchronous event
 6. Add test for menu selection event handling
 7. Trigger from Jenkins
