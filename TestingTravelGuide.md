@@ -186,8 +186,8 @@ describe("Add coordinates actions", () => {
 });
 
 ```
-6. Add test for menu selection event handling
-7. Trigger from Jenkins
+### 6. Add test for menu selection event handling
+### 7. Trigger from Jenkins
 
 ### References
 * [Forbes Lindsay](https://youtu.be/veb-xTGZulY)
