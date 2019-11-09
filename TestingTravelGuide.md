@@ -1,6 +1,6 @@
 # Seven Steps to Automated Integration (& Unit) Test
-1. Create the directory __tests__
-2. Setup enzyme library
+### 1. Create the directory __tests__
+### 2. Setup enzyme library
 ```
 npm install enzyme enzyme-adapter-react-16
 ```
@@ -10,7 +10,7 @@ import Enzyme from "enzyme";
 import Adapter from "enzyme-adapter-react-16";
 Enzyme.configure({ adapter: new Adapter() });
 ```
-3. Create App.test.js inside the __tests__ directory
+### 3. Create App.test.js inside the __tests__ directory
 ```
 import React from "react";
 import App from "../App";
@@ -50,11 +50,11 @@ it("contains travel plan component", () => {
 });
 
 ```
-3. Run tests
+### 3. Run tests
 ```
 npm run test
 ```
-4. Dealing with Redux. Test generate this error message:
+### 4. Dealing with Redux. Test generate this error message:
 *  Invariant Violation: Could not find "store" in the context of "Connect(NavBar)". Either wrap the root component in a <Provider>, or pass a custom React context provider to <Provider> and the corresponding React context consumer to Connect(NavBar) in connect options.
 * Create Root.js
 ```
@@ -86,12 +86,18 @@ ReactDOM.render(
 );
 
 ```
-5. Add test for asynchronous event 
-* moxios
-* redux-mock-store
+### 5. Add test for asynchronous event 
+* npm install moxios redux-mock-store
 * Note: The "done" callback informs Jest that the function is not done until -explicitly informed in the code sequence 
 * Note: toEqual - very useful to compare objects 
 *      expect(store.getActions()).toEqual(expectedActions);
+* Note: specify the stub request using regexp
+* Begin and end with /
+* Use escape character \ to precede / within the regexp expression
+* Use .* to indicate multiple wildcard characters that follow the base url string "https://us1.locationiq.com"
+```
+    moxios.stubRequest(/https:\/\/us1.locationiq.com.*/, {
+```
 * GetCoordinates.test.js
 ```
 import configureMockStore from "redux-mock-store";
