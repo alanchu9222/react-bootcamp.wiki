@@ -90,9 +90,9 @@ ReactDOM.render(
 * moxios
 * redux-mock-store
 * Note: The "done" callback informs Jest that the function is not done until -explicitly informed in the code sequence 
-* Note: toEquals - very useful to compare objects 
+* Note: toEqual - very useful to compare objects 
 *      expect(store.getActions()).toEqual(expectedActions);
-
+* GetCoordinates.test.js
 ```
 import configureMockStore from "redux-mock-store";
 import thunk from "redux-thunk";
