@@ -39,7 +39,7 @@ export default createBrowserHistory();
 * "history" is included with the npm installation of react-router-dom
 * App.js
 ```
-import history from "../history";
+import history from "./history";
 ```
 * Rewrite App.js with Router instead of Browser Router
 
