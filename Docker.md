@@ -32,7 +32,7 @@ heroku stack:set container
 ```
 4. Deploy
 ```
-git push heroku master
+heroku container:push web --app mighty-shelf-95578
 ```
 
 # Docker - Deployment in 7 steps
