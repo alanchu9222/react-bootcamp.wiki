@@ -1,7 +1,7 @@
 ![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide.jpg?raw=true)
 ![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide-auth.jpg?raw=true)
 ### Locations on work machine
-1. user/documents/github/kiwiscout (Jenkins experiment)
+1. user/documents/github/kiwiscout (Jenkins experiment) (Gitlab Experiment) - Most up to date
 2. work/react-bootcamp/10-kiwiplanner (Gitlab experiement)
 3. work/heroku_deployment/local-travel-guide (gitlab to heroku)
 
