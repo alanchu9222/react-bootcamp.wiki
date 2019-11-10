@@ -1,9 +1,9 @@
 ![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide.jpg?raw=true)
 ![](https://github.com/alanchu9222/react-bootcamp/blob/master/image_repo/travel-guide-auth.jpg?raw=true)
 ### Locations on work machine
-1. user/documents/github/kiwiscout
-2. work/react-bootcamp/10-kiwiplanner
-3. work/heroku_deployment/local-travel-guide
+1. user/documents/github/kiwiscout (Jenkins experiment)
+2. work/react-bootcamp/10-kiwiplanner (Gitlab experiement)
+3. work/heroku_deployment/local-travel-guide (gitlab to heroku)
 
 # SEO for React Applications
 * You should at least use prerendering or server-side rendering to make SPA content easier to discover, understand, and index for search engines.
