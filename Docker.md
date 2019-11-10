@@ -31,9 +31,11 @@ heroku apps:info
 heroku stack:set container
 ```
 4. Deploy with command line
-[Deploy from command line](https://medium.com/travis-on-docker/how-to-run-dockerized-apps-on-heroku-and-its-pretty-great-76e07e610e22)
+* [Deploy from command line](https://medium.com/travis-on-docker/how-to-run-dockerized-apps-on-heroku-and-its-pretty-great-76e07e610e22)
 ```
 heroku container:push web --app mighty-shelf-95578
+heroku container:releae web --app mighty-shelf-95578
+heroku open
 ```
 5. Deploy with Gitlab
 * [deploy with gitlab](https://medium.com/@nieldw/use-gitlab-ci-to-deploy-docker-images-to-heroku-4e544a3a3c38)
