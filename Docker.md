@@ -17,9 +17,22 @@ git push heroku master
 ```
 build:
   docker:
-    web: Dockerfile-prod
+    web: Dockerfile.heroku
+
 run:
-  web: docker run -it -p 80:80 --rm sample:prod
+  web: serve -s build -l $PORT
+```
+* Dockerfile.heroku
+```
+FROM node:12.2.0-alpine as build
+WORKDIR /app
+ENV PATH /app/node_modules/.bin:$PATH
+COPY package.json /app/package.json
+RUN npm config set unsafe-perm true
+RUN npm install --silent
+RUN npm install react-scripts@3.0.1 -g --silent
+COPY . /app
+RUN npm run build
 ```
 3. Set the stack of the app to container
 * Check existing stack
