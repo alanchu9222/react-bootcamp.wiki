@@ -5,7 +5,22 @@ heroku login
 heroku create
 heroku apps:rename kiwiscout --app intense-sierra-96556
 ```
-2.
+2. Add and commit heroku.yml file
+```
+build:
+  docker:
+    web: Dockerfile-prod
+run:
+  web: docker run -it -p 80:80 --rm sample:prod
+```
+3. Set the stack of the app to container
+```
+heroku stack:set container
+```
+4. Deploy
+```
+git push heroku master
+```
 
 # Docker - Deployment in 7 steps
 ### Step 1 Create image
