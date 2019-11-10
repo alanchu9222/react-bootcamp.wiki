@@ -5,6 +5,14 @@ heroku login
 heroku create
 heroku apps:rename kiwiscout --app intense-sierra-96556
 ```
+* To select a remote
+```
+heroku git:remote -a thawing-inlet-61413
+```
+* To test the remote with Linux Stack
+```
+git push heroku master
+```
 2. Add and commit heroku.yml file
 ```
 build:
@@ -14,6 +22,11 @@ run:
   web: docker run -it -p 80:80 --rm sample:prod
 ```
 3. Set the stack of the app to container
+* Check existing stack
+```
+heroku apps:info
+```
+* Select docker container stack
 ```
 heroku stack:set container
 ```
