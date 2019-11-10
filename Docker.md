@@ -1,3 +1,12 @@
+# Docker - Deployment in Heroku
+1. Create Heroku Remote
+```
+heroku login
+heroku create
+heroku apps:rename kiwiscout --app intense-sierra-96556
+```
+2.
+
 # Docker - Deployment in 7 steps
 ### Step 1 Create image
 * [Create Image v1](https://www.youtube.com/watch?v=JxYAFVAKVrc)
