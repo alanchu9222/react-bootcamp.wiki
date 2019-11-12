@@ -23,6 +23,7 @@
 * [Redux Boilerplate](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxBoilerplate)
 * [Redux Dev Tools](https://github.com/alanchu9222/react-bootcamp/wiki/ReduxDevTools)
 * [Redux Router Dom](https://github.com/alanchu9222/react-bootcamp/wiki/ReactRouterDom)
+* [WebPack](https://github.com/alanchu9222/react-bootcamp/wiki/WebPack)
 * [AWS](https://github.com/alanchu9222/react-bootcamp/wiki/AWS)
 * [Docker](https://github.com/alanchu9222/react-bootcamp/wiki/Docker)
 * [Kubernetes](https://github.com/alanchu9222/react-bootcamp/wiki/Kubernetes)
