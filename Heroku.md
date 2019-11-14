@@ -2,8 +2,8 @@
 * Github pages is faster since it is not based on dynos
 * Move react apps to github pages
 * There is a workaround for keeping the dyno alive and no going to sleep for a server based application
-* [How to prevent Heroku app from going to sleep (node applicationa)](https://hackernoon.com/how-to-prevent-your-free-heroku-dyno-from-sleeping-dggxo3bi2)
-
+* [How to prevent Heroku app from going to sleep (node application)](https://hackernoon.com/how-to-prevent-your-free-heroku-dyno-from-sleeping-dggxo3bi2)
+* Simple step to deploy React App on github pages [Heroku-React-Deploy](https://reactgo.com/deploy-react-app-github-pages/)
 # Deploy for production on Heroku
 * [Deploy with serve package](https://medium.com/quick-code/deploying-production-build-of-react-app-to-heroku-2548d8bf6936)
 * [Jeremy Gottfried](https://medium.com/jeremy-gottfrieds-tech-blog/tutorial-how-to-deploy-a-production-react-app-to-heroku-c4831dfcfa08)
