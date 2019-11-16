@@ -2,7 +2,7 @@
 1. Immutable - the prop is immutable, the state is mutable
 2. Pure function - has no state. For the same set of inputs, we get the same output. React function component is a good example.
 3. One way data binding - data can only flow one way in react app. From parent to child. From View to Actions. Action to State. State to View. : [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
-4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59)
+4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59) An isomorphic app is a web app that blends a server-rendered web app with a single-page application. On the one hand, we want to take advantage of fast perceived performance and SEO-friendly rendering from the server.
 5. Server side rendering: 
 6. Webpack: module bundler: transpiling, tree shaking, minification, asset management, loader.
 7. Mock refers ti the wireframe
