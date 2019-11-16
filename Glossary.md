@@ -5,9 +5,9 @@
 4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59)
 5. Server side rendering: 
 6. Webpack: module bundler: transpiling, tree shaking, minification, asset management, loader.
-7. Mock
-8. Component Tree
-9.
+7. Mock refers ti the wireframe
+8. Component Tree - refers to react app - component heirarchy
+9. [Deep copy shallow copy](https://we-are.bookmyshow.com/understanding-deep-and-shallow-copy-in-javascript-13438bad941c) - shallow copy - transfers the object pointer addresses. deep copy - transfers the contents of the objects refered to by the pointer.  
 10.
 
 * Mock ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
