@@ -1,7 +1,7 @@
 # Top 10 NEW words for software development - that will expand my horizons
 1. Immutable - the prop is immutable, the state is mutable
 2. Pure function - has no state. For the same set of inputs, we get the same output. React function component is a good example.
-3. One way data binding - data can only flow one way i react app. From parent to child. From View to Actions. Action to State. State to View. : [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
+3. One way data binding - data can only flow one way in react app. From parent to child. From View to Actions. Action to State. State to View. : [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
 4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59)
 5. Server side rendering: 
 6. Webpack: module bundler: transpiling, tree shaking, minification, asset management, loader.
