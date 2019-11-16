@@ -1,4 +1,9 @@
 # Concepts
+### What is a Function
+* Mapping - input arguments to produce an output
+* Procedure - perform a sequence of steps
+* IO - perform IO
+
 ## Javascript
 * JavaScript is a bit like The Faceless Men of the programming world.
 It can be Asynchronous. It can be Functional. It can be Object-oriented. It can be Client-side. It can be Server-side. The list goes on.
