@@ -5,7 +5,7 @@
 4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59) An isomorphic app is a web app that blends a server-rendered web app with a single-page application. On the one hand, we want to take advantage of fast perceived performance and SEO-friendly rendering from the server.
 5. Single Page App: (1) web application where data is loading asynchronously in the background when required rather than a page refresh. Example: travel guide, fetching location data, images, local information happens asynchronously without reloading the web page. (2) html is rendered in the browser or the client instead of the server
 6. Webpack: module bundler: transpiling, tree shaking, minification, asset management, loader.
-7. Mock refers ti the wireframe
+7. Mock refers to the wireframe
 8. Component Tree - refers to react app - component heirarchy
 9. [Deep copy shallow copy](https://we-are.bookmyshow.com/understanding-deep-and-shallow-copy-in-javascript-13438bad941c) - shallow copy - transfers the object pointer addresses. deep copy - transfers the contents of the objects refered to by the pointer.  
 10.
