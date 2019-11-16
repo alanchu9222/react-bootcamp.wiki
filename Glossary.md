@@ -10,8 +10,8 @@
 9.
 10.
 
-* ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
-* ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
+* Mock ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
+* Component Tree ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
 [Front End Language Example](https://tech.small-improvements.com/how-to-migrate-an-angularjs-1-app-to-react/)
 
 # Glossary for Closure and Functional Programming
