@@ -1,3 +1,16 @@
+# Top NEW words for software development - that will expand my horizons
+1. Immutable - the prop is immutable, the state is mutable
+2. Pure function - has no state. For the same set of inputs, we get the same output. React function component is a good example.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+
 # Glossary for Closure and Functional Programming
 * Partial application is a function which has been applied to some, but not yet all of its arguments. In other words, it’s a function which has some arguments fixed inside its closure scope. A function with some of its parameters fixed is said to be partially applied.
 * Currying is the process of taking a function with multiple arguments and turning it into a sequence of functions, each taking one argument.
