@@ -1,17 +1,18 @@
 # Top 10 NEW words for software development - that will expand my horizons
 1. Immutable - the prop is immutable, the state is mutable
 2. Pure function - has no state. For the same set of inputs, we get the same output. React function component is a good example.
-3. One way data binding - data can only flow one way i react app. From parent to child. From View to Actions. Action to State. State to View. 
-* [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
-4. Isomorphic Website: 
-* [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59)
+3. One way data binding - data can only flow one way i react app. From parent to child. From View to Actions. Action to State. State to View. : [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
+4. Isomorphic Website : [isomorphic website](https://medium.com/@ElyseKoGo/an-introduction-to-isomorphic-web-application-architecture-a8c81c42f59)
 5. Server side rendering: 
 6. Webpack: module bundler: transpiling, tree shaking, minification, asset management, loader.
-7.
-8.
+7. Mock
+8. Component Tree
 9.
 10.
 
+* ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
+* ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
+[Front End Language Example](https://tech.small-improvements.com/how-to-migrate-an-angularjs-1-app-to-react/)
 
 # Glossary for Closure and Functional Programming
 * Partial application is a function which has been applied to some, but not yet all of its arguments. In other words, it’s a function which has some arguments fixed inside its closure scope. A function with some of its parameters fixed is said to be partially applied.
