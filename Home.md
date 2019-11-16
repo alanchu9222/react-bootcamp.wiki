@@ -112,4 +112,5 @@
 @ [Nightly Test](https://github.com/alanchu9222/react-bootcamp/wiki/NightlyTest)
 @ [Nightly Deploy](https://github.com/alanchu9222/react-bootcamp/wiki/NightlyDeploy)
 @ [CI CD wth Mocha](https://github.com/alanchu9222/react-bootcamp/wiki/CiCdMocha)
+@ [10 Javascript Videos](https://github.com/alanchu9222/react-bootcamp/wiki/10javascriptVideos)
 
