@@ -1,4 +1,4 @@
-### Testdome Q1:[Q1](https://www.testdome.com/d/react-js-interview-questions/304)
+### Testdome [Q1](https://www.testdome.com/d/react-js-interview-questions/304)
 * The TextInput component renders an input element in the DOM and accepts a ref that is forwarded to that input element. Finish the FocusableInput component:
 * The component should accept a focused prop.
 * When the focused prop is changed from false to true, and the input is not focused, it should receive the focus.
@@ -60,17 +60,40 @@ const rootElement = document.getElementById("root");
 ReactDOM.render(<App />, rootElement);
 ```
 * Lessons learnt
-### 1
+### 1 Refs are initialised at the costructor
+* Original code: 
+```
+  ref = React.createRef();
+```
+* Final code
 ```
   constructor() {
     super();
     this.ref = React.createRef();
   }
 ```
-### 2
+### 2 - Not possible to get the state of the input element (there is no property to indicate it has focus)
+* Use a component state to track the focus() 
 ```
+  componentDidMount() {
+    if (this.props.focused) {
+      this.ref.current.focus();
+      this.setState({ focused: true });
+    }
+  }
+```
+### 3 Use previous state to check the change of state and turn on focus when the focus prop changes
+```
+  componentDidUpdate(prevProps) {
+    if (prevProps.focused !== this.props.focused) {
+      if (this.props.focused) {
+        this.ref.current.focus();
+      }
+    }
+  }
+```
+### 4 Watch how forwardRef is used
+* In this example, the ref is passed down to the input element
+* And used to control it
+### 5 Watch how the Pure Component is used
 
-```
-### 3
-### 4
-### 5
