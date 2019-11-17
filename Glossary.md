@@ -11,6 +11,7 @@
 10. Render. When the state has been updated in React. The component will re-render. Note - the component has rerendered (specific) the UI has re-rendered (weak)
 11. SEO - Search engines cannot index properly dynamic web pages generated through client side rendering
 12. refs - Is used to get a refrence to a DOM node in a react component.
+13. What is redux : a predictable state container for javascript apps. 
 * Mock ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
 * Component Tree ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
 [Front End Language Example](https://tech.small-improvements.com/how-to-migrate-an-angularjs-1-app-to-react/)
