@@ -8,7 +8,7 @@
 7. Mock refers to the wireframe
 8. Component Tree - refers to react app - component heirarchy
 9. [Deep copy shallow copy](https://we-are.bookmyshow.com/understanding-deep-and-shallow-copy-in-javascript-13438bad941c) - shallow copy - transfers the object pointer addresses. deep copy - transfers the contents of the objects refered to by the pointer.  
-10.
+10. Render. When the state has been updated in React. The componet will re-render. Note - the component has rerendered (specific) the UI has re-rendered (weak)
 
 * Mock ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
 * Component Tree ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
