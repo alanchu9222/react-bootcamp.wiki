@@ -10,7 +10,7 @@
 9. [Deep copy shallow copy](https://we-are.bookmyshow.com/understanding-deep-and-shallow-copy-in-javascript-13438bad941c) - shallow copy - transfers the object pointer addresses. deep copy - transfers the contents of the objects refered to by the pointer.  
 10. Render. When the state has been updated in React. The component will re-render. Note - the component has rerendered (specific) the UI has re-rendered (weak)
 11. SEO - Search engines cannot index properly dynamic web pages generated through client side rendering
-12. refs - Is used to get a refrence to a DOM node in a react component.
+12. refs - Is used to get a reference to a DOM node in a react component.
 13. What is redux : a predictable state container for javascript apps. 
 14. Single source of truth - The data is edited only in one place.
 15. Action - payload of information from react application to the store 
