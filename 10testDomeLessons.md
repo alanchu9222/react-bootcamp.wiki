@@ -60,7 +60,7 @@ const rootElement = document.getElementById("root");
 ReactDOM.render(<App />, rootElement);
 ```
 * Lessons learnt
-### 1 Refs are initialised at the costructor
+### 1 Refs are initialised at the constructor
 * Original code: 
 ```
   ref = React.createRef();
