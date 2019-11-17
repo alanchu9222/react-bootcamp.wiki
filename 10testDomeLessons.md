@@ -97,3 +97,5 @@ ReactDOM.render(<App />, rootElement);
 * And used to control it
 ### 5 Watch how the Pure Component is used
 
+### 6 To add focus to the DOM input element. Call the focus() method.
+
