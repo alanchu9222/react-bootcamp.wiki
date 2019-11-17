@@ -1,4 +1,4 @@
-# Top 10 NEW words for software development - that will expand my horizons
+# Top 20 effective words for Front End Development in 2020
 1. Immutable - the prop is immutable, the state is mutable
 2. Pure function - has no state. For the same set of inputs, we get the same output. React function component is a good example.
 3. One way data binding - data can only flow one way in react app. From parent to child. From View to Actions. Action to State. State to View. : [unidirectional flow](https://flaviocopes.com/react-unidirectional-data-flow/)
