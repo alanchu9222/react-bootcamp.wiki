@@ -21,3 +21,4 @@ function ExampleWithManyStates() {
   const [todos, setTodos] = useState([{ text: 'Learn Hooks' }]);
 }
 ```
+* Note: no need to define setAge, setFruit, setTodos
