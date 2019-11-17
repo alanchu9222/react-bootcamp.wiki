@@ -1,3 +1,5 @@
+# DEployment to github pages
+* [Issues deployiment to gh-pages](https://medium.com/@Dragonza/react-router-problem-with-gh-pages-c93a5e243819)
 # Seven steps to port to Router
 * Goal - two routes
 1. main page shows navbar with cards
