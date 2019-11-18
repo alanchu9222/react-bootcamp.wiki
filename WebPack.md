@@ -13,3 +13,6 @@
 * (1:17:13) Html-loader, File-loader, & Clean-webpack 
 * (1:28:17) Multiple Entrypoints & Vendor.js 
 * (1:34:45) Extract CSS & Minify HTML/CSS/JS
+
+* Code commits
+1. 9:01 Initial app code, no webpack
