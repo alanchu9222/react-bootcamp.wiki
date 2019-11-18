@@ -30,6 +30,7 @@
 * [SASS](https://github.com/alanchu9222/react-bootcamp/wiki/Sass)
 * [MERN Stack Deployment](https://github.com/alanchu9222/react-bootcamp/wiki/MernDeployment)
 * [Productivity Notes](https://github.com/alanchu9222/react-bootcamp/wiki/ProductivityNotes)
+* [Webpack](https://github.com/alanchu9222/react-bootcamp/wiki/Webpack)
 
 **Additional Reference**
 * [REST API](https://github.com/alanchu9222/react-bootcamp/wiki/RestApi)
