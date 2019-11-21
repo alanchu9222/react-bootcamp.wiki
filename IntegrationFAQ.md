@@ -11,3 +11,7 @@ Restart the windows PC
 * Note: port number = 9229
 * Note: PID = 17592
 
+### To use the chrome debugger
+* node --inspect=127.0.0.1:9230 index.js
+* Install the chrome debugger
+* 
