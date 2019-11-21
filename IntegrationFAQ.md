@@ -4,3 +4,10 @@
 Restart the windows PC 
 ```
 * [When to use a link and when to use a button](https://getlevelten.com/blog/randall-knutson/design-decisions-buttons-vs-links-fight)
+
+### To check ports in use and to kill a process in windows
+1. netstat -ano | findstr 9229
+2. taskkill /f /PID 17592
+* Note: port number = 9229
+* Note: PID = 17592
+
