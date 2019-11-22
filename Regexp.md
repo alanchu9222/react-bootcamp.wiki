@@ -1,3 +1,10 @@
+# Example
+```
+const word = "HI THERE!!!"
+word.replace(/[^\w]/g,"")
+```
+* Result == "HITHERE"
+
 # Javascript Regular expressions
 * let reg = /(a-z)/ig;
 * let reg2 = new RegExp(/(a-z)/,'ig');
