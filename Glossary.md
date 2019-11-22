@@ -14,6 +14,10 @@
 13. What is redux : a predictable state container for javascript apps. 
 14. Single source of truth - The data is edited only in one place.
 15. Action - payload of information from react application to the store 
+16. Edge case - a situation that arises at the maximum or minimum of the operating parameters
+
+
+* [Edge Cases](https://medium.com/jeremy-gottfrieds-tech-blog/algorithms-common-edge-cases-in-js-ce35a2d47674) 
 
 * Mock ![Mock](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-02.png)
 * Component Tree ![Component Tree](https://tech.small-improvements.com/wp-content/uploads/2017/01/screen-shot-2017-01-24-at-09-50-06.png)
