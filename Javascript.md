@@ -1,5 +1,6 @@
 # Concepts
 ### Method borrowing
+* Note: the function is defined inside the object
 ```
 var john = {
   name: "john",
@@ -21,6 +22,35 @@ var emily = {
 }
 john.presentation.call(emily,"formal","morning");
 john.presentation.apply(emily,["formal","morning"]);
+```
+### What is Currying
+* Note: Comes with method borrowing
+```
+var emilyFormal = john.presentation.bind(emily,"formal");
+emilyFormal("morning");
+```
+### What is a Closure
+* Any function to have access to the scope in which it was created, indefinitely.
+```
+    //         ____________Immediately invoked function expression (IIFE)________
+    //         |                                                                |
+    //         |      Scope Retained for use       Function as a return value   |
+    //         |   only by the returned function   |  (assigned to func)  |     |
+    //         |             |            |        |                      |     |
+    //         v             v            v        v                      v     v
+    var func = (function() { var a = 'val'; return function() { alert(a); }; })();
+```
+* Closure example: Returning an event handler
+```
+function createHandler(n) {
+	return function() {
+		alert('you clicked ' + n);
+	}
+}
+                
+for(var i=0; i<btn.length; i++) {
+	btn[i].addEventListener('click', createHandler(i));
+}
 ```
 ### What is a Function
 * Mapping - input arguments to produce an output
