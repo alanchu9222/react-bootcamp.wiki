@@ -1,4 +1,27 @@
 # Concepts
+### Method borrowing
+```
+var john = {
+  name: "john",
+  age:30,
+  job:"teacher",
+  presentation: function(style, timeofday){
+    if(style === 'formal'){
+      console.log('Good '+timeofday+' ladies and gentlemen i am '+this.name+" my job is "+ this.job+" My age is  "+this.age);
+    } else{
+      console.log("hey whats up!  i am "+this.name+" my job is "+ this.job+" My age is  "+this.age);
+    }
+  } 
+}
+
+var emily = {
+  name:"emily",
+  age:"35",
+  job:"designer"
+}
+john.presentation.call(emily,"formal","morning");
+john.presentation.apply(emily,["formal","morning"]);
+```
 ### What is a Function
 * Mapping - input arguments to produce an output
 * Procedure - perform a sequence of steps
