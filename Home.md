@@ -31,6 +31,7 @@
 * [MERN Stack Deployment](https://github.com/alanchu9222/react-bootcamp/wiki/MernDeployment)
 * [Productivity Notes](https://github.com/alanchu9222/react-bootcamp/wiki/ProductivityNotes)
 * [Webpack](https://github.com/alanchu9222/react-bootcamp/wiki/Webpack)
+* [AWS-IOT](https://github.com/alanchu9222/react-bootcamp/wiki/AWS-IOT)
 
 **Additional Reference**
 * [REST API](https://github.com/alanchu9222/react-bootcamp/wiki/RestApi)
