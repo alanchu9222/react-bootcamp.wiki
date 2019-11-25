@@ -1,9 +1,12 @@
+### Regular expressions (regex) are special strings representing a pattern to be matched in a search operation.
+
 # Example
 ```
 const word = "HI THERE!!!"
 word.replace(/[^\w]/g,"")
 ```
 * Result == "HITHERE"
+
 * ![Example](https://www.computerhope.com/jargon/r/regular-expression.gif)
 
 # Javascript Regular expressions
