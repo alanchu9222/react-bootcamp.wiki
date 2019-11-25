@@ -58,7 +58,11 @@
 4. A CA Certificate must exist for creation of device certificates 
 
 ### Policy 
-1. IOT Device Policy
+1. An AWS IoT policy is a JSON document that contains one or more policy statements. Each statement contains:
+* Effect, which specifies whether the action is allowed or denied.
+* Action, which specifies the action the policy is allowing or denying.
+* Resource, which specifies the resource or resources on which the action is allowed or denied.
+2. IOT Device Policy
 ```
 {
   "Version": "2012-10-17",
