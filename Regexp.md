@@ -6,9 +6,11 @@ const word = "HI THERE!!!"
 word.replace(/[^\w]/g,"")
 ```
 * Result == "HITHERE"
-
-* ![Example](https://www.computerhope.com/jargon/r/regular-expression.gif)
-
+### Symbols
+* Modifiers - g - global match, i - ignore case, m - multiline
+* Brackets - [abc] --- (any character) , (red|green) --- (any word) 
+* Metacharacters - \w (a-zA-Z0-9) \d (digit) \W (non word) \D (non digit) . (a single character)
+* Quantifier (e.g. character n): n+ (one or more n), n{10} (ten n's), n{10,} (at least 10 n's) 
 # Javascript Regular expressions
 * let reg = /(a-z)/ig;
 * let reg2 = new RegExp(/(a-z)/,'ig');
