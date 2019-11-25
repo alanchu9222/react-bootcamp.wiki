@@ -9,6 +9,12 @@
 2. Rules Engine - filter, add, transform: 
 3. Amazon services: Lambda, Kenesis, S3, DynamoDB 
 
+### Certificates for a thing
+1. Device certificate
+2. Public Key
+3. Private Key
+4. Root CA for AWS IoT
+
 ### Rules actions:
 1. Invoke lambda function
 2. Put object in S3 bucket
