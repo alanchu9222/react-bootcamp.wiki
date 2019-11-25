@@ -4,6 +4,7 @@ const word = "HI THERE!!!"
 word.replace(/[^\w]/g,"")
 ```
 * Result == "HITHERE"
+* ![Example](https://www.computerhope.com/jargon/r/regular-expression.gif)
 
 # Javascript Regular expressions
 * let reg = /(a-z)/ig;
