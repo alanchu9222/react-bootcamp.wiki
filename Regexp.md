@@ -6,7 +6,7 @@ const word = "HI THERE!!!"
 word.replace(/[^\w]/g,"")
 ```
 * Result == "HITHERE"
-### Symbols
+### Special terms
 * Modifiers - g - global match, i - ignore case, m - multiline
 * Brackets - [abc] --- (any character) , (red|green) --- (any word) 
 * Metacharacters - \w (a-zA-Z0-9) \d (digit) \W (non word) \D (non digit) . (a single character)
