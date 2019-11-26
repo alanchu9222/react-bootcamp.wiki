@@ -24,6 +24,36 @@ john.presentation.call(emily,"formal","morning");
 john.presentation.apply(emily,["formal","morning"]);
 ```
 ### What is Currying
+[Currying is a technique of evaluating function with multiple arguments, into sequence of function with single argument.](https://codeburst.io/currying-in-javascript-ba51eb9778dc)
+```
+Transform add(1,2,3) into add(1)(2)(3) 
+```
+* No Curry
+```
+var greet = function(greeting, name) {
+  console.log(greeting + ", " + name);
+};
+greet("Hello", "Heidi"); //"Hello, Heidi"
+```
+* greetCurried is a curry function
+```
+var greetCurried = function(greeting) {
+  return function(name) {
+    console.log(greeting + ", " + name);
+  };
+};
+```
+* The curried function allows creation of new functions: with part of original arguments fixed in (closure)
+```
+var greetHello = greetCurried("Hello");
+greetHello("Heidi"); //"Hello, Heidi"
+greetHello("Eddie"); //"Hello, Eddie"
+```
+* The curry function allows the function to be called with two sets of parenthesis
+```
+greetCurried("Hi there")("Howard"); //"Hi there, Howard"
+```
+* Why?
 * Note: Comes with method borrowing
 ```
 var emilyFormal = john.presentation.bind(emily,"formal");
