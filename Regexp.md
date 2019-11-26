@@ -73,12 +73,15 @@ $ Finally, this asserts that we're now at the end of the subject
 ```
 /[0-9]{11}/
 ```
-* Meta characters
+* Meta characters (Shorthand)
 ```
-\d - digit
-\w - alpha numeric and underscore (case insensitive)
-\s - space
+\d - digit [0-9]
+\w - alpha numeric and underscore (case insensitive)  [A-Za-z0-9_]
+\s - space [ \t\r\n\f]
 \t - tab
+\D - [^\d]
+\W - [^\w]
+\S - [^\s]
 ```
 * Special characters
 ```
