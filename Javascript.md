@@ -59,6 +59,17 @@ greetCurried("Hi there")("Howard"); //"Hi there, Howard"
 var emilyFormal = john.presentation.bind(emily,"formal");
 emilyFormal("morning");
 ```
+* Example of currying
+```
+log(new Date(), "DEBUG", "some debug"); // log(a, b, c)
+log(new Date())("DEBUG")("some debug"); // log(a)(b)(c)
+
+// logNow will be the partial of log with fixed first argument
+let logNow = log(new Date());
+
+// use it
+logNow("INFO", "message"); // [HH:mm] INFO message
+```
 ### What is a Closure
 * Any function to have access to the scope in which it was created, indefinitely.
 ```
