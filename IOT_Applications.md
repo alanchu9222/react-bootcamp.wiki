@@ -2,7 +2,7 @@
 * [STM32 1mA](https://jeelabs.org/2018/standby-current-f103/)
 * [15 OS for IoT](https://www.ubuntupit.com/best-iot-operating-system-for-your-iot-devices/)
 * Instead of designing websites - supply IOT dashboards
-
+* [20 applications - future](https://www.ubuntupit.com/most-remarkable-iot-applications-in-todays-world/)
 * [20 Applications for IOT Devices - to build a business](https://www.ubuntupit.com/best-internet-of-things-projects-iot-projects-that-you-can-make-right-now/)
 1. Doggie bowl is empty - dispense more food ---Farmers 
 2. Fish tank - water is dirty, turn on the pump - alert the user ---Aquarium operators
