@@ -4,14 +4,14 @@
 * Instead of designing websites - supply IOT dashboards
 
 * [20 Applications for IOT Devices - to build a business](https://www.ubuntupit.com/best-internet-of-things-projects-iot-projects-that-you-can-make-right-now/)
-a. Doggie bowl is empty - dispense more food ---Farmers 
-b. Fish tank - water is dirty, turn on the pump - alert the user ---Aquarium operators
-c. Sign makers - the lights are out
-d. City councils - street lamps
-e. City councils - car park detector
-f. High value assets - touch sensor
-g. dog kennels - zoo animals - temperature sensor.
-
+1. Doggie bowl is empty - dispense more food ---Farmers 
+2. Fish tank - water is dirty, turn on the pump - alert the user ---Aquarium operators
+3. Sign makers - the lights are out
+4. City councils - street lamps
+5. City councils - car park detector
+6. High value assets - touch sensor
+7. dog kennels - zoo animals - temperature sensor.
+* -------------------------------
 1. Weather sensor - no rain alert (home) turn on sprinklers
 2. Touch based home automation - its getting dark (home) pull the curtains
 3. Face recognition
